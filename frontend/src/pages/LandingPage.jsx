@@ -1,3 +1,4 @@
+import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import {
@@ -6,17 +7,17 @@ import {
   Database, Search, Download, Filter,
   CheckCircle, Zap, Globe,
   Compass,
-  Sparkles, ArrowRight, } from "lucide-react";
+  Sparkles, ArrowRight, Menu, X, } from "lucide-react";
 import { useTheme } from "../context/ThemeContext";
 import { MCP_URL, EXAMPLE_PROMPTS } from "../claudeConnector";
 import { CATEGORIES_DATA, TOTAL_CATEGORIES, CATEGORY_COUNTRIES, GLOBAL_COUNTRIES } from "../categoryStats";
 import doottLogo from "../assets/doott-logo.png";
 import { COVERED_COUNTRIES, flag } from "../countries";
-import { PEOPLE_M, PEOPLE_MILLION } from "../siteStats";
+import { PEOPLE_M, PEOPLE_MILLION, PEOPLE_EXACT } from "../siteStats";
 
 const LOGOS = [
-  "Google Cloud SQL", "PostgreSQL", "Redis", "React",
-  "Node.js", "OpenAI", "PostgreSQL", "Vercel", "Express",
+  "PostgreSQL", "Redis", "React",
+  "Node.js", "OpenAI", "Vercel", "Express",
 ];
 
 export default function LandingPage() {
@@ -30,6 +31,7 @@ export default function LandingPage() {
       <meta itemProp="applicationCategory" content="BusinessApplication" />
       <Nav />
       <Hero />
+      <DemoVideo />
       <Marquee />
       <DatabaseShowcase />
       <CategoriesShowcase />
@@ -45,55 +47,119 @@ export default function LandingPage() {
 }
 
 /* ── Nav ───────────────────────────────────────────────────── */
+const NAV_LINKS = [
+  { href: "/#demo", label: "Demo" },
+  { href: "/#database", label: "Database" },
+  { to: "/categories", label: "Categories" },
+  { href: "/#features", label: "Features" },
+  { href: "/#faq", label: "FAQ" },
+  { to: "/claude", label: "Claude" },
+  { to: "/pricing", label: "Pricing", accent: true },
+  { to: "/app", label: "Dashboard" },
+];
+
+function NavItem({ item, className, onClick }) {
+  const cls = `${className} ${item.accent ? "text-primary font-semibold" : ""}`;
+  return item.to
+    ? <Link to={item.to} className={cls} onClick={onClick}>{item.label}</Link>
+    : <a href={item.href} className={cls} onClick={onClick}>{item.label}</a>;
+}
+
 export function Nav() {
   const { dark, toggle } = useTheme();
+  const [open, setOpen] = useState(false);
+  const close = () => setOpen(false);
+
+  // Close the mobile menu on Escape or when the screen grows to desktop width.
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e) => e.key === "Escape" && setOpen(false);
+    const mq = window.matchMedia("(min-width: 1024px)");
+    const onMq = (e) => e.matches && setOpen(false);
+    window.addEventListener("keydown", onKey);
+    mq.addEventListener("change", onMq);
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      mq.removeEventListener("change", onMq);
+    };
+  }, [open]);
+
   return (
     <header
       className="sticky top-0 z-30 border-b border-border/70 bg-background/80 backdrop-blur"
       role="banner"
     >
-      <div className="mx-auto flex h-14 max-w-6xl items-center justify-between px-6">
-        <div className="flex items-center gap-2">
+      <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-3 px-4 sm:px-6">
+        <Link to="/" className="flex min-w-0 shrink-0 items-center gap-2" onClick={close}>
           <Mark />
           <span className="font-serif text-xl tracking-tight" aria-label="Doott — B2B Lead Generation Platform">Doott</span>
-        </div>
+        </Link>
         <nav
           aria-label="Primary navigation"
-          className="hidden items-center gap-8 font-mono text-[11px] uppercase tracking-[0.2em] text-muted-foreground md:flex"
+          className="hidden items-center gap-5 font-mono text-[11px] uppercase tracking-[0.2em] text-muted-foreground xl:gap-8 lg:flex"
         >
-          <a href="/#database" className="transition hover:text-foreground">Database</a>
-          <Link to="/categories" className="transition hover:text-foreground">Categories</Link>
-          <a href="/#features" className="transition hover:text-foreground">Features</a>
-          <a href="/#faq" className="transition hover:text-foreground">FAQ</a>
-          <Link to="/claude" className="transition hover:text-foreground">Claude</Link>
-          <Link to="/pricing" className="transition hover:text-foreground text-primary font-semibold">Pricing</Link>
-          <Link to="/app" className="transition hover:text-foreground">Dashboard</Link>
+          {NAV_LINKS.map((item) => (
+            <NavItem key={item.label} item={item} className="whitespace-nowrap transition hover:text-foreground" />
+          ))}
         </nav>
-        <div className="flex items-center gap-3">
+        <div className="flex shrink-0 items-center gap-2 sm:gap-3">
           <button
             onClick={toggle}
             aria-label="Toggle light/dark theme"
-            className="flex h-9 w-9 items-center justify-center border border-border bg-transparent transition hover:bg-secondary"
+            className="flex h-9 w-9 shrink-0 items-center justify-center border border-border bg-transparent transition hover:bg-secondary"
             style={{ borderRadius: 6 }}
           >
             {dark ? <Sun size={15} /> : <Moon size={15} />}
           </button>
           <Link
             to="/login"
-            className="inline-flex h-9 items-center border border-border bg-transparent px-4 font-mono text-[11px] uppercase tracking-[0.18em] text-foreground transition hover:bg-secondary mr-2"
+            className="hidden h-9 items-center whitespace-nowrap border border-border bg-transparent px-4 font-mono text-[11px] uppercase tracking-[0.18em] text-foreground transition hover:bg-secondary sm:inline-flex"
             aria-label="Sign in to Doott"
           >
             Login
           </Link>
           <Link
             to="/app"
-            className="inline-flex h-9 items-center rounded-none bg-primary px-4 font-mono text-[11px] uppercase tracking-[0.18em] text-primary-foreground transition hover:opacity-90"
+            className="inline-flex h-9 items-center whitespace-nowrap rounded-none bg-primary px-3 font-mono text-[11px] uppercase tracking-[0.18em] text-primary-foreground transition hover:opacity-90 sm:px-4"
             aria-label="Open Doott app dashboard"
           >
             Open App →
           </Link>
+          <button
+            onClick={() => setOpen((o) => !o)}
+            aria-label={open ? "Close menu" : "Open menu"}
+            aria-expanded={open}
+            aria-controls="mobile-nav"
+            className="flex h-9 w-9 shrink-0 items-center justify-center border border-border bg-transparent transition hover:bg-secondary lg:hidden"
+            style={{ borderRadius: 6 }}
+          >
+            {open ? <X size={16} /> : <Menu size={16} />}
+          </button>
         </div>
       </div>
+      {open && (
+        <nav
+          id="mobile-nav"
+          aria-label="Mobile navigation"
+          className="border-t border-border bg-background px-4 pb-4 pt-2 font-mono text-[12px] uppercase tracking-[0.18em] text-muted-foreground lg:hidden"
+        >
+          {NAV_LINKS.map((item) => (
+            <NavItem
+              key={item.label}
+              item={item}
+              onClick={close}
+              className="block border-b border-border/60 py-3 transition hover:text-foreground"
+            />
+          ))}
+          <Link
+            to="/login"
+            onClick={close}
+            className="mt-4 flex h-11 items-center justify-center border border-border text-foreground transition hover:bg-secondary"
+          >
+            Login
+          </Link>
+        </nav>
+      )}
     </header>
   );
 }
@@ -140,7 +206,7 @@ function Hero() {
             className="mt-8 max-w-2xl text-lg leading-relaxed text-muted-foreground"
           >
             Doott gives sales teams, founders, and recruiters direct access to a live{" "}
-            <strong className="text-foreground">B2B contact database of 43,932,594 people</strong> and
+            <strong className="text-foreground">B2B contact database of {PEOPLE_EXACT} people</strong> and
             their company records — searchable, filterable, and exportable to CSV.
             Filter by verified emails, phone numbers, job titles, locations, and more.
           </motion.p>
@@ -204,6 +270,63 @@ function Hero() {
   );
 }
 
+/* ── Demo video ────────────────────────────────────────────── */
+const DEMO_VIDEOS = {
+  en: { label: "English", src: "/videos/doott-demo-en.mp4", length: "3:41", lang: "en" },
+  hi: { label: "हिन्दी", src: "/videos/doott-demo-hi.mp4", length: "4:48", lang: "hi" },
+};
+
+function DemoVideo() {
+  const [lang, setLang] = useState("en");
+  const v = DEMO_VIDEOS[lang];
+  return (
+    <section id="demo" className="border-b border-border bg-background" aria-label="Doott product demo video">
+      <div className="mx-auto max-w-6xl px-6 py-20 md:py-28">
+        <div className="mb-10 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+          <div>
+            <p className="eyebrow mb-4">Product Demo</p>
+            <h2 className="display text-3xl md:text-5xl max-w-xl">See Doott in action.</h2>
+            <p className="mt-4 max-w-xl text-sm leading-relaxed text-muted-foreground">
+              A full tour: categories, quality checks, filters, people, emails and numbers, CSV export,
+              the REST API and the Claude (MCP) connector.
+            </p>
+          </div>
+          <div role="tablist" aria-label="Demo video language" className="inline-flex self-start border border-border md:self-auto">
+            {Object.entries(DEMO_VIDEOS).map(([key, item]) => (
+              <button
+                key={key}
+                role="tab"
+                aria-selected={lang === key}
+                onClick={() => setLang(key)}
+                className={`h-10 px-5 font-mono text-[11px] uppercase tracking-[0.18em] transition ${
+                  lang === key ? "bg-primary text-primary-foreground" : "bg-transparent text-muted-foreground hover:bg-secondary"
+                }`}
+              >
+                {item.label} · {item.length}
+              </button>
+            ))}
+          </div>
+        </div>
+        <div className="overflow-hidden border border-border bg-black shadow-sm">
+          <video
+            key={lang}
+            className="block aspect-video w-full"
+            controls
+            playsInline
+            preload="none"
+            poster="/videos/doott-demo-poster.jpg"
+            lang={v.lang}
+            aria-label={`Doott product demo, ${v.label} voice-over`}
+          >
+            <source src={v.src} type="video/mp4" />
+            Your browser does not support video. <a href={v.src}>Download the demo</a>.
+          </video>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 /* ── Marquee ───────────────────────────────────────────────── */
 function Marquee() {
   return (
@@ -233,7 +356,7 @@ function DatabaseShowcase() {
               People &amp; Companies.<br />One B2B database.
             </h2>
             <p className="text-muted-foreground max-w-sm text-sm leading-relaxed">
-              {PEOPLE_MILLION} B2B contacts and millions of company records — live on Google Cloud SQL PostgreSQL,
+              {PEOPLE_MILLION} B2B contacts and millions of company records — live on PostgreSQL,
               cached with Redis, and instantly accessible through a clean,
               sortable, searchable interface. Export to CSV in one click.
             </p>
@@ -462,8 +585,8 @@ function Features() {
     },
     {
       icon: Zap,
-      title: "Live Cloud SQL",
-      desc: "All data lives in Google Cloud SQL (PostgreSQL). No stale CSVs. Every query hits the live database, cached with Redis for speed.",
+      title: "Live database",
+      desc: "All data lives in a live PostgreSQL database. No stale CSVs. Every query hits the live database, cached with Redis for speed.",
     },
   ];
 
@@ -640,11 +763,11 @@ function FAQ() {
           {[
             {
               q: "How many B2B contacts are in Doott's database?",
-              a: "Doott's live database contains 43,932,594 individual people records, each with full name, job title, company, location (city, state, pincode), LinkedIn URL, emails, and phone numbers. The company database adds millions more business records.",
+              a: `Doott's live database contains ${PEOPLE_EXACT} individual people records, each with full name, job title, company, location (city, state, pincode), LinkedIn URL, emails, and phone numbers. The company database adds millions more business records.`,
             },
             {
               q: "How fresh is the data?",
-              a: "The People and Companies databases are stored in Google Cloud SQL PostgreSQL and updated via automated enrichment pipelines. The live record count of 43,932,594 reflects the current state of the database as of the last pipeline run.",
+              a: `The People and Companies databases are stored in PostgreSQL and updated via automated enrichment pipelines. The live record count of ${PEOPLE_EXACT} reflects the current state of the database as of the last pipeline run.`,
             },
             {
               q: "What does the Email tab show?",

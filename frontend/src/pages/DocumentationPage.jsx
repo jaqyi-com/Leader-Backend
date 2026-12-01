@@ -26,7 +26,7 @@ const sections = [
     icon: Users2,
     title: "Companies & People",
     color: "from-blue-500 to-cyan-500",
-    content: `The Companies and People pages give you direct access to Doott's live B2B database — ${PEOPLE_M}+ people records and ${COMPANIES_M}+ company entries, stored in Google Cloud SQL (PostgreSQL) with Redis caching for sub-second queries.
+    content: `The Companies and People pages give you direct access to Doott's live B2B database — ${PEOPLE_M}+ people records and ${COMPANIES_M}+ company entries, stored in PostgreSQL with Redis caching for sub-second queries.
 
 **People table columns:**
 full_name, first_name, last_name, job_title, linked_url, location, city, state, pincode, lat, long, geo_source, emails, phones, created_at
@@ -249,7 +249,7 @@ export default function DocumentationPage() {
       <div className="card p-4 grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
         {[
           { n: `${PEOPLE_M}+`, l: "People records" },
-          { n: "Live",    l: "Cloud SQL DB"  },
+          { n: "Live",    l: "PostgreSQL DB"  },
           { n: "7",       l: "Core modules"  },
           { n: "100%",    l: "CSV exportable" },
         ].map((s, i) => (

@@ -15,5 +15,7 @@ const down = (n, unit) => (Math.floor((n / unit) * 10) / 10).toFixed(1).replace(
 export const PEOPLE_M = `${down(PEOPLE_TOTAL, 1e6)}M`;
 /** "45.4 million" */
 export const PEOPLE_MILLION = `${down(PEOPLE_TOTAL, 1e6)} million`;
+/** "45,460,624" — exact count with thousands separators */
+export const PEOPLE_EXACT = PEOPLE_TOTAL.toLocaleString("en-US");
 /** "1.7M" */
 export const COMPANIES_M = `${down(COMPANIES_TOTAL, 1e6)}M`;

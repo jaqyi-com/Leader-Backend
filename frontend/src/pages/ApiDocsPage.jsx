@@ -142,7 +142,7 @@ const DOCS_HTML = `
     <p>Programmatic access to Doott's lead intelligence platform — search, filter, and export millions of verified company and people records.</p>
     <div class="hero-meta">
       <div class="hc">⚡ <span>REST / JSON</span></div>
-      <div class="hc">🗄️ <span>Cloud SQL (PostgreSQL)</span></div>
+      <div class="hc">🗄️ <span>PostgreSQL</span></div>
       <div class="hc">🚀 <span>Vector Search Enabled</span></div>
       <div class="hc">🔒 <span>JWT Bearer Auth</span></div>
     </div>
