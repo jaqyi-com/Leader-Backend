@@ -408,6 +408,7 @@ export default function CompaniesPage() {
 
       {/* Supabase/Airtable style filter query builder */}
       <QueryBuilder
+        country={country}
         columns={cols}
         filters={filters}
         onChange={handleFiltersChange}

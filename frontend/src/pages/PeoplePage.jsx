@@ -405,6 +405,7 @@ export default function PeoplePage() {
 
       {/* Supabase/Airtable style filter query builder */}
       <QueryBuilder
+        country={country}
         columns={cols}
         filters={filters}
         onChange={handleFiltersChange}

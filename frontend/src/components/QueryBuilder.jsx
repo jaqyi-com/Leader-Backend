@@ -2,6 +2,7 @@ import { useState, useRef, useEffect, useMemo } from "react";
 import { X, Plus, ChevronDown } from "lucide-react";
 import CATEGORIES_DATA from "../categories.json";
 import CITIES_DATA from "../cities.json";
+import WORLD_CATEGORIES from "../worldCategories.json";
 
 // ── Extract curated DB values from data sources ─────────────
 const DB_VALUES_MAP = (() => {
@@ -110,6 +111,38 @@ const DB_VALUES_MAP = (() => {
     phone_type: phoneStatuses,
   };
 })();
+
+// ── Country-specific suggestions ─────────────────────────────
+// Industry, job-title and city names differ by country (e.g. "Apparel/Garments" exists only in
+// India), so when a country is picked, offer only that country's values.
+const toOpts = (list) => (list || []).map((i) => ({ label: i.name, value: i.name, count: i.count || null, ...(i.state ? { sub: i.state } : {}) }));
+const COUNTRY_KEY = { IN: "india", US: "usa" };
+const countryOptsCache = new Map();
+function countryValues(country) {
+  const code = String(country || "").toUpperCase();
+  if (!code) return null;
+  if (countryOptsCache.has(code)) return countryOptsCache.get(code);
+  const key = COUNTRY_KEY[code];
+  let titles, industries, cities = null, states = null;
+  if (key) {
+    titles = toOpts(CATEGORIES_DATA[key]?.people);
+    industries = toOpts(CATEGORIES_DATA[key]?.company);
+    cities = toOpts(CITIES_DATA[key]?.companies);
+    states = DB_VALUES_MAP.state.filter((s) => (code === "US") === s.label.includes(" - "));
+  } else {
+    const w = WORLD_CATEGORIES.countries?.[code] || {};
+    titles = toOpts(w.people);
+    industries = toOpts(w.companies);
+  }
+  const out = {
+    job_title: titles, title: titles, role: titles,
+    industry: industries, category: industries, sector: industries,
+    ...(cities ? { city: cities, location: cities } : {}),
+    ...(states ? { state: states } : {}),
+  };
+  countryOptsCache.set(code, out);
+  return out;
+}
 
 // ── Operator definitions ────────────────────────────────────
 const TEXT_OPS = [
@@ -243,14 +276,15 @@ function OpDropdown({ ops, value, onChange }) {
 }
 
 // ── Value Selector Dropdown (Select options existing in DB) ───
-function ValueDropdown({ colKey, value, onChange, onEnterKey, placeholder = "Select from DB..." }) {
+function ValueDropdown({ colKey, country, value, onChange, onEnterKey, placeholder = "Select from DB..." }) {
   const [open, setOpen] = useState(false);
   const [search, setSearch] = useState("");
   const ref = useRef(null);
 
   const normKey = (colKey || "").toLowerCase().replace(/[\s_-]+/g, "");
 
-  let options = DB_VALUES_MAP[colKey] || null;
+  const byCountry = countryValues(country);
+  let options = (byCountry && byCountry[colKey]) || DB_VALUES_MAP[colKey] || null;
   if (!options) {
     if (
       normKey.includes("emailstatus") ||
@@ -406,7 +440,7 @@ function filterVal(v) {
 }
 
 // ── Single filter row ────────────────────────────────────────
-function FilterRow({ filter, index, isFirst, columns, onChange, onRemove, onEnterKey }) {
+function FilterRow({ filter, index, isFirst, columns, country, onChange, onRemove, onEnterKey }) {
   const col = columns.find(c => c.key === filter.col);
   const ops = getOps(col?.type);
   const showValue = needsValue(filter.op);
@@ -441,6 +475,7 @@ function FilterRow({ filter, index, isFirst, columns, onChange, onRemove, onEnte
       {showValue && (
         <ValueDropdown
           colKey={filter.col}
+          country={country}
           value={filter.val}
           onChange={val => onChange(index, { ...filter, val })}
           onEnterKey={onEnterKey}
@@ -457,7 +492,7 @@ function FilterRow({ filter, index, isFirst, columns, onChange, onRemove, onEnte
  * onChange(filters) — called when filters are applied
  * onApply(filters) — called when user clicks Apply Filters button
  */
-export default function QueryBuilder({ columns, filters, onChange, onApply }) {
+export default function QueryBuilder({ columns, filters, onChange, onApply, country }) {
   const [draftFilters, setDraftFilters] = useState(filters || []);
 
   useEffect(() => {
@@ -501,6 +536,7 @@ export default function QueryBuilder({ columns, filters, onChange, onApply }) {
           index={i}
           isFirst={i === 0}
           columns={columns}
+          country={country}
           onChange={updateFilter}
           onRemove={removeFilter}
           onEnterKey={handleApply}

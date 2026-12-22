@@ -226,6 +226,7 @@ function TablePanel({ mode }) {
           >
             <div className="card p-4">
               <QueryBuilder
+                country={country}
                 columns={cols}
                 filters={filters}
                 onChange={f => { setFilters(f); setPage(1); }}
