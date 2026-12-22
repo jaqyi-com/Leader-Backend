@@ -8,7 +8,18 @@
  * the costly scan happens once and every card's filter runs on the small aggregate.
  * `kindCond` (optional per card) restricts which aggregate rows a card may sum.
  */
+// PostgreSQL allows at most 1664 columns in a SELECT list, so the cards are counted in batches.
+const CARDS_PER_QUERY = 1000;
+
 async function countCards(db, aggSql, cards, whereFor) {
+  const out = [];
+  for (let i = 0; i < cards.length; i += CARDS_PER_QUERY) {
+    out.push(...await countBatch(db, aggSql, cards.slice(i, i + CARDS_PER_QUERY), whereFor));
+  }
+  return out;
+}
+
+async function countBatch(db, aggSql, cards, whereFor) {
   if (!cards.length) return [];
   const values = [];
   const sums = cards.map((card, i) => {
@@ -48,4 +59,4 @@ function ranges(pages, n) {
   return out;
 }
 
-module.exports = { countCards, tablePages, blockRange, ranges };
+module.exports = { CARDS_PER_QUERY, countCards, tablePages, blockRange, ranges };

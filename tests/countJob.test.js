@@ -108,3 +108,51 @@ test("block ranges cover the table exactly once", () => {
   assert.equal(blockRange(4, null), "ctid >= '(4,0)'::tid");
   assert.equal(blockRange(0, 4), "ctid >= '(0,0)'::tid AND ctid < '(4,0)'::tid");
 });
+
+// Run 25 (2026-12-15 … 21): the platform killed each slice inside "fill", so no error was ever
+// recorded and the unit was retried in 559 slices. A unit left in flight now counts as a failure.
+test("a unit killed mid-slice counts as a failure; an optional step is skipped, others end the run", { skip }, async () => {
+  const job = require("../src/counts/job");
+  const db = stack.pg.pool;
+  const killed = async (steps) => {
+    const { job: row } = await job.startOrResume(db, { force: true, steps });
+    for (let k = 0; k < 3; k++) {   // three slices that die inside the unit
+      const st = (await q("SELECT state FROM app.count_jobs WHERE id = $1", [row.id])).rows[0].state;
+      st.inflight = { name: st.steps[st.i], at: new Date().toISOString() };
+      await q("UPDATE app.count_jobs SET state = $2, lease_until = NULL WHERE id = $1", [row.id, JSON.stringify(st)]);
+      if (k < 2) await job.runSlice(db, row.id, { budgetMs: 1 });
+    }
+    return row.id;
+  };
+  // "fill" is best effort: skipped, and the run goes on to finish
+  const a = await killed(["fill", "world:publish"]);
+  let r;
+  do { r = await job.runSlice(db, a, { budgetMs: 1 }); } while (!r.done);
+  const ra = (await q("SELECT status, state FROM app.count_jobs WHERE id = $1", [a])).rows[0];
+  assert.equal(ra.status, "done");
+  assert.ok(ra.state.log.some((l) => l.includes("skipping fill")));
+  // any other step ends the run
+  const b = await killed(["world:publish"]);
+  r = await job.runSlice(db, b, { budgetMs: 1 });
+  assert.equal(r.status, "failed");
+  assert.match((await q("SELECT error FROM app.count_jobs WHERE id = $1", [b])).rows[0].error, /slice stopped during world:publish/);
+});
+
+test("a run past the slice cap is stopped", { skip }, async () => {
+  const job = require("../src/counts/job");
+  const { job: row } = await job.startOrResume(stack.pg.pool, { force: true, steps: ["world:publish"] });
+  await q("UPDATE app.count_jobs SET slices = $2 WHERE id = $1", [row.id, job.MAX_SLICES]);
+  const r = await job.runSlice(stack.pg.pool, row.id, { budgetMs: 1 });
+  assert.equal(r.status, "failed");
+  assert.match(r.error, /^stopped: /);
+});
+
+test("more cards than PostgreSQL's 1664-column limit are counted in batches", { skip }, async () => {
+  const { countCards, CARDS_PER_QUERY } = require("../src/counts/cards");
+  const cards = Array.from({ length: CARDS_PER_QUERY * 2 + 5 }, (_, i) => ({ i }));
+  const out = await countCards(stack.pg.pool, "SELECT g AS v, 1 AS n FROM generate_series(1, 10) g", cards,
+    (c) => ({ whereStr: "WHERE v <= $1", values: [c.i % 10] }));
+  assert.equal(out.length, cards.length);
+  assert.deepEqual(out.slice(0, 12).map((c) => c.count), [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 0, 1]);
+  assert.equal(out.at(-1).count, (cards.length - 1) % 10);
+});

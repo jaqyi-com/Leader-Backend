@@ -52,6 +52,14 @@ const FULL_EVERY_MS = 6.5 * 24 * 3600 * 1000;   // the explorer cards are recoun
 const NEW_RUN_AFTER_MS = 20 * 3600 * 1000;      // one run a day
 const LEASE_MS = 6 * 60 * 1000;                 // longer than any slice can live
 const FAILED_RETRY_LIMIT = 3;                   // a step failing this many times ends the run
+// Safety stops. A slice the platform kills mid-unit (time limit) never reaches its catch block, so
+// a unit that never finishes was retried forever: run 25 (2026-12-15 … 21) re-ran "fill" in 559
+// slices of ~5 min each and used up the hosting plan's CPU. Now a unit still marked in flight when
+// the next slice starts counts as a failure, and a run also stops after MAX_SLICES or MAX_RUN_MS.
+const MAX_SLICES = Number(process.env.COUNT_JOB_MAX_SLICES || 150);
+const MAX_RUN_MS = 30 * 3600 * 1000;
+// Best-effort steps: when one keeps failing, skip it and go on instead of ending the run.
+const OPTIONAL_STEPS = new Set(["fill"]);
 
 async function ensureTables(db) {
   await db.query("CREATE SCHEMA IF NOT EXISTS app");
@@ -207,6 +215,40 @@ async function runSlice(db, id, { budgetMs = 200000, log = () => {} } = {}) {
   state.log = state.log || [];
   const say = (msg) => { const line = `${new Date().toISOString()} ${msg}`; state.log.push(line); if (state.log.length > 200) state.log.shift(); log(line); };
   state.ms = state.ms || {};   // step name → how long its last unit took (kept across slices)
+
+  /** Count a failure of the current step: skip an optional step, end the run at the limit. */
+  const failStep = async (message) => {
+    state.fails = (state.fails || 0) + 1;
+    say(`error in ${state.steps[state.i]}: ${message}`);
+    if (state.fails < FAILED_RETRY_LIMIT) {
+      await save(db, id, state, { lease_until: null });
+      return { id, status: "running", step: state.steps[state.i], done: false, error: message };
+    }
+    if (OPTIONAL_STEPS.has(state.steps[state.i])) {
+      say(`skipping ${state.steps[state.i]} after ${state.fails} failures`);
+      state.i++; state.step = {}; state.fails = 0;
+      await save(db, id, state, { lease_until: null });
+      return { id, status: "running", step: state.steps[state.i] || null, done: false, error: message };
+    }
+    await save(db, id, state, { status: "failed", error: message, lease_until: null, finished_at: new Date() });
+    return { id, status: "failed", step: state.steps[state.i], done: true, error: message };
+  };
+
+  // Runaway guard: too many slices or too long since the run started → end it.
+  if (job.slices > MAX_SLICES || Date.now() - new Date(job.started_at) > MAX_RUN_MS) {
+    const message = `stopped: ${job.slices} slices since ${new Date(job.started_at).toISOString()}`;
+    say(message);
+    delete state.inflight;
+    await save(db, id, state, { status: "failed", error: message, lease_until: null, finished_at: new Date() });
+    return { id, status: "failed", step: state.steps[state.i] || null, done: true, error: message };
+  }
+  // The previous slice died inside a unit (killed at the time limit): that is a failure too.
+  if (state.inflight) {
+    const died = state.inflight;
+    delete state.inflight;
+    const r = await failStep(`slice stopped during ${died.name} (started ${died.at})`);
+    if (r.done || state.fails > 0) return r;   // retried by the next slice (a fresh time budget)
+  }
   try {
     let units = 0;
     while (state.i < state.steps.length) {
@@ -216,7 +258,10 @@ async function runSlice(db, id, { budgetMs = 200000, log = () => {} } = {}) {
       // a slice always runs, so every slice makes progress.
       if (units > 0 && elapsed + (state.ms[name] || 0) * 1.5 > budgetMs) break;
       const t = Date.now();
+      state.inflight = { name, at: new Date(t).toISOString() };
+      await save(db, id, state);
       const finished = await unit(db, name, state, say);
+      delete state.inflight;
       state.ms[name] = Date.now() - t;
       units++;
       if (finished) { state.i++; state.step = {}; }
@@ -224,13 +269,8 @@ async function runSlice(db, id, { budgetMs = 200000, log = () => {} } = {}) {
       await save(db, id, state, { lease_until: new Date(Date.now() + LEASE_MS) });
     }
   } catch (err) {
-    state.fails = (state.fails || 0) + 1;
-    say(`error in ${state.steps[state.i]}: ${err.message}`);
-    const failed = state.fails >= FAILED_RETRY_LIMIT;
-    await save(db, id, state, failed
-      ? { status: "failed", error: err.message, lease_until: null, finished_at: new Date() }
-      : { lease_until: null });
-    return { id, status: failed ? "failed" : "running", step: state.steps[state.i], done: failed, error: err.message };
+    delete state.inflight;
+    return failStep(err.message);
   }
   const done = state.i >= state.steps.length;
   await save(db, id, state, done ? { status: "done", lease_until: null, finished_at: new Date() } : { lease_until: null });
@@ -246,4 +286,4 @@ async function runToEnd(db, opts = {}) {
   return r;
 }
 
-module.exports = { startOrResume, runSlice, runToEnd, ensureTables, DAILY, WEEKLY, CHUNKS };
+module.exports = { startOrResume, runSlice, runToEnd, ensureTables, DAILY, WEEKLY, CHUNKS, MAX_SLICES, OPTIONAL_STEPS };
