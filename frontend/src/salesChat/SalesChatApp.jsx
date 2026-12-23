@@ -499,6 +499,23 @@ function Chat({ me, onSignOut, onExpired }) {
     const small = await Promise.all(imgs.map(api.shrinkImage));
     setFiles((cur) => [...cur, ...small].slice(0, MAX_IMAGES));
   }, []);
+  // The Android app ("Doott Sales") hands screenshots shared to it as data URLs: window.doottShare(items).
+  // Items that arrive before this screen is open wait in window.__doottShared.
+  useEffect(() => {
+    const take = async (items) => {
+      const files = await Promise.all((Array.isArray(items) ? items : []).map(async (it) => {
+        try {
+          const blob = await (await fetch(it.data)).blob();
+          return new File([blob], it.name || "screenshot.png", { type: it.type || blob.type });
+        } catch { return null; }
+      }));
+      addFiles(files.filter(Boolean));
+    };
+    window.doottShare = take;
+    if (window.__doottShared?.length) { take(window.__doottShared); window.__doottShared = []; }
+    return () => { delete window.doottShare; };
+  }, [addFiles]);
+
   useEffect(() => {
     const onPaste = (e) => {
       if (busy) return;

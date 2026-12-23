@@ -1,0 +1,43 @@
+plugins {
+    id "com.android.application"
+}
+
+// Release signing comes from the environment (GitHub secrets in .github/workflows/sales-chat-apk.yml).
+// Without it the APK is signed with a throwaway debug key (installs fine, but cannot update a release install).
+def ks = System.getenv("SALES_APK_KEYSTORE")
+
+android {
+    namespace "com.jaqyi.doott.sales"
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.jaqyi.doott.sales"
+        minSdk 24
+        targetSdk 35
+        versionCode((System.getenv("GITHUB_RUN_NUMBER") ?: "1").toInteger())
+        versionName "1.0." + (System.getenv("GITHUB_RUN_NUMBER") ?: "0")
+    }
+
+    signingConfigs {
+        release {
+            if (ks) {
+                storeFile file(ks)
+                storePassword System.getenv("SALES_APK_KEYSTORE_PASSWORD")
+                keyAlias System.getenv("SALES_APK_KEY_ALIAS") ?: "doott-sales"
+                keyPassword System.getenv("SALES_APK_KEYSTORE_PASSWORD")
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig ks ? signingConfigs.release : signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

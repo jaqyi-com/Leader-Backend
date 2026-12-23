@@ -204,6 +204,7 @@ test("a saved chat opens from its link and can be deleted", async ({ page }) => 
   const api = await mockApi(page);
   api.preload();
   await signIn(page);
+  await expect(page.getByRole("button", { name: "New chat" })).toBeVisible(); // unlocked before leaving the page
   await page.goto(`/c/${TID}`);
   await expect(page.getByTestId("chat-title")).toHaveText("Rohit · Rohit Event Co.");
   await expect(page.getByText("Came from the caterers ad")).toBeVisible();
@@ -215,6 +216,21 @@ test("a saved chat opens from its link and can be deleted", async ({ page }) => 
   await expect(page.getByTestId("thread-item")).toHaveCount(0);
   await expect(page.getByRole("heading", { name: "Which lead are we working on?" })).toBeVisible();
   expect(api.seen.deleted).toEqual([TID]);
+});
+
+test("screenshots shared from the Android app land in the message box", async ({ page }) => {
+  await mockApi(page);
+  const png = "data:image/png;base64," + require("fs").readFileSync(SHOT).toString("base64");
+  // Shared before the password was entered: waits, then appears once the chat opens.
+  await page.goto("/sales-chat.html");
+  await page.evaluate((data) => { window.__doottShared = [{ name: "wa1.png", type: "image/png", data }]; }, png);
+  await page.getByLabel("Team password").fill("right-password");
+  await page.getByRole("button", { name: "Open assistant" }).click();
+  await expect(page.getByAltText("Screenshot 1")).toBeVisible();
+  // Shared while the chat is open.
+  await page.evaluate((data) => window.doottShare([{ name: "wa2.png", type: "image/png", data }]), png);
+  await expect(page.getByAltText("Screenshot 2")).toBeVisible();
+  await expect(page.getByRole("button", { name: "Send" })).toBeEnabled();
 });
 
 test("users outside the sales team see a clear message", async ({ page }) => {
