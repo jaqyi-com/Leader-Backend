@@ -7,6 +7,7 @@
 // assistant keeps a case file of the lead (transcript, stage, wants), checks Doott's live data and
 // answers with coaching plus ready-to-paste WhatsApp replies.
 //
+//   POST   /api/sales-chat/unlock        → { password } → { token } (public, rate-limited)
 //   GET    /api/sales-chat/me            → who you are, whether you may use it, which model answers
 //   GET    /api/sales-chat/threads       → your chats, newest first (?q= filters by title)
 //   GET    /api/sales-chat/threads/:id   → one chat with its messages
@@ -16,12 +17,16 @@
 //                                          images[] (0–8). Answers with NDJSON lines:
 //                                          {type:"stage",stage} … then {type:"done",thread,messages} or {type:"error",error,code}
 //
-// Access: signed-in Doott users whose email is in SALES_CHAT_EMAILS or ADMIN_EMAIL (comma-separated).
+// Access: the sales team enters one team password (the same as Doott's registration password) at
+// POST /api/sales-chat/unlock and gets a session for the shared "Doott Sales Team" account, so all
+// salespeople see the same chats. Doott users listed in SALES_CHAT_EMAILS / ADMIN_EMAIL (or in
+// app.sales_chat_members) may also use it with their own login.
 // The global JWT guard in server.js has already authenticated the request.
 // Screenshots stay in memory for the request only; they are never stored or logged. Only the text the
 // assistant read from them is kept, in the salesperson's own chat.
 // ============================================================
 
+const crypto = require("crypto");
 const express = require("express");
 const multer = require("multer");
 const authService = require("../services/authService");
@@ -51,10 +56,30 @@ function isSalesTeam(email) {
   return Boolean(e) && [...emailList(process.env.SALES_CHAT_EMAILS), ...emailList(process.env.ADMIN_EMAIL)].includes(e);
 }
 
-/** Listed in SALES_CHAT_EMAILS / ADMIN_EMAIL, or joined from the sign-up page with the registration password. */
+// The shared account behind the team password. Its address is internal (never receives email).
+const TEAM_EMAIL = () => String(process.env.SALES_CHAT_TEAM_EMAIL || "sales-team@doott.internal").toLowerCase();
+
+/** The team account, created on first use with a random password nobody knows (login only via /unlock). */
+async function teamAccount() {
+  let user = await db.findUserByEmail(TEAM_EMAIL());
+  if (!user) {
+    try {
+      await authService.registerWithEmail(
+        { name: "Doott Sales Team", email: TEAM_EMAIL(), password: crypto.randomBytes(24).toString("base64url"), orgName: "Doott Sales Team" },
+        { sendWelcome: false },
+      );
+    } catch (err) {
+      if (err.statusCode !== 409) throw err; // created by a parallel request
+    }
+    user = await db.findUserByEmail(TEAM_EMAIL());
+  }
+  return user;
+}
+
+/** The team account, listed in SALES_CHAT_EMAILS / ADMIN_EMAIL, or in app.sales_chat_members. */
 async function hasAccess(user) {
   if (!user?.userId || user.via === "api_key") return false;
-  if (isSalesTeam(user.email)) return true;
+  if (String(user.email || "").toLowerCase() === TEAM_EMAIL() || isSalesTeam(user.email)) return true;
   const row = await db.one("SELECT user_id FROM app.sales_chat_members WHERE user_id = $1", [String(user.userId)]);
   return Boolean(row);
 }
@@ -64,7 +89,7 @@ async function requireSalesTeam(req, res, next) {
   if (req.user.via === "api_key") return res.status(403).json({ error: "API keys cannot use the sales assistant." });
   try {
     if (!(await hasAccess(req.user))) {
-      return res.status(403).json({ error: "This account is not on the Doott sales team. Create your account here with the registration password.", code: "NOT_SALES_TEAM" });
+      return res.status(403).json({ error: "This account is not on the Doott sales team. Lock the assistant and enter the team password.", code: "NOT_SALES_TEAM" });
     }
   } catch (err) {
     logger.error(`[SalesChat] access: ${err.message}`);
@@ -146,43 +171,20 @@ function historyFor(messages) {
 }
 
 // ── Routes ──────────────────────────────────────────────────────────────────
-// Sign-up, same rules as Doott's register page: the registration password is required. A new email
-// creates a Doott account; an existing account joins the team when its own password is right.
-// Public route (see PUBLIC_PATH_PREFIXES in server.js), rate-limited like /api/auth/register.
-router.post("/register", authLimiter, async (req, res) => {
-  const b = req.body || {};
-  const name = str(b.name, 80);
-  const email = str(b.email, 200).toLowerCase();
-  const password = String(b.password ?? "");
-  if (!inviteCodeMatches(String(b.inviteCode ?? ""))) {
-    return res.status(403).json({ error: "Wrong registration password. Ask the admin for it.", code: "INVALID_INVITE_CODE" });
+// Team password → a session for the shared team account. Same password as Doott's register page.
+// Public route (see PUBLIC_PATH_PREFIXES in server.js), rate-limited like /api/auth/login.
+router.post("/unlock", authLimiter, async (req, res) => {
+  if (!inviteCodeMatches(String(req.body?.password ?? ""))) {
+    return res.status(403).json({ error: "Wrong password.", code: "WRONG_PASSWORD" });
   }
-  if (!name || !email || !password) return res.status(400).json({ error: "Name, email and password are required." });
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return res.status(400).json({ error: "Enter a valid email address." });
-  if (password.length < 8) return res.status(400).json({ error: "Password must be at least 8 characters." });
   try {
-    let joinedExisting = false;
-    if (await db.findUserByEmail(email)) {
-      joinedExisting = true;
-    } else {
-      await authService.registerWithEmail({ name, email, password, orgName: str(b.orgName, 120) || "Doott Sales" });
-    }
-    let session;
-    try {
-      session = await authService.loginWithEmail({ email, password });
-    } catch (err) {
-      if (joinedExisting) {
-        return res.status(409).json({ error: "A Doott account with this email already exists. Enter that account's password to join, or sign in.", code: "ACCOUNT_EXISTS" });
-      }
-      throw err;
-    }
-    const userId = String(session.user?._id || session.user?.id || "");
-    await db.exec("INSERT INTO app.sales_chat_members (user_id, email) VALUES ($1, $2) ON CONFLICT (user_id) DO NOTHING", [userId, email]);
-    logger.info(`[SalesChat] team member added user=${userId} existing=${joinedExisting}`);
-    res.status(201).json({ token: session.token, user: session.user, joined_existing: joinedExisting });
+    const user = await teamAccount();
+    const membership = await db.firstMembership(user._id).catch(() => null);
+    const orgId = user.defaultOrgId || membership?.orgId || null;
+    res.json({ token: authService.generateToken(user, orgId, "member") });
   } catch (err) {
-    logger.error(`[SalesChat] register: ${err.message}`);
-    res.status(err.statusCode && err.statusCode < 500 ? err.statusCode : 500).json({ error: err.statusCode && err.statusCode < 500 ? err.message : "Could not create the account. Please try again." });
+    logger.error(`[SalesChat] unlock: ${err.message}`);
+    res.status(500).json({ error: "Could not open the assistant. Please try again." });
   }
 });
 
@@ -282,7 +284,9 @@ router.post("/chat", requireSalesTeam, uploadImages, async (req, res) => {
     logger.error(`[SalesChat] load: ${err.message}`);
     return res.status(500).json({ error: "Could not load the chat." });
   }
-  const quotaError = takeQuota(req.user.userId);
+  // Per device: the whole team shares one account, so one busy salesperson must not block the rest.
+  const device = str(req.get("x-sales-device"), 64).replace(/[^\w-]/g, "") || req.ip || "";
+  const quotaError = takeQuota(`${req.user.userId}:${device}`);
   if (quotaError) return res.status(429).json({ error: quotaError });
 
   // From here on the answer streams: one JSON object per line.

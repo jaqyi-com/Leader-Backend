@@ -356,37 +356,43 @@ test("sales assistant API", { skip }, async (t) => {
     assert.equal(n.rows[0].n, 0, "messages go with the chat");
   });
 
-  await t.test("sign-up needs the registration password and gives access", async () => {
-    const reg = (body) => stack.http("POST", "/api/sales-chat/register", { body });
-    const nu = { name: "New Seller", email: "new.seller@example.test", password: "Str0ng!pass" };
-
-    const wrong = await reg({ ...nu, inviteCode: "nope" });
+  await t.test("the team password opens the shared team account; no sign-up", async () => {
+    const unlock = (password) => stack.http("POST", "/api/sales-chat/unlock", { body: { password } });
+    const wrong = await unlock("nope");
     assert.equal(wrong.status, 403);
-    assert.equal(wrong.json.code, "INVALID_INVITE_CODE");
-    assert.equal((await stack.http("POST", "/api/auth/login", { body: { email: nu.email, password: nu.password } })).status, 401, "no account was created");
-    assert.equal((await reg({ ...nu, inviteCode: "team-code-123", password: "short" })).status, 400);
-    assert.equal((await reg({ ...nu, inviteCode: "team-code-123", email: "not-an-email" })).status, 400);
+    assert.equal(wrong.json.code, "WRONG_PASSWORD");
+    assert.equal((await unlock("")).status, 403);
+    assert.equal((await stack.http("POST", "/api/sales-chat/register", { body: { inviteCode: "team-code-123" } })).status, 401, "no sign-up route");
 
-    const ok = await reg({ ...nu, inviteCode: "team-code-123" });
-    assert.equal(ok.status, 201, JSON.stringify(ok.json));
-    assert.equal(ok.json.joined_existing, false);
-    const me = await stack.http("GET", "/api/sales-chat/me", { token: ok.json.token });
+    const a = await unlock("team-code-123");
+    assert.equal(a.status, 200);
+    const me = await stack.http("GET", "/api/sales-chat/me", { token: a.json.token });
     assert.equal(me.json.allowed, true);
-    assert.equal(me.json.email, nu.email);
-    assert.ok((await chat(ok.json.token, { text: "Lead asked: B2B or B2C?" })).done, "the new member can use the assistant");
-    // Same login works on the main site.
-    assert.equal((await stack.http("POST", "/api/auth/login", { body: { email: nu.email, password: nu.password } })).status, 200);
+    assert.equal(me.json.email, "sales-team@doott.internal");
 
-    // An existing Doott account joins with its own password; a wrong one is refused.
-    const existing = await stack.newUser("existing");
-    assert.equal((await stack.http("GET", "/api/sales-chat/me", { token: existing.token })).json.allowed, false);
-    const bad = await reg({ name: "x", email: existing.email, password: "WrongPass!123", inviteCode: "team-code-123" });
-    assert.equal(bad.status, 409);
-    assert.equal(bad.json.code, "ACCOUNT_EXISTS");
-    const join = await reg({ name: "x", email: existing.email, password: existing.password, inviteCode: "team-code-123" });
-    assert.equal(join.status, 201);
-    assert.equal(join.json.joined_existing, true);
-    assert.equal((await stack.http("GET", "/api/sales-chat/me", { token: existing.token })).json.allowed, true);
+    // A second salesperson (another unlock) is the same account and sees the same chats.
+    const r = await chat(a.json.token, { text: "Lead asked: B2B or B2C?" });
+    assert.ok(r.done);
+    const b = await unlock("team-code-123");
+    const list = await stack.http("GET", "/api/sales-chat/threads", { token: b.json.token });
+    assert.deepEqual(list.json.threads.map((t) => t.id), [r.done.thread.id]);
+    const users = await stack.pg.pool.query("SELECT count(*)::int AS n FROM app.users WHERE email = 'sales-team@doott.internal'");
+    assert.equal(users.rows[0].n, 1, "one team account");
+  });
+
+  await t.test("usage limits count per device on the shared account", async () => {
+    const tok = (await stack.http("POST", "/api/sales-chat/unlock", { body: { password: "team-code-123" } })).json.token;
+    const send = async (device) => {
+      const form = new FormData();
+      form.append("text", "hi");
+      const res = await fetch(stack.base + "/api/sales-chat/chat", { method: "POST", headers: { authorization: `Bearer ${tok}`, "x-sales-device": device }, body: form });
+      await res.text();
+      return res.status;
+    };
+    let last;
+    for (let i = 0; i < HOURLY + 1; i++) { last = await send("phone-a"); if (last === 429) break; }
+    assert.equal(last, 429, "phone A hit its hourly limit");
+    assert.equal(await send("phone-b"), 200, "phone B still works");
   });
 
   await t.test("the hourly limit per user is enforced", async () => {

@@ -229,6 +229,7 @@ async function resetPassword(token, newPassword) {
 }
 
 module.exports = {
+  generateToken,
   registerWithEmail,
   loginWithEmail,
   handleGoogleOAuth,

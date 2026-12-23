@@ -70,19 +70,15 @@ async function mockApi(page, { allowed = true, chatError = null } = {}) {
     const r = await route.fetch({ url: new URL("/sales-chat.html", route.request().url()).toString() });
     await route.fulfill({ response: r });
   });
-  await page.route("**/api/auth/login", async (route) => {
+  await page.route("**/api/sales-chat/unlock", async (route) => {
     const b = route.request().postDataJSON();
-    await route.fulfill(b.password === "right-password" ? { json: { token: "tok-123", user: { email: b.email } } } : { status: 401, json: { error: "Invalid email or password." } });
-  });
-  await page.route("**/api/sales-chat/register", async (route) => {
-    const b = route.request().postDataJSON();
-    seen.register = b;
-    await route.fulfill(b.inviteCode === "right-code"
-      ? { status: 201, json: { token: "tok-new", user: { email: b.email }, joined_existing: false } }
-      : { status: 403, json: { error: "Wrong registration password. Ask the admin for it.", code: "INVALID_INVITE_CODE" } });
+    seen.unlock = b;
+    await route.fulfill(b.password === "right-password"
+      ? { json: { token: "tok-123" } }
+      : { status: 403, json: { error: "Wrong password.", code: "WRONG_PASSWORD" } });
   });
   await page.route("**/api/sales-chat/me", (route) => route.fulfill({
-    json: { email: "seller@example.test", allowed, ai: { provider: "gemini", model: "gemini-3.8-flash", configured: true }, limits: { per_hour: 60, per_day_team: 400, max_images: 8 } },
+    json: { email: "sales-team@doott.internal", allowed, ai: { provider: "gemini", model: "gemini-3.8-flash", configured: true }, limits: { per_hour: 60, per_day_team: 400, max_images: 8 } },
   }));
   await page.route(/\/api\/sales-chat\/threads(\/[0-9a-f]+)?(\?.*)?$/, async (route) => {
     const req = route.request();
@@ -114,19 +110,24 @@ async function mockApi(page, { allowed = true, chatError = null } = {}) {
 
 async function signIn(page, password = "right-password") {
   await page.goto("/sales-chat.html");
-  await page.getByLabel("Doott email").fill("seller@example.test");
-  await page.getByLabel("Password").fill(password);
-  await page.getByRole("button", { name: "Sign in" }).click();
+  await page.getByLabel("Team password").fill(password);
+  await page.getByRole("button", { name: "Open assistant" }).click();
 }
 
 test("send screenshots, get coaching and replies, copy, follow up, case file", async ({ page, context }) => {
   await context.grantPermissions(["clipboard-read", "clipboard-write"]);
   const api = await mockApi(page);
 
-  await signIn(page, "wrong");
-  await expect(page.getByRole("alert")).toHaveText("Invalid email or password.");
-  await page.getByLabel("Password").fill("right-password");
-  await page.getByRole("button", { name: "Sign in" }).click();
+  // Only the team password: no email, no account.
+  await page.goto("/sales-chat.html");
+  await expect(page.getByLabel("Email")).toHaveCount(0);
+  await page.getByLabel("Team password").fill("wrong");
+  await page.getByRole("button", { name: "Open assistant" }).click();
+  await expect(page.getByRole("alert")).toHaveText("Wrong password.");
+  await expect(page.getByLabel("Team password")).toHaveValue("");
+  await page.getByLabel("Team password").fill("right-password");
+  await page.getByRole("button", { name: "Open assistant" }).click();
+  expect(api.seen.unlock).toEqual({ password: "right-password" });
 
   await expect(page.getByRole("heading", { name: "Which lead are we working on?" })).toBeVisible();
   await expect(page.getByRole("button", { name: "Send" })).toBeDisabled();
@@ -216,38 +217,12 @@ test("a saved chat opens from its link and can be deleted", async ({ page }) => 
   expect(api.seen.deleted).toEqual([TID]);
 });
 
-test("create an account with the registration password", async ({ page }) => {
-  const api = await mockApi(page);
-  await page.goto("/sales-chat.html");
-  await page.getByRole("tab", { name: "Create account" }).click();
-
-  // Wrong registration password: the form comes back to the first step with the error.
-  await page.getByLabel("Registration password").fill("wrong-code");
-  await page.getByRole("button", { name: "Continue" }).click();
-  await page.getByLabel("Full name").fill("Priya Sales");
-  await page.getByLabel("Email").fill("priya@example.test");
-  await page.getByLabel("Password", { exact: true }).fill("Str0ng!pass");
-  await expect(page.getByText("Strong password")).toBeVisible();
-  await page.getByRole("button", { name: "Create account" }).click();
-  await expect(page.getByRole("alert")).toHaveText("Wrong registration password. Ask the admin for it.");
-  await expect(page.getByLabel("Registration password")).toHaveValue("");
-
-  // Right one: the details are kept, the account is created and the chat opens.
-  await page.getByLabel("Registration password").fill("right-code");
-  await page.getByRole("button", { name: "Continue" }).click();
-  await expect(page.getByLabel("Email")).toHaveValue("priya@example.test");
-  await page.getByRole("button", { name: "Create account" }).click();
-  await expect(page.getByRole("heading", { name: "Which lead are we working on?" })).toBeVisible();
-  expect(api.seen.register).toEqual({ name: "Priya Sales", email: "priya@example.test", password: "Str0ng!pass", inviteCode: "right-code" });
-  expect(await page.evaluate(() => localStorage.getItem("doott_sales_token"))).toBe("tok-new");
-});
-
 test("users outside the sales team see a clear message", async ({ page }) => {
   await mockApi(page, { allowed: false });
   await signIn(page);
   await expect(page.getByText("This tool is only for the Doott sales team.")).toBeVisible();
-  await page.getByRole("button", { name: "Sign out" }).click();
-  await expect(page.getByLabel("Doott email")).toBeVisible();
+  await page.getByRole("button", { name: "Lock" }).click();
+  await expect(page.getByLabel("Team password")).toBeVisible();
 });
 
 test("AI errors are shown and the message is kept for another try", async ({ page }) => {

@@ -15,7 +15,7 @@ export class ApiError extends Error {
 }
 
 async function call(method, path, { body, form, timeoutMs = 300000 } = {}) {
-  const headers = {};
+  const headers = { "x-sales-device": deviceId() };
   const token = getToken();
   if (token) headers.authorization = `Bearer ${token}`;
   if (body !== undefined) headers["content-type"] = "application/json";
@@ -37,8 +37,17 @@ async function call(method, path, { body, form, timeoutMs = 300000 } = {}) {
   return json;
 }
 
-export const login = (email, password) => call("POST", "/auth/login", { body: { email, password }, timeoutMs: 30000 });
-export const register = (body) => call("POST", "/sales-chat/register", { body, timeoutMs: 30000 });
+export const unlock = (password) => call("POST", "/sales-chat/unlock", { body: { password }, timeoutMs: 30000 });
+
+/** A random id for this browser: usage limits count per device (the whole team shares one account). */
+export function deviceId() {
+  let id = localStorage.getItem("doott_sales_device");
+  if (!id) {
+    id = (crypto.randomUUID?.() || `${Date.now()}-${Math.random()}`).replace(/[^\w-]/g, "");
+    localStorage.setItem("doott_sales_device", id);
+  }
+  return id;
+}
 export const me = () => call("GET", "/sales-chat/me", { timeoutMs: 30000 });
 export const threads = (q = "") => call("GET", `/sales-chat/threads${q ? `?q=${encodeURIComponent(q)}` : ""}`, { timeoutMs: 30000 });
 export const thread = (id) => call("GET", `/sales-chat/threads/${encodeURIComponent(id)}`, { timeoutMs: 30000 });
@@ -51,7 +60,7 @@ export const deleteThread = (id) => call("DELETE", `/sales-chat/threads/${encode
  * onStage(stage) is called for each stage; resolves with the "done" event.
  */
 export async function chat(form, onStage, timeoutMs = 300000) {
-  const headers = {};
+  const headers = { "x-sales-device": deviceId() };
   const token = getToken();
   if (token) headers.authorization = `Bearer ${token}`;
   let res;

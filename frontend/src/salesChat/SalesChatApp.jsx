@@ -70,106 +70,51 @@ function CopyButton({ text, label = "Copy", className = "" }) {
   );
 }
 
-// ── Sign-in and sign-up (same accounts and registration password as doott.jaqyi.com) ──
-const inputCls = "mb-4 w-full rounded-lg border border-border bg-surface-2 px-3 py-2.5 text-text outline-none focus:border-accent";
-const labelCls = "mb-1 block text-sm font-medium text-text-2";
-
-function strengthOf(pw) {
-  if (!pw) return null;
-  const score = [pw.length >= 8, /[A-Z]/.test(pw) && /[a-z]/.test(pw), /\d/.test(pw), /[^A-Za-z0-9]/.test(pw)].filter(Boolean).length;
-  return [null, ["Weak", "text-red-600"], ["Fair", "text-amber-600"], ["Good", "text-sky-600"], ["Strong", "text-green-600"]][score];
-}
-
+// ── Team password ───────────────────────────────────────────────────────────
 function Login({ onDone }) {
-  const [tab, setTab] = useState("signin");          // signin | code | details
-  const [f, setF] = useState({ email: "", password: "", name: "", inviteCode: "" });
+  const [password, setPassword] = useState("");
   const [show, setShow] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
-  const set = (k) => (e) => setF((x) => ({ ...x, [k]: e.target.value }));
-  const go = (t) => { setTab(t); setError(""); };
-  const strength = strengthOf(f.password);
-
   async function submit(e) {
     e.preventDefault();
-    setError("");
-    if (tab === "code") { if (f.inviteCode.trim()) go("details"); return; }
     setBusy(true);
+    setError("");
     try {
-      const r = tab === "signin"
-        ? await api.login(f.email.trim(), f.password)
-        : await api.register({ name: f.name.trim(), email: f.email.trim(), password: f.password, inviteCode: f.inviteCode });
+      const r = await api.unlock(password);
       api.setToken(r.token);
       onDone();
     } catch (err) {
-      if (err.code === "INVALID_INVITE_CODE") { setTab("code"); setF((x) => ({ ...x, inviteCode: "" })); }
       setError(err.message);
+      setPassword("");
     } finally {
       setBusy(false);
     }
   }
-
-  const signup = tab !== "signin";
   return (
-    <div className="flex min-h-dvh items-center justify-center bg-background px-4 py-8">
+    <div className="flex min-h-dvh items-center justify-center bg-background px-4">
       <form onSubmit={submit} className="w-full max-w-sm rounded-2xl border border-border bg-surface p-6 shadow-sm">
-        <div className="mb-5 flex items-center gap-2.5">
+        <div className="mb-6 flex items-center gap-2.5">
           <img src={logo} alt="" className="h-9 w-9 rounded-lg" />
           <div>
             <p className="text-lg font-bold text-text">Sales Assistant</p>
             <p className="text-xs text-text-3">Doott sales team only</p>
           </div>
         </div>
-        <div className="mb-5 flex rounded-lg border border-border bg-surface-2 p-0.5" role="tablist">
-          {[["signin", "Sign in"], ["code", "Create account"]].map(([t, l]) => (
-            <button key={t} type="button" role="tab" aria-selected={t === "signin" ? !signup : signup} onClick={() => go(t)}
-              className={`flex-1 rounded-md py-1.5 text-sm font-semibold ${(t === "signin" ? !signup : signup) ? "bg-surface text-text shadow-sm" : "text-text-3"}`}>
-              {l}
-            </button>
-          ))}
+        <label className="mb-1 block text-sm font-medium text-text-2" htmlFor="password">Team password</label>
+        <div className="relative mb-4">
+          <input id="password" type={show ? "text" : "password"} autoComplete="current-password" required autoFocus
+            value={password} onChange={(e) => setPassword(e.target.value)}
+            className="w-full rounded-lg border border-border bg-surface-2 px-3 py-2.5 pr-14 text-text outline-none focus:border-accent" />
+          <button type="button" onClick={() => setShow((v) => !v)} className="absolute right-2 top-1/2 -translate-y-1/2 px-1.5 text-xs font-semibold text-text-3 hover:text-text">
+            {show ? "Hide" : "Show"}
+          </button>
         </div>
-
-        {tab === "code" && (
-          <>
-            <p className="mb-4 text-sm text-text-2">Enter the registration password you got from the admin. It is the same one used on doott.jaqyi.com.</p>
-            <label className={labelCls} htmlFor="invite">Registration password</label>
-            <input id="invite" type="password" autoComplete="off" required autoFocus value={f.inviteCode} onChange={set("inviteCode")} className={inputCls} />
-          </>
-        )}
-
-        {tab === "details" && (
-          <>
-            <button type="button" onClick={() => go("code")} className="mb-3 text-xs font-semibold text-text-3 hover:text-text">← Registration password</button>
-            <label className={labelCls} htmlFor="name">Full name</label>
-            <input id="name" autoComplete="name" required autoFocus value={f.name} onChange={set("name")} className={inputCls} />
-          </>
-        )}
-
-        {tab !== "code" && (
-          <>
-            <label className={labelCls} htmlFor="email">{signup ? "Email" : "Doott email"}</label>
-            <input id="email" type="email" autoComplete="username" required value={f.email} onChange={set("email")} className={inputCls} />
-            <label className={labelCls} htmlFor="password">Password</label>
-            <div className="relative mb-1">
-              <input id="password" type={show ? "text" : "password"} autoComplete={signup ? "new-password" : "current-password"} required
-                minLength={signup ? 8 : undefined} value={f.password} onChange={set("password")} className={`${inputCls} mb-0 pr-14`} />
-              <button type="button" onClick={() => setShow((v) => !v)} className="absolute right-2 top-1/2 -translate-y-1/2 px-1.5 text-xs font-semibold text-text-3 hover:text-text">
-                {show ? "Hide" : "Show"}
-              </button>
-            </div>
-            <div className="mb-4 flex justify-between text-xs">
-              {signup
-                ? <span className={strength ? strength[1] : "text-text-3"}>{strength ? `${strength[0]} password` : "At least 8 characters"}</span>
-                : <a href="https://doott.jaqyi.com/forgot-password" target="_blank" rel="noreferrer" className="font-semibold text-text-3 hover:text-text">Forgot password?</a>}
-            </div>
-          </>
-        )}
-
         {error && <p role="alert" className="mb-3 rounded-lg bg-red-500/10 px-3 py-2 text-sm text-red-600 dark:text-red-400">{error}</p>}
         <button disabled={busy} className="flex w-full items-center justify-center gap-2 rounded-lg bg-accent py-2.5 font-semibold text-white disabled:opacity-60">
-          {busy ? <Loader2 size={16} className="animate-spin" /> : null} {tab === "signin" ? "Sign in" : tab === "code" ? "Continue" : "Create account"}
+          {busy ? <Loader2 size={16} className="animate-spin" /> : null} Open assistant
         </button>
-        {signup && <p className="mt-3 text-center text-xs text-text-3">Already have a Doott account? Use it here: it joins the sales team.</p>}
+        <p className="mt-3 text-center text-xs text-text-3">Ask the admin for the password.</p>
       </form>
     </div>
   );
@@ -235,8 +180,8 @@ function Sidebar({ threads, activeId, onSelect, onNew, onDelete, email, onSignOu
           ))}
         </nav>
         <div className="flex items-center gap-2 border-t border-border px-3 py-2.5">
-          <span className="min-w-0 flex-1 truncate text-xs text-text-3">{email}</span>
-          <button onClick={onSignOut} aria-label="Sign out" className="rounded-lg p-1.5 text-text-2 hover:bg-surface-2"><LogOut size={16} /></button>
+          <span className="min-w-0 flex-1 truncate text-xs text-text-3">{email?.endsWith("@doott.internal") ? "Doott sales team · shared chats" : email}</span>
+          <button onClick={onSignOut} aria-label="Lock" title="Lock" className="rounded-lg p-1.5 text-text-2 hover:bg-surface-2"><LogOut size={16} /></button>
         </div>
       </aside>
     </>
@@ -488,10 +433,10 @@ export default function SalesChatApp() {
         <div className="w-full max-w-sm rounded-2xl border border-border bg-surface p-6 text-center">
           <img src={logo} alt="" className="mx-auto mb-3 h-10 w-10 rounded-lg" />
           <p className="mb-1 font-semibold text-text">{session.status === "denied" ? "This tool is only for the Doott sales team." : "Could not connect."}</p>
-          <p className="mb-4 text-sm text-text-3">{session.status === "denied" ? `Signed in as ${session.me?.email}. Sign out and use "Create account" with the registration password to join.` : session.error}</p>
+          <p className="mb-4 text-sm text-text-3">{session.status === "denied" ? "Lock the assistant and enter the team password." : session.error}</p>
           <div className="flex justify-center gap-2">
             {session.status === "error" && <button onClick={loadMe} className="rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-white">Try again</button>}
-            <button onClick={signOut} className="rounded-lg border border-border px-4 py-2 text-sm font-semibold text-text">Sign out</button>
+            <button onClick={signOut} className="rounded-lg border border-border px-4 py-2 text-sm font-semibold text-text">Lock</button>
           </div>
         </div>
       </div>

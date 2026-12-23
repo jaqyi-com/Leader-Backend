@@ -108,7 +108,7 @@ validateCredentials();
 // ============================================================
 const PUBLIC_PATH_PREFIXES = [
   "/api/auth",                  // all auth & OAuth routes
-  "/api/sales-chat/register",   // sales assistant sign-up (checks the registration password itself)
+  "/api/sales-chat/unlock",     // sales assistant: team password → session (checks the password itself)
   "/api/track",                 // page-view tracker (no auth needed)
   "/api/features",              // active feature flags map (publicly readable)
   "/api-docs",                  // public API documentation page (no auth needed)
