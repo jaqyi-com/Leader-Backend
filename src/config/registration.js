@@ -52,4 +52,4 @@ function checkRegistration(inviteCode) {
   return null;
 }
 
-module.exports = { registrationMode, checkRegistration };
+module.exports = { registrationMode, checkRegistration, inviteCodeMatches };

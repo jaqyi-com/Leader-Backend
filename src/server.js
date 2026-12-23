@@ -48,6 +48,7 @@ const ALLOWED_ORIGINS = [
   "http://localhost:3000",
   "https://leader-backend-oty3.vercel.app", // Explicitly allow current production frontend
   "https://doott.jaqyi.com",               // Production frontend domain
+  "https://chat.doott.jaqyi.com",          // Sales assistant (internal, src/salesChat)
   cleanFrontendUrl,
   cleanCorsOrigin,
 ].filter(Boolean);
@@ -107,6 +108,7 @@ validateCredentials();
 // ============================================================
 const PUBLIC_PATH_PREFIXES = [
   "/api/auth",                  // all auth & OAuth routes
+  "/api/sales-chat/register",   // sales assistant sign-up (checks the registration password itself)
   "/api/track",                 // page-view tracker (no auth needed)
   "/api/features",              // active feature flags map (publicly readable)
   "/api-docs",                  // public API documentation page (no auth needed)
@@ -273,6 +275,7 @@ app.use("/api/track",     require("./routes/tracker"));
 app.use("/api", require("./routes/featureFlags"));
 app.use("/api/payments", require("./routes/payments"));
 app.use(mcpOAuth.apiRouter);               // /api/mcp/* — consent page + connected apps (Doott login)
+app.use("/api/sales-chat", require("./salesChat/routes")); // internal sales assistant (chat.doott.jaqyi.com)
 
 
 

@@ -15,7 +15,7 @@ const crypto = require("crypto");
 const bcrypt = require("bcryptjs");
 const { getPool } = require("./cloudSql");
 
-const SCHEMA_VERSION = 2;
+const SCHEMA_VERSION = 4;
 
 const SCHEMA_SQL = `
 CREATE SCHEMA IF NOT EXISTS app;
@@ -179,6 +179,37 @@ CREATE TABLE IF NOT EXISTS app.page_views (
 );
 CREATE INDEX IF NOT EXISTS page_views_created_idx ON app.page_views (created_at DESC);
 CREATE INDEX IF NOT EXISTS page_views_session_idx ON app.page_views (session_id, created_at DESC);
+
+-- v3: sales assistant chats (src/salesChat). One thread per lead; screenshots are never stored, only the
+-- text the assistant read from them.
+CREATE TABLE IF NOT EXISTS app.sales_chat_threads (
+  id          text PRIMARY KEY,
+  user_id     text NOT NULL,
+  title       text NOT NULL DEFAULT 'New chat',
+  state       jsonb NOT NULL DEFAULT '{}'::jsonb,
+  checks      jsonb NOT NULL DEFAULT '[]'::jsonb,
+  created_at  timestamptz NOT NULL DEFAULT now(),
+  updated_at  timestamptz NOT NULL DEFAULT now()
+);
+CREATE INDEX IF NOT EXISTS sales_chat_threads_user_idx ON app.sales_chat_threads (user_id, updated_at DESC);
+CREATE TABLE IF NOT EXISTS app.sales_chat_messages (
+  id          text PRIMARY KEY,
+  thread_id   text NOT NULL REFERENCES app.sales_chat_threads (id) ON DELETE CASCADE,
+  role        text NOT NULL,
+  text        text NOT NULL DEFAULT '',
+  images      integer NOT NULL DEFAULT 0,
+  data        jsonb NOT NULL DEFAULT '{}'::jsonb,
+  created_at  timestamptz NOT NULL DEFAULT now()
+);
+CREATE INDEX IF NOT EXISTS sales_chat_messages_thread_idx ON app.sales_chat_messages (thread_id, created_at);
+
+-- v4: people who joined the sales team from the assistant's sign-up page (with the registration
+-- password). SALES_CHAT_EMAILS / ADMIN_EMAIL still give access too.
+CREATE TABLE IF NOT EXISTS app.sales_chat_members (
+  user_id     text PRIMARY KEY,
+  email       text NOT NULL,
+  created_at  timestamptz NOT NULL DEFAULT now()
+);
 `;
 
 // ── ids ──────────────────────────────────────────────────────────────────────

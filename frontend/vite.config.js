@@ -38,6 +38,11 @@ export default defineConfig({
     // Source maps for error tracking in production (set to false if you want smaller build)
     sourcemap: false,
     rollupOptions: {
+      // Two pages: the Doott app, and the internal sales assistant (served on chat.doott.jaqyi.com).
+      input: {
+        main: "index.html",
+        "sales-chat": "sales-chat.html",
+      },
       output: {
         // Manual chunking as function — required by Vite 8 / rolldown
         manualChunks(id) {
