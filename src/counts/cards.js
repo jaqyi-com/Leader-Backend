@@ -9,7 +9,10 @@
  * `kindCond` (optional per card) restricts which aggregate rows a card may sum.
  */
 // PostgreSQL allows at most 1664 columns in a SELECT list, so the cards are counted in batches.
-const CARDS_PER_QUERY = 1000;
+// Cards counted per query. Each card is one aggregate column, and Postgres allows at most 1664 entries in
+// a target list (the aggregate's FILTER inputs count too): 1000 broke once cities were back-filled
+// (run 25, 2026-12-21: "target lists can have at most 1664 entries").
+const CARDS_PER_QUERY = 400;
 
 async function countCards(db, aggSql, cards, whereFor) {
   const out = [];

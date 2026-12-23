@@ -130,4 +130,4 @@ function matchCity(kind, city, country) {
   return hit ? { name: hit.name, state: hit.state, count: hit.count } : null;
 }
 
-module.exports = { playbook, liveNumbers, refresh, matchCategories, matchCity, countryKey, tokens, score };
+module.exports = { playbook, liveNumbers, refresh, snapshot, matchCategories, matchCity, countryKey, tokens, score };

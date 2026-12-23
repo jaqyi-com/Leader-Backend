@@ -1,8 +1,9 @@
 "use strict";
-// Sales assistant (/api/sales-chat): access rules, the chat flow (screenshots → case file → live data
-// checks → coaching + replies), saved chats, follow-up turns that remember the lead, errors and limits.
+// Sales assistant (/api/sales-chat): access rules, the agent flow (screenshots → case file → planned
+// look-ups in the live database → coaching + replies → number check), saved chats, follow-up turns
+// that remember the lead, errors and limits.
 // The AI is a fake OpenRouter-compatible server in this process, so nothing leaves the machine. The
-// data checks run against the hermetic stack's synthetic companies.
+// look-ups run against the hermetic stack's synthetic people and companies.
 
 const test = require("node:test");
 const assert = require("node:assert/strict");
@@ -56,31 +57,81 @@ test("the case file merges new facts and keeps what it already knew", () => {
   assert.equal(t.last_from, "us");
 });
 
-test("data requests: a state typed as a city is searched as a state; broad word roots", () => {
-  const { normalise, root } = require("../src/salesChat/dataChecks");
-  assert.deepEqual(normalise({ kind: "companies", terms: ["manufacturing"], city: "Gujarat", contact: "mobile" }),
-    { kind: "companies", terms: ["manufacturing"], city: "", state: "Gujarat", country: "India", contact: "mobile", noWebsite: false });
-  assert.equal(normalise({ terms: ["x"], city: "Surat", state: "Gujarat" }).city, "Surat");
-  assert.equal(normalise({ kind: "people", terms: [], no_website: true }).noWebsite, false, "no_website is for companies only");
-  assert.equal(root("manufacturing"), "manufactur");
-  assert.equal(root("wedding caterers"), "cater");
-  assert.equal(root("IT companies"), "");
+test("tool filters: a state typed as a city is searched as a state; labels and search queries", () => {
+  const t = require("../src/salesChat/tools");
+  const f = t.cleanFilters({ kind: "companies", category: "Manufacturing", city: "Gujarat", phone: "mobile" });
+  assert.deepEqual([f.city, f.state, f.code, f.country], ["", "Gujarat", "IN", "India"]);
+  assert.equal(t.labelOf(f), "companies · Manufacturing · Gujarat · valid mobile · India");
+  assert.deepEqual(t.apiQuery(f), { page: 1, limit: 1, f_country: "IN", f_industry_eq: "Manufacturing", f_state: "Gujarat", f_phone_status: "mobile" });
+  assert.equal(t.cleanFilters({ city: "Surat", state: "Gujarat" }).city, "Surat");
+  assert.equal(t.cleanFilters({ city: "bangalore" }).city, "Bengaluru");
+  assert.equal(t.cleanFilters({ kind: "people", website: "none" }).website, "", "website is for companies only");
+  const p = t.cleanFilters({ kind: "people", country: "usa", keyword: "HR", email: "deliverable" });
+  assert.deepEqual(t.apiQuery(p, 3), { page: 1, limit: 3, f_country: "US", f_job_title: "hr", f_email_status: "deliverable" });
+  assert.deepEqual(t.apiQuery(t.cleanFilters({ city: "Indore", website: "none" })), { page: 1, limit: 1, f_country: "IN", f_city: "Indore", f_website_empty: "true" });
 });
 
-test("the respond prompt carries the playbook, data checks, chat history and the new turn", () => {
-  const p = require("../src/salesChat/prompts");
-  const text = p.respondPrompt({
-    playbook: "PLAYBOOK-TEXT", liveNumbers: "LIVE-TEXT",
-    checks: [{ kind: "companies", terms: [], city: "Indore", country: "India", contact: "mobile", noWebsite: true, countryLabel: "India",
-      categories: [], cityCard: null, searches: [{ label: "all categories · Indore · valid mobile · no website · India", total: 1234, exact: false }] }],
-    state: { lead: { language: "hinglish" }, last_from: "us", transcript: [{ from: "us", text: "hi" }] },
-    history: [{ role: "user", text: "first question" }, { role: "assistant", text: "first answer" }],
-    text: "make it shorter", imageCount: 0, language: "auto", goal: "follow_up",
-  });
-  for (const s of ["PLAYBOOK-TEXT", "LIVE-TEXT", "(all categories) without a website in Indore", "rough database estimate only",
-    "Salesperson: first question", "You: first answer", '"""make it shorter"""', "follow-up", "hinglish", "lead has not answered"]) {
-    assert.ok(text.includes(s), `prompt should include ${s}`);
+test("samples say what a record holds, never names or contacts", () => {
+  const t = require("../src/salesChat/tools");
+  const line = t.sampleLine("companies", { business_name: "Shree Caterers", industry: "Caterers", city: "Pune", website: "", phone: "+919800000000",
+    phone_status: "valid", phone_line_type: "mobile", emails: "{owner@shree.example}", email_status: "deliverable" });
+  assert.equal(line, "a Caterers in Pune, with its name, no website; valid mobile, email (deliverable)");
+  const person = t.sampleLine("people", { full_name: "Rahul Kumar Sharma", job_title: "HR Manager", city: "Delhi", emails: "r@x.example", email_status: "risky", linked_url: "https://in.linkedin.com/in/x" });
+  assert.equal(person, "a HR Manager in Delhi, with full name; email (risky), LinkedIn URL");
+  assert.doesNotMatch(line + person, /Shree|Rahul|9800|@|linkedin\.com/);
+});
+
+test("an exact category count also gets a count over every related category (companies)", () => {
+  const { widen } = require("../src/salesChat/agent");
+  const t = require("../src/salesChat/tools");
+  assert.equal(t.root("Caterers- Wedding & Events"), "cater");
+  assert.equal(t.root("wedding caterers", "words"), "cater");
+  assert.equal(t.root("manufacturing companies", "words"), "manufactur");
+  assert.equal(t.root("Interior Decorators & Designers"), "interior");
+  assert.equal(t.root("CA firms", "words"), "");
+  const facts = [{ tool: "find_categories", args: { query: "wedding caterers" }, data: [{ name: "Caterers- Wedding & Events", count: 1024 }] }];
+  const count = { tool: "count", args: { kind: "companies", category: "Caterers- Wedding & Events", city: "Pune", phone: "mobile" } };
+  assert.deepEqual(widen([count], facts, new Set()), [{ tool: "count", args: { ...count.args, category: "", keyword: "cater" } }]);
+  // a wider count for ANOTHER niche in the same city does not count as planned (seen live: "decor" hid "cater")
+  assert.equal(widen([count, { tool: "count", args: { kind: "companies", keyword: "decor", city: "Pune", phone: "mobile" } }], facts, new Set()).length, 1);
+  // already planned (same root, same place), people, or already seen → nothing added
+  assert.deepEqual(widen([count, { tool: "count", args: { kind: "companies", keyword: "cater", city: "Pune" } }], facts, new Set()), []);
+  assert.deepEqual(widen([{ tool: "count", args: { kind: "people", category: "HR Manager" } }], [], new Set()), []);
+  const seen = new Set();
+  widen([count], facts, seen);
+  assert.deepEqual(widen([count], facts, seen), []);
+});
+
+test("the number check accepts rounded facts and catches invented numbers", () => {
+  const g = require("../src/salesChat/grounding");
+  const facts = ["United States: 89,85,420 people. People: 12,34,567 with a deliverable email.", "caterers · Pune: more than 10,000 (estimate about 14,200)", "Plan ₹179 lifetime; 20% off yearly"];
+  const bad = (text) => g.check({ message: "", replies: [{ text }] }, facts);
+  for (const ok of ["89.8 lakh people", "about 9 million", "89,85,420", "12.3 lakh deliverable emails", "10,000+ caterers", "₹179", "20% off", "call 9876543210 in 2026", "3 options"]) {
+    assert.deepEqual(bad(ok), [], ok);
   }
+  assert.deepEqual(bad("43.9M verified contacts"), ["43.9M"]);
+  assert.deepEqual(bad("50,000 caterers and 25% off"), ["50,000", "25%"]);
+  assert.deepEqual(g.check({ message: "We have 7,777 of them", replies: [], follow_up: { text: "Still 8,888 left" } }, facts), ["7,777", "8,888"]);
+});
+
+test("the plan and respond prompts carry the case file, facts, history and the new turn", () => {
+  const p = require("../src/salesChat/prompts");
+  const tools = require("../src/salesChat/tools");
+  const state = { lead: { language: "hinglish" }, wants: "caterers in Pune with mobile", last_from: "us", transcript: [{ from: "us", text: "hi" }] };
+  const history = [{ role: "user", text: "first question" }, { role: "assistant", text: "first answer" }];
+  const facts = [{ label: "L1", tool: "count", text: "companies · Caterers · Pune · valid mobile · India: 1,234 (exact, live)" }];
+  const known = [{ label: "L0", text: "India profile: 3,05,005 companies" }, { label: "L1", text: "old L1" }];
+  const plan = p.planPrompt({ state, history, text: "how many?", imageCount: 0, known, facts, round: 2, maxRounds: 3 });
+  for (const s of ["caterers in Pune with mobile", "Salesperson: first question", '"""how many?"""', "FACTS ALREADY KNOWN", "India profile", "RESULTS SO FAR", "[count] companies · Caterers"]) {
+    assert.ok(plan.includes(s), `plan prompt should include ${s}`);
+  }
+  assert.match(p.planSystem(tools.CATALOGUE), /5\. count \{kind/);
+  const text = p.respondPrompt({ playbook: "PLAYBOOK-TEXT", liveNumbers: "LIVE-TEXT", facts, known, state, history, text: "make it shorter", imageCount: 0, language: "auto", goal: "follow_up", fix: ["43.9M"] });
+  for (const s of ["PLAYBOOK-TEXT", "LIVE-TEXT", "Looked up now:\n- companies · Caterers · Pune · valid mobile · India: 1,234 (exact, live)", "Looked up earlier in this chat:\n- India profile",
+    "Salesperson: first question", "You: first answer", '"""make it shorter"""', "follow-up", "hinglish", "lead has not answered", "not in FACTS, LIVE NUMBERS or the PLAYBOOK: 43.9M"]) {
+    assert.ok(text.includes(s), `respond prompt should include ${s}`);
+  }
+  assert.doesNotMatch(text, /old L1/, "a fact looked up again replaces the old one");
 });
 
 // ── Integration tests ───────────────────────────────────────────────────────
@@ -95,12 +146,12 @@ const UNDERSTAND_FIRST = {
   ],
   last_from: "lead", summary: "Wants software companies in Mumbai.", intent: "software companies Mumbai",
   stage: "asking_questions", temperature: "hot", objections: ["price"], open_questions: ["Kitne milenge?"],
-  data_requests: [{ kind: "companies", terms: ["software"], city: "Mumbai", country: "India", contact: "mobile", no_website: false }],
+  wants: "software companies in Mumbai with mobile numbers",
   waiting: "",
 };
 const UNDERSTAND_FOLLOW = {
   is_chat: true, turn: "question", lead: {}, transcript: null, last_from: "lead", summary: "", intent: "",
-  stage: "trust_objection", temperature: "warm", data_requests: [], waiting: "",
+  stage: "trust_objection", temperature: "warm", waiting: "",
 };
 const RESPOND = {
   message: "He wants Mumbai software companies. *Our first message said 'verified'*: correct it gently.",
@@ -110,13 +161,26 @@ const RESPOND = {
     { label: "Push to buy", text: "₹179 lifetime: https://doott.jaqyi.com/join" },
   ],
   next_step: "Wait for reply", follow_up: { after: "24 hours", text: "Hi Rohit, any questions?" },
-  warnings: ["Our first message claimed 'verified contacts'"], facts_used: ["5 (data check, live)"],
+  warnings: ["Our first message claimed 'verified contacts'"], facts_used: ["5 (live count)"],
   suggestions: ["Make it shorter", "He wants a sample"],
 };
 
-// Fake OpenRouter: answers the UNDERSTAND and RESPOND steps according to `state.mode`.
+// The planner's answers for the first turn: find the category, then count and sample with the lead's filters.
+const PLAN_FIRST = [
+  { calls: [{ tool: "find_categories", args: { kind: "companies", query: "software", country: "India" } }], done: true, note: "find the niche" },  // "done", but only the catalogue: the counts still follow
+  { calls: [
+    { tool: "count", args: { kind: "companies", category: "Software", city: "Mumbai", phone: "mobile" } },
+    { tool: "count", args: { kind: "companies", keyword: "softw", city: "Mumbai" } },
+    { tool: "count", args: { kind: "people", country: "USA", email: "deliverable" } },
+    { tool: "sample", args: { kind: "companies", category: "Software", city: "Mumbai", n: 2 } },
+    { tool: "nope", args: {} },
+  ], done: true, note: "count Mumbai software" },
+];
+
+// Fake OpenRouter: answers the UNDERSTAND, PLAN and RESPOND steps according to `state`.
+// state.plans: queued planner answers (default: nothing to look up); state.responds: queued answers.
 function startFakeLlm() {
-  const state = { mode: "ok", calls: [], failNext: 0, understand: UNDERSTAND_FIRST };
+  const state = { mode: "ok", calls: [], failNext: 0, understand: UNDERSTAND_FIRST, plans: [], responds: [] };
   const server = http.createServer((req, res) => {
     let body = "";
     req.on("data", (c) => { body += c; });
@@ -124,7 +188,7 @@ function startFakeLlm() {
       const j = JSON.parse(body || "{}");
       const system = j.messages?.[0]?.content || "";
       const content = j.messages?.[1]?.content || [];
-      const step = system.startsWith("ROLE: UNDERSTAND") ? "understand" : "respond";
+      const step = system.startsWith("ROLE: UNDERSTAND") ? "understand" : system.startsWith("ROLE: PLAN") ? "plan" : "respond";
       const prompt = content.filter((c) => c.type === "text").map((c) => c.text).join("\n");
       const imageUrl = content.find((c) => c.type === "image_url")?.image_url?.url;
       state.calls.push({ step, model: j.model, hasImage: Boolean(imageUrl), imageUrl, prompt, auth: req.headers.authorization });
@@ -132,9 +196,11 @@ function startFakeLlm() {
       if (state.mode === "no_credit") return send(402, { error: { message: "Insufficient credits" } });
       if (state.failNext > 0) { state.failNext--; return send(503, { error: { message: "busy" } }); }
       if (state.quotaModels?.includes(j.model)) return send(429, { error: { message: "You exceeded your current quota, please check your plan." } });
+      if (step === "plan" && state.mode === "bad_plan") return send(200, { choices: [{ message: { content: "I think we should count things" } }], usage: {} });
       const answer = step === "understand"
         ? (state.mode === "not_chat" ? { is_chat: false, problem: "This is a holiday photo, not a chat." } : state.understand)
-        : RESPOND;
+        : step === "plan" ? (state.plans.shift() || { calls: [], done: true })
+          : (state.responds.shift() || RESPOND);
       send(200, { choices: [{ message: { content: "```json\n" + JSON.stringify(answer) + "\n```" } }], usage: { prompt_tokens: 100, completion_tokens: 50, cost: 0.0004 } });
     });
   });
@@ -220,8 +286,9 @@ test("sales assistant API", { skip }, async (t) => {
     assert.equal((await chat(seller, { text: "hi", thread_id: "0123456789abcdef01234567" })).status, 404);
   });
 
-  await t.test("screenshots start a chat: case file, live data, coaching and replies, saved", async () => {
+  await t.test("screenshots start a chat: case file, planned look-ups, coaching and replies, saved", async () => {
     fake.state.calls.length = 0;
+    fake.state.plans = structuredClone(PLAN_FIRST);
     const r = await chat(seller, { files: ["chat-hinglish-caterers.png"], text: "Came from the software ad", language: "hinglish", goal: "answer" });
     assert.equal(r.status, 200);
     assert.deepEqual(r.events.filter((e) => e.type === "stage").map((e) => e.stage), ["reading", "checking", "writing"]);
@@ -232,6 +299,7 @@ test("sales assistant API", { skip }, async (t) => {
     assert.equal(thread.title, "Rohit · Tent house");
     assert.equal(thread.state.lead.phone, "919876543210");
     assert.equal(thread.state.stage, "asking_questions");
+    assert.equal(thread.state.wants, "software companies in Mumbai with mobile numbers");
     assert.equal(thread.state.transcript.length, 2);
     assert.deepEqual(messages.map((m) => [m.role, m.images]), [["user", 1], ["assistant", 0]]);
     assert.equal(messages[0].text, "Came from the software ad");
@@ -239,48 +307,92 @@ test("sales assistant API", { skip }, async (t) => {
     assert.match(a.text, /correct it gently/);
     assert.equal(a.data.replies.length, 3);
     assert.deepEqual(a.data.suggestions, ["Make it shorter", "He wants a sample"]);
-    assert.deepEqual(a.data.usage, { input_tokens: 200, output_tokens: 100, cost_usd: 0.0008 });
+    // understand + 2 planner rounds + respond, 100/50 tokens each
+    assert.deepEqual(a.data.usage, { input_tokens: 400, output_tokens: 200, cost_usd: 0.0016 });
+    assert.deepEqual(a.data.plan, { rounds: 2, notes: ["find the niche", "count Mumbai software"] });
+    assert.deepEqual(a.data.grounding, { unsupported: [], repaired: false });
 
-    // The live count is the real search: Software + Mumbai + valid mobile + India = 5 synthetic companies.
-    const search = a.data.checks[0].searches[0];
-    assert.equal(search.label, "Software · Mumbai · valid mobile · India");
-    assert.equal(search.total, 5);
-    assert.equal(search.exact, true);
+    // Each look-up streamed while it ran, then finished.
+    const tools = r.events.filter((e) => e.type === "tool");
+    assert.deepEqual([...new Set(tools.map((e) => e.id))], ["r1c1", "r2c1", "r2c2", "r2c3", "r2c4"], "unknown tools are dropped");
+    for (const id of ["r1c1", "r2c1"]) assert.deepEqual(tools.filter((e) => e.id === id).map((e) => e.status), ["running", "done"]);
+
+    // The facts are the real searches: Software + Mumbai + valid mobile + India = 5 synthetic companies.
+    const facts = Object.fromEntries(a.data.facts.map((f) => [f.label, f]));
+    assert.match(facts['industries like "software" (India)'].text, /Software = \d/);
+    const mobile = facts["companies · Software · Mumbai · valid mobile · India"];
+    assert.equal(mobile.text, "companies · Software · Mumbai · valid mobile · India: 5 (exact, live)");
+    assert.equal(mobile.source, "live");
     const direct = await stack.http("GET", "/api/final-companies?limit=1&f_country=India&f_city=Mumbai&f_industry_eq=Software&f_phone_status=mobile", { token: seller });
     assert.equal(direct.json.total, 5);
+    const broad = facts['companies · every category containing "softw" · Mumbai · India'];
+    assert.equal(broad.text, `companies · every category containing "softw" · Mumbai · India: ${(await stack.http("GET", "/api/final-companies?limit=1&f_country=India&f_city=Mumbai&f_industry=softw", { token: seller })).json.total} (exact, live)`);
+    // A whole country with a contact type comes from the nightly counts.
+    assert.match(facts["people · deliverable email · United States"].text, /^people · deliverable email · United States: [\d,]+ \((exact, nightly count|exact, live)/);
+    const sample = facts["sample: companies · Software · Mumbai · India"];
+    assert.match(sample.text, /2 example record\(s\).*\(1\) a Software in Mumbai, Maharashtra, with its name, has a website; valid mobile, email \(pending\)/);
+    assert.doesNotMatch(sample.text, /Company \d+/, "no record names reach the AI");
+    // The chat keeps what it found for the next turns.
+    assert.ok(thread.checks.some((f) => f.label === "companies · Software · Mumbai · valid mobile · India" && f.text.endsWith("5 (exact, live)")));
 
-    // Step 1 reads the screenshot on the fast model; step 2 gets the facts but no contact records.
-    assert.deepEqual(fake.state.calls.map((c) => [c.step, c.model, c.hasImage]), [["understand", "fake/fast", true], ["respond", "fake/primary", false]]);
-    const [read, write] = fake.state.calls;
+    // Understand reads the screenshot on the fast model; the planner runs on the fast model; the writer gets the facts but no contacts.
+    assert.deepEqual(fake.state.calls.map((c) => [c.step, c.model, c.hasImage]),
+      [["understand", "fake/fast", true], ["plan", "fake/fast", false], ["plan", "fake/fast", false], ["respond", "fake/primary", false]]);
+    const [read, plan1, plan2, write] = fake.state.calls;
     assert.match(read.imageUrl, /^data:image\/png;base64,iVBOR/);
     assert.equal(read.auth, "Bearer test-key");
     assert.match(read.prompt, /\(empty: new lead\)/);
     assert.match(read.prompt, /Came from the software ad/);
-    for (const s of ["=== PLAYBOOK ===", "₹179", "Questions leads ask often", "Software · Mumbai · valid mobile · India\": 5 (exact, live)", "Hinglish", "Came from the software ad"]) {
-      assert.ok(write.prompt.includes(s), `step 2 prompt should include ${s}`);
+    assert.match(plan1.prompt, /software companies in Mumbai with mobile numbers/);
+    assert.doesNotMatch(plan1.prompt, /RESULTS SO FAR/);
+    assert.match(plan2.prompt, /RESULTS SO FAR[\s\S]*\[find_categories\] Doott industries in India matching "software"/);
+    for (const s of ["=== PLAYBOOK ===", "₹179", "Questions leads ask often", "Looked up now:", "companies · Software · Mumbai · valid mobile · India: 5 (exact, live)", "Hinglish", "Came from the software ad"]) {
+      assert.ok(write.prompt.includes(s), `respond prompt should include ${s}`);
     }
     assert.doesNotMatch(write.prompt, /OUR CHAT SO FAR/, "no history on the first turn");
-    assert.doesNotMatch(write.prompt, /@example\.test|\+1000\d{7}/, "no emails or phone numbers of records reach the AI");
+    assert.doesNotMatch(plan2.prompt + write.prompt, /@example\.test|\+1000\d{7}/, "no emails or phone numbers of records reach the AI");
   });
 
-  await t.test("a follow-up turn remembers the lead and the chat", async () => {
+  await t.test("a number the facts don't back is rewritten once, then flagged", async () => {
+    // fixed on the rewrite
+    fake.state.calls.length = 0;
+    fake.state.responds = [{ ...RESPOND, replies: [{ label: "Recommended", text: "Mumbai me 4,321 companies hain." }] }, RESPOND];
+    const r = await chat(seller, { thread_id: threadId, text: "How many can he get?" });
+    assert.ok(r.done, JSON.stringify(r.events));
+    assert.deepEqual(r.events.filter((e) => e.type === "stage").map((e) => e.stage), ["thinking", "checking", "writing", "verifying"]);
+    const a = r.done.messages[1];
+    assert.deepEqual(a.data.grounding, { unsupported: [], repaired: true });
+    assert.equal(a.data.replies[0].text, RESPOND.replies[0].text);
+    const fix = fake.state.calls.filter((c) => c.step === "respond")[1];
+    assert.match(fix.prompt, /not in FACTS, LIVE NUMBERS or the PLAYBOOK: 4,321/);
+    // still wrong after the rewrite: the salesperson is warned
+    fake.state.responds = [{ ...RESPOND, message: "We have 43.9M verified" }, { ...RESPOND, message: "We have 43.9M verified" }];
+    const w = await chat(seller, { thread_id: threadId, text: "And in total?" });
+    assert.deepEqual(w.done.messages[1].data.grounding, { unsupported: ["43.9M"], repaired: false });
+    assert.match(w.done.messages[1].data.warnings[0], /^Check before sending: 43\.9M is not backed by our data\./);
+  });
+
+  await t.test("a follow-up turn remembers the lead, the chat and what was looked up", async () => {
     fake.state.calls.length = 0;
     fake.state.understand = UNDERSTAND_FOLLOW;
     const r = await chat(seller, { thread_id: threadId, text: "He asks: is this data verified?" });
     fake.state.understand = UNDERSTAND_FIRST;
     assert.ok(r.done, JSON.stringify(r.events));
-    assert.deepEqual(r.events.filter((e) => e.type === "stage").map((e) => e.stage), ["thinking", "writing"], "no new data request → no data check");
+    assert.deepEqual(r.events.filter((e) => e.type === "stage").map((e) => e.stage), ["thinking", "checking", "writing"]);
+    assert.equal(r.events.filter((e) => e.type === "tool").length, 0, "nothing new to look up");
     assert.equal(r.done.thread.id, threadId);
     assert.equal(r.done.thread.state.stage, "trust_objection");
     assert.equal(r.done.thread.state.transcript.length, 2, "transcript kept");
     assert.equal(r.done.thread.state.lead.name, "Rohit", "lead kept");
-    assert.equal(r.done.messages[1].data.checks.length, 0, "no new checks on this turn");
-    assert.equal(r.done.thread.checks[0].searches[0].total, 5, "the chat keeps the last checks");
-    const [read, write] = fake.state.calls;
+    assert.equal(r.done.thread.state.wants, "software companies in Mumbai with mobile numbers", "wants kept");
+    assert.equal(r.done.messages[1].data.facts.length, 0, "no new look-ups on this turn");
+    assert.ok(r.done.thread.checks.some((f) => f.text.endsWith("5 (exact, live)")), "the chat keeps the earlier facts");
+    const [read, plan, write] = fake.state.calls;
     assert.equal(read.hasImage, false);
-    assert.match(read.prompt, /Mumbai ke software companies/, "step 1 sees the case file");
-    for (const s of ["=== OUR CHAT SO FAR", "Salesperson: [1 screenshot(s)] Came from the software ad", "Recommended reply: Mumbai me 5 software", '"""He asks: is this data verified?"""', "\": 5 (exact, live)"]) {
-      assert.ok(write.prompt.includes(s), `step 2 prompt should include ${s}`);
+    assert.match(read.prompt, /Mumbai ke software companies/, "understand sees the case file");
+    assert.match(plan.prompt, /FACTS ALREADY KNOWN[\s\S]*5 \(exact, live\)/, "the planner knows what was already looked up");
+    for (const s of ["=== OUR CHAT SO FAR", "Salesperson: [1 screenshot(s)] Came from the software ad", "Recommended reply: Mumbai me 5 software", '"""He asks: is this data verified?"""', "Looked up earlier in this chat:", "Mumbai · valid mobile · India: 5 (exact, live)"]) {
+      assert.ok(write.prompt.includes(s), `respond prompt should include ${s}`);
     }
   });
 
@@ -293,8 +405,8 @@ test("sales assistant API", { skip }, async (t) => {
     assert.equal((await stack.http("GET", "/api/sales-chat/threads?q=zzz", { token: seller })).json.threads.length, 0);
 
     const one = await stack.http("GET", `/api/sales-chat/threads/${threadId}`, { token: seller });
-    assert.deepEqual(one.json.messages.map((m) => m.role), ["user", "assistant", "user", "assistant"]);
-    assert.equal(one.json.messages[2].text, "He asks: is this data verified?");
+    assert.deepEqual(one.json.messages.map((m) => m.role), ["user", "assistant", "user", "assistant", "user", "assistant", "user", "assistant"]);
+    assert.equal(one.json.messages[6].text, "He asks: is this data verified?");
 
     const ren = await stack.http("PATCH", `/api/sales-chat/threads/${threadId}`, { token: seller, body: { title: "Rohit — software Mumbai" } });
     assert.equal(ren.status, 200);
@@ -335,7 +447,17 @@ test("sales assistant API", { skip }, async (t) => {
     const r = await chat(seller, { text: "Lead asked: B2B or B2C?" });
     fake.state.quotaModels = [];
     assert.ok(r.done);
-    assert.deepEqual(fake.state.calls.map((c) => [c.step, c.model]), [["understand", "fake/fast"], ["understand", "fake/primary"], ["respond", "fake/primary"]]);
+    assert.deepEqual(fake.state.calls.map((c) => [c.step, c.model]),
+      [["understand", "fake/fast"], ["understand", "fake/primary"], ["plan", "fake/fast"], ["plan", "fake/primary"], ["respond", "fake/primary"]]);
+  });
+
+  await t.test("a broken planner does not block the answer (it just quotes no new numbers)", async () => {
+    fake.state.mode = "bad_plan";
+    const r = await chat(seller, { text: "Lead asked: do you have Pune data?" });
+    fake.state.mode = "ok";
+    assert.ok(r.done, JSON.stringify(r.events));
+    assert.deepEqual(r.done.messages[1].data.facts, []);
+    assert.equal(r.done.messages[1].data.plan.rounds, 0);
   });
 
   await t.test("no AI credit gives a clear error", async () => {
@@ -348,7 +470,7 @@ test("sales assistant API", { skip }, async (t) => {
 
   await t.test("chats can be deleted", async () => {
     const list = (await stack.http("GET", "/api/sales-chat/threads", { token: seller })).json.threads;
-    assert.equal(list.length, 3);
+    assert.equal(list.length, 4);
     assert.equal((await stack.http("DELETE", `/api/sales-chat/threads/${threadId}`, { token: seller })).status, 200);
     assert.equal((await stack.http("GET", `/api/sales-chat/threads/${threadId}`, { token: seller })).status, 404);
     assert.equal((await stack.http("DELETE", `/api/sales-chat/threads/${threadId}`, { token: seller })).status, 404);

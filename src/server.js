@@ -329,7 +329,14 @@ app.get("/api/explorer-counts", explorerCounts.fresh, (req, res) => {
   }
   // Browsers revalidate each time (Express ETag → 304 when unchanged); the server caches for 5 minutes.
   res.set("Cache-Control", "private, no-cache");
-  res.json(Object.fromEntries(keys.map((k) => [k, explorerCounts.get(k)])));
+  // The country picker needs no contact-quality breakdown (used by the sales assistant): leave it out.
+  const out = (k) => {
+    const d = explorerCounts.get(k);
+    if (k !== "countries" || !d?.quality) return d;
+    const { quality, ...rest } = d;
+    return rest;
+  };
+  res.json(Object.fromEntries(keys.map((k) => [k, out(k)])));
 });
 
 app.use("/api/final-people",         dataLimiter, explorerCounts.fresh, requirePaidAccess, finalPeopleRouter);

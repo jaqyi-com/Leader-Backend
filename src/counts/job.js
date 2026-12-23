@@ -60,6 +60,10 @@ const MAX_SLICES = Number(process.env.COUNT_JOB_MAX_SLICES || 150);
 const MAX_RUN_MS = 30 * 3600 * 1000;
 // Best-effort steps: when one keeps failing, skip it and go on instead of ending the run.
 const OPTIONAL_STEPS = new Set(["fill"]);
+// Optional steps to leave out on this host (comma list). "fill" loads ~700k rows into memory: on a small
+// server that runs the API in the same process (1 GB RAM), it froze every request for minutes
+// (2026-12-23), so production sets COUNT_JOB_SKIP_STEPS=fill.
+const skipSteps = () => new Set(String(process.env.COUNT_JOB_SKIP_STEPS || "").split(",").map((x) => x.trim()).filter((x) => OPTIONAL_STEPS.has(x)));
 
 async function ensureTables(db) {
   await db.query("CREATE SCHEMA IF NOT EXISTS app");
@@ -241,6 +245,12 @@ async function runSlice(db, id, { budgetMs = 200000, log = () => {} } = {}) {
     delete state.inflight;
     await save(db, id, state, { status: "failed", error: message, lease_until: null, finished_at: new Date() });
     return { id, status: "failed", step: state.steps[state.i] || null, done: true, error: message };
+  }
+  // Steps this host leaves out (also in a run that started before the setting).
+  while (state.i < state.steps.length && skipSteps().has(state.steps[state.i])) {
+    say(`skipping ${state.steps[state.i]} (COUNT_JOB_SKIP_STEPS)`);
+    if (state.inflight?.name === state.steps[state.i]) delete state.inflight;
+    state.i++; state.step = {}; state.fails = 0;
   }
   // The previous slice died inside a unit (killed at the time limit): that is a failure too.
   if (state.inflight) {

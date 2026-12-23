@@ -60,6 +60,29 @@ test("block-range totals equal one whole-table count", { skip }, async () => {
   const rows = async (t) => Number((await q(`SELECT count(*) n FROM final.${t}`)).rows[0].n);
   assert.deepEqual(live.totals, { people: await rows("people"), companies: await rows("companies") });
   assert.equal(live.countries.find((c) => c.code === "DE").companies, 15);
+  assert.deepEqual(live.quality, whole.quality);
+});
+
+test("contact quality per country matches the search filters", { skip }, async () => {
+  const get = async (url) => (await stack.http("GET", url, { token: user.token })).json;
+  const { data } = (await q("SELECT data FROM app.explorer_counts WHERE key = 'countries'")).rows[0];
+  const n = async (url) => (await get(url + "&limit=500")).records.length;
+  for (const [code, country] of [["IN", "india"], ["US", "usa"]]) {
+    const p = data.quality[code].people;
+    assert.equal(p.email_ok, await n(`/api/final-people?f_country=${country}&f_email_status=deliverable`), `${code} deliverable`);
+    assert.equal(p.mobile, await n(`/api/final-people?f_country=${country}&f_phone_status=mobile`), `${code} mobile`);
+    assert.equal(p.email, await n(`/api/final-people?f_country=${country}&f_has_email=true`), `${code} email`);
+    assert.equal(p.phone, await n(`/api/final-people?f_country=${country}&f_has_phone=true`), `${code} phone`);
+    const c = data.quality[code].companies;
+    assert.equal(c.phone, await n(`/api/final-companies?f_country=${country}&f_has_phone=true`), `${code} company phone`);
+    assert.equal(c.website, await n(`/api/final-companies?f_country=${country}&f_website_nonempty=true`), `${code} website`);
+  }
+  assert.ok(data.quality.IN.people.email_ok > 0 && data.quality.IN.people.mobile > 0, "fixture has both");
+  assert.equal(data.quality["*"].people.email + 0 >= data.quality.IN.people.email, true);
+  // the country picker gets the list without the breakdown
+  const pub = await get("/api/explorer-counts?keys=countries");
+  assert.equal(pub.countries.quality, undefined);
+  assert.ok(pub.countries.countries.length > 0);
 });
 
 test("each card's number is what its search finds", { skip }, async () => {
@@ -136,6 +159,27 @@ test("a unit killed mid-slice counts as a failure; an optional step is skipped, 
   r = await job.runSlice(db, b, { budgetMs: 1 });
   assert.equal(r.status, "failed");
   assert.match((await q("SELECT error FROM app.count_jobs WHERE id = $1", [b])).rows[0].error, /slice stopped during world:publish/);
+});
+
+test("COUNT_JOB_SKIP_STEPS leaves out an optional step, also in a run already going", { skip }, async () => {
+  const job = require("../src/counts/job");
+  await q("UPDATE app.count_jobs SET status = 'done', finished_at = now() WHERE status = 'running'");
+  const { job: row } = await job.startOrResume(stack.pg.pool, { force: true, steps: ["fill"] });
+  // as if a slice had died inside fill before the setting was made
+  await q("UPDATE app.count_jobs SET state = state || $2::jsonb WHERE id = $1", [row.id, JSON.stringify({ inflight: { name: "fill", at: "x" } })]);
+  process.env.COUNT_JOB_SKIP_STEPS = "fill, countries:publish";   // only optional steps can be skipped
+  try {
+    const r = await job.runSlice(stack.pg.pool, row.id, { budgetMs: 60000 });
+    const after = (await q("SELECT status, state FROM app.count_jobs WHERE id = $1", [row.id])).rows[0];
+    assert.equal(after.status, "done", JSON.stringify(after.state.log));
+    assert.ok(after.state.log.some((l) => l.endsWith("skipping fill (COUNT_JOB_SKIP_STEPS)")));
+    assert.ok(!after.state.log.some((l) => /error in fill/.test(l)), "a skipped step that was in flight is not a failure");
+    assert.equal(after.state.results?.fill, undefined, "fill did not run");
+    assert.ok(r.done);
+    const { job: next } = await job.startOrResume(stack.pg.pool, { force: true, full: false });
+    assert.ok(next.state.steps.includes("countries:publish"), "a required step is never skipped");
+    await q("UPDATE app.count_jobs SET status = 'done', finished_at = now() WHERE id = $1", [next.id]);
+  } finally { delete process.env.COUNT_JOB_SKIP_STEPS; }
 });
 
 test("a run past the slice cap is stopped", { skip }, async () => {

@@ -4,8 +4,9 @@
 // ============================================================
 // Internal tool for Doott's sales team, used like a chat with Claude: one chat ("thread") per lead.
 // The salesperson pastes WhatsApp screenshots or types what the lead said / asks a question; the
-// assistant keeps a case file of the lead (transcript, stage, wants), checks Doott's live data and
-// answers with coaching plus ready-to-paste WhatsApp replies.
+// assistant keeps a case file of the lead (transcript, stage, wants), looks up whatever it needs in
+// Doott's live database (agent.js + tools.js), and answers with coaching plus ready-to-paste WhatsApp
+// replies whose numbers are checked against what it looked up (grounding.js).
 //
 //   POST   /api/sales-chat/unlock        → { password } → { token } (public, rate-limited)
 //   GET    /api/sales-chat/me            → who you are, whether you may use it, which model answers
@@ -15,7 +16,8 @@
 //   DELETE /api/sales-chat/threads/:id
 //   POST   /api/sales-chat/chat          → multipart: thread_id (empty = new chat), text, language, goal,
 //                                          images[] (0–8). Answers with NDJSON lines:
-//                                          {type:"stage",stage} … then {type:"done",thread,messages} or {type:"error",error,code}
+//                                          {type:"stage",stage} and {type:"tool",id,tool,label,status,result} …
+//                                          then {type:"done",thread,messages} or {type:"error",error,code}
 //
 // Access: the sales team enters one team password (the same as Doott's registration password) at
 // POST /api/sales-chat/unlock and gets a session for the shared "Doott Sales Team" account, so all
@@ -37,7 +39,8 @@ const db = require("../db/appDb");
 const { dispatch } = require("../mcp/dispatch");
 const llm = require("./llm");
 const knowledge = require("./knowledge");
-const dataChecks = require("./dataChecks");
+const agent = require("./agent");
+const grounding = require("./grounding");
 const prompts = require("./prompts");
 
 const router = express.Router();
@@ -300,6 +303,7 @@ router.post("/chat", requireSalesTeam, uploadImages, async (req, res) => {
     const oldState = thread?.state || {};
     const oldChecks = thread?.checks || [];
 
+    // 1. Understand: read the screenshots / text into the case file.
     send({ type: "stage", stage: images.length ? "reading" : "thinking" });
     const read = await llm.generateJson({
       system: prompts.UNDERSTAND_SYSTEM,
@@ -310,32 +314,65 @@ router.post("/chat", requireSalesTeam, uploadImages, async (req, res) => {
       return fail(str(read.json.problem, 300) || "These images don't look like a WhatsApp chat. Send screenshots of the conversation.", "NOT_A_CHAT");
     }
     const state = mergeState(oldState, read.json);
+    const history = historyFor(messages);
 
-    let checks = oldChecks;
-    const requests = (Array.isArray(read.json?.data_requests) ? read.json.data_requests : []).slice(0, 3);
-    if (requests.length) {
-      send({ type: "stage", stage: "checking" });
-      const fresh = await dataChecks.run(requests, apiAs(req));
-      if (fresh.length) checks = fresh;
+    // 2. Plan and look up: the agent asks for database look-ups and sees the results.
+    const known = agent.remember([], oldChecks);
+    send({ type: "stage", stage: "checking" });
+    let look = { facts: [], usage: [], rounds: 0, notes: [] };
+    try {
+      look = await agent.lookUp({ state, history, text, imageCount: images.length, known, callApi: apiAs(req), onEvent: send });
+    } catch (err) {
+      // No look-ups is not fatal (the answer then quotes no new numbers), but a missing key / credit is.
+      if (err instanceof llm.LlmError && !err.retry) throw err;
+      logger.warn(`[SalesChat] look-up skipped: ${err.message}`);
     }
 
+    // 3. Write the answer from the playbook and the facts only.
     send({ type: "stage", stage: "writing" });
     await knowledge.refresh();
-    const write = await llm.generateJson({
-      system: prompts.RESPOND_SYSTEM,
-      text: prompts.respondPrompt({
-        playbook: knowledge.playbook(), liveNumbers: knowledge.liveNumbers(), checks, state,
-        history: historyFor(messages), text, imageCount: images.length, language, goal,
-      }),
-      temperature: 0.6, maxTokens: 3000,
-    });
-    const answer = cleanAnswer(write.json);
+    const playbook = knowledge.playbook();
+    const liveNumbers = knowledge.liveNumbers();
+    const base = { playbook, liveNumbers, facts: look.facts, known, state, history, text, imageCount: images.length, language, goal };
+    let write = await llm.generateJson({ system: prompts.RESPOND_SYSTEM, text: prompts.respondPrompt(base), temperature: 0.6, maxTokens: 3000 });
+    let answer = cleanAnswer(write.json);
     if (!answer.message && !answer.replies.length) return fail("The AI did not answer. Please try again.", "LLM_EMPTY");
+    const usages = [read.usage, ...look.usage, write.usage];
 
-    const usage = addUsage(read.usage, write.usage);
+    // 4. Check every number against what we trust; one rewrite if something is not backed.
+    const trusted = [playbook, liveNumbers, text, ...look.facts.map((f) => f.text), ...known.map((f) => f.text),
+      ...(state.transcript || []).map((m) => m.text), ...history.map((m) => m.text)];
+    let unsupported = grounding.check(answer, trusted);
+    let repaired = false;
+    if (unsupported.length) {
+      send({ type: "stage", stage: "verifying" });
+      try {
+        const again = await llm.generateJson({ system: prompts.RESPOND_SYSTEM, text: prompts.respondPrompt({ ...base, fix: unsupported }), temperature: 0.3, maxTokens: 3000 });
+        usages.push(again.usage);
+        const fixed = cleanAnswer(again.json);
+        if (fixed.message || fixed.replies.length) {
+          const left = grounding.check(fixed, trusted);
+          if (left.length <= unsupported.length) { answer = fixed; write = again; repaired = left.length === 0; unsupported = left; }
+        }
+      } catch (err) {
+        logger.warn(`[SalesChat] grounding rewrite failed: ${err.message}`);
+      }
+      if (unsupported.length) {
+        answer.warnings = [`Check before sending: ${unsupported.join(", ")} ${unsupported.length > 1 ? "are" : "is"} not backed by our data.`, ...answer.warnings];
+      }
+    }
+
+    const checks = agent.remember(known, look.facts);
+    const usage = usages.reduce(addUsage, {});
     const ms = Date.now() - started;
     const { message, ...rest } = answer;
-    const data = { ...rest, checks: requests.length ? checks : [], model: write.model, usage, ms, language, goal };
+    const data = {
+      ...rest,
+      facts: look.facts.map((f) => ({ label: f.label, text: f.text, tool: f.tool, source: f.source, exact: Boolean(f.exact), error: Boolean(f.error), cached: Boolean(f.cached), ms: f.ms })),
+      plan: { rounds: look.rounds, notes: look.notes },
+      grounding: { unsupported, repaired },
+      model: write.model, usage, ms, language, goal,
+    };
 
     // Save the turn: the chat (new or existing), the salesperson's message and the answer.
     const saved = await db.transaction(async (q) => {
@@ -359,7 +396,7 @@ router.post("/chat", requireSalesTeam, uploadImages, async (req, res) => {
     });
     const t = await db.one("SELECT * FROM app.sales_chat_threads WHERE id = $1", [saved]);
     const last = await db.many("SELECT * FROM app.sales_chat_messages WHERE thread_id = $1 ORDER BY created_at DESC, id DESC LIMIT 2", [saved]);
-    logger.info(`[SalesChat] turn user=${req.user.userId} thread=${saved} images=${images.length} model=${write.model} in=${usage.input_tokens} out=${usage.output_tokens} cost=${usage.cost_usd ?? "?"} ms=${ms}`);
+    logger.info(`[SalesChat] turn user=${req.user.userId} thread=${saved} images=${images.length} model=${write.model} rounds=${look.rounds} tools=${look.facts.length} unsupported=${unsupported.length} in=${usage.input_tokens} out=${usage.output_tokens} cost=${usage.cost_usd ?? "?"} ms=${ms}`);
     send({ type: "done", thread: threadOut(t), messages: last.reverse().map(messageOut) });
     res.end();
   } catch (err) {

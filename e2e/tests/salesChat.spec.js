@@ -18,19 +18,21 @@ const STATE = {
   last_from: "lead", summary: "Tent house owner wants Pune wedding caterers.", intent: "caterers Pune",
   stage: "asking_questions", temperature: "hot", objections: ["price"], open_questions: ["Price kya hai?"], waiting: "",
 };
-const CHECKS = [{
-  kind: "companies", terms: ["wedding caterers"], city: "Pune", country: "India", countryLabel: "India", contact: "mobile",
-  categories: [{ name: "Caterers- Wedding & Events", count: 1024 }], cityCard: { name: "Pune", state: "Maharashtra", count: 6365 },
-  searches: [{ label: "Caterers- Wedding & Events · Pune · valid mobile · India", total: 11, exact: true }],
-}];
-const THREAD = { id: TID, title: "Rohit · Rohit Event Co.", state: STATE, checks: CHECKS, created_at: "2026-12-23T10:00:00Z", updated_at: "2026-12-23T10:01:00Z" };
+const COUNT_LABEL = "companies · Caterers- Wedding & Events · Pune · valid mobile · India";
+const FACTS = [
+  { label: COUNT_LABEL, text: `${COUNT_LABEL}: 11 (exact, live)`, tool: "count", source: "live", exact: true },
+  { label: 'industries like "wedding caterers" (India)', tool: "find_categories", source: "nightly", exact: true,
+    text: 'Doott industries in India matching "wedding caterers" (exact nightly counts, all cities): Caterers- Wedding & Events = 1,024.' },
+];
+const THREAD = { id: TID, title: "Rohit · Rohit Event Co.", state: STATE, checks: FACTS, created_at: "2026-12-23T10:00:00Z", updated_at: "2026-12-23T10:01:00Z" };
 const userMsg = (id, text, images = 0) => ({ id, role: "user", text, images, data: {}, created_at: "2026-12-23T10:00:00Z" });
 const assistantMsg = (id, text, replies, extra = {}) => ({
   id, role: "assistant", text, images: 0, created_at: "2026-12-23T10:00:01Z",
   data: {
     replies, next_step: "Send the join link if he agrees.", follow_up: { after: "after 24 hours", text: "Hi Rohit, Pune caterers ki list ready hai." },
-    warnings: ["Our first message said 'verified contacts': do not repeat it."], facts_used: ["11 (data check, live)"],
-    suggestions: ["Make it shorter", "He wants a sample"], checks: CHECKS, model: "gemini-3.8-flash",
+    warnings: ["Our first message said 'verified contacts': do not repeat it."], facts_used: ["11 (live count)"],
+    suggestions: ["Make it shorter", "He wants a sample"], facts: FACTS, plan: { rounds: 2, notes: [] }, grounding: { unsupported: [], repaired: false },
+    model: "gemini-3.5-flash-lite",
     usage: { input_tokens: 5000, output_tokens: 900, cost_usd: 0.004 }, ms: 9000, ...extra,
   },
 });
@@ -98,7 +100,10 @@ async function mockApi(page, { allowed = true, chatError = null } = {}) {
     const turn = messages.length ? SECOND : FIRST;
     messages = [...messages, ...turn];
     threads = [{ id: TID, title: THREAD.title, lead: STATE.lead, stage: STATE.stage, temperature: STATE.temperature, updated_at: THREAD.updated_at }];
-    const lines = [{ type: "stage", stage: "reading" }, { type: "stage", stage: "checking" }, { type: "stage", stage: "writing" }, { type: "done", thread: THREAD, messages: turn }];
+    const lines = [{ type: "stage", stage: "reading" }, { type: "stage", stage: "checking" },
+      { type: "tool", id: "r1c1", tool: "count", label: COUNT_LABEL, status: "running" },
+      { type: "tool", id: "r1c1", tool: "count", label: COUNT_LABEL, status: "done", result: FACTS[0].text },
+      { type: "stage", stage: "writing" }, { type: "done", thread: THREAD, messages: turn }];
     return route.fulfill({ contentType: "application/x-ndjson", body: lines.map((l) => JSON.stringify(l)).join("\n") + "\n" });
   });
   return {
@@ -168,8 +173,13 @@ test("send screenshots, get coaching and replies, copy, follow up, case file", a
     `https://wa.me/919876543210?text=${encodeURIComponent(FIRST[1].data.replies[0].text)}`);
 
   // Details: next step, follow-up, data.
-  await page.getByRole("button", { name: /Next step, follow-up and data/ }).click();
-  await expect(page.getByText("Caterers- Wedding & Events · Pune · valid mobile · India: 11")).toBeVisible();
+  // Details: next step, follow-up, and the sources the answer was built from.
+  await page.getByRole("button", { name: "Next step, follow-up and sources (2 looked up)" }).first().click();
+  const facts = page.getByTestId("facts").first();
+  await expect(facts.getByText(COUNT_LABEL, { exact: true })).toBeVisible();
+  await expect(facts.getByText(": 11 (exact, live)")).toBeVisible();
+  await expect(facts.getByText("live", { exact: true })).toBeVisible();
+  await expect(facts.getByText("nightly", { exact: true })).toBeVisible();
   await expect(page.getByText("Hi Rohit, Pune caterers ki list ready hai.")).toBeVisible();
 
   // A suggestion chip sends a follow-up turn in the same chat.
@@ -185,6 +195,7 @@ test("send screenshots, get coaching and replies, copy, follow up, case file", a
   await expect(panel.getByText("Aap kis kaam ke liye data use karoge?")).toBeVisible();
   await expect(panel.getByText("Price kya hai?")).toBeVisible();
   await expect(panel.getByText("+919876543210", { exact: false })).toBeVisible();
+  await expect(panel.getByText(COUNT_LABEL, { exact: true })).toBeVisible();
   await panel.getByRole("button", { name: "Close case file" }).click();
 
   // Rename the chat.
@@ -231,6 +242,50 @@ test("screenshots shared from the Android app land in the message box", async ({
   await page.evaluate((data) => window.doottShare([{ name: "wa2.png", type: "image/png", data }]), png);
   await expect(page.getByAltText("Screenshot 2")).toBeVisible();
   await expect(page.getByRole("button", { name: "Send" })).toBeEnabled();
+});
+
+test("each database look-up shows live while the assistant works", async ({ page }) => {
+  await mockApi(page);
+  // A server that streams slowly: the look-up starts, waits for the test, then finishes.
+  await page.addInitScript(([facts, label, thread, first]) => {
+    const real = window.fetch;
+    window.fetch = (input, init) => {
+      if (!String(input).includes("/api/sales-chat/chat")) return real(input, init);
+      const enc = new TextEncoder();
+      const line = (o) => enc.encode(JSON.stringify(o) + "\n");
+      const body = new ReadableStream({
+        async start(ctrl) {
+          ctrl.enqueue(line({ type: "stage", stage: "checking" }));
+          ctrl.enqueue(line({ type: "tool", id: "r1c1", tool: "count", label, status: "running" }));
+          ctrl.enqueue(line({ type: "tool", id: "r1c2", tool: "count", label: "people · deliverable email · United States", status: "running" }));
+          while (!window.__go) await new Promise((r) => setTimeout(r, 50));
+          ctrl.enqueue(line({ type: "tool", id: "r1c1", tool: "count", label, status: "done", result: facts[0].text }));
+          ctrl.enqueue(line({ type: "tool", id: "r1c2", tool: "count", label: "people · deliverable email · United States", status: "error", result: "search failed" }));
+          while (window.__go < 2) await new Promise((r) => setTimeout(r, 50));
+          ctrl.enqueue(line({ type: "stage", stage: "verifying" }));
+          while (window.__go < 3) await new Promise((r) => setTimeout(r, 50));
+          ctrl.enqueue(line({ type: "done", thread, messages: first }));
+          ctrl.close();
+        },
+      });
+      return Promise.resolve(new Response(body, { status: 200, headers: { "content-type": "application/x-ndjson" } }));
+    };
+  }, [FACTS, COUNT_LABEL, THREAD, FIRST]);
+  await signIn(page);
+  await page.getByLabel("Message").fill("How many caterers in Pune?");
+  await page.getByRole("button", { name: "Send" }).click();
+  const steps = page.getByTestId("tool-steps");
+  await expect(page.getByText("Looking up Doott's live data…")).toBeVisible();
+  await expect(steps.getByText(COUNT_LABEL, { exact: true })).toBeVisible();
+  await expect(steps.getByText("people · deliverable email · United States")).toBeVisible();
+  await page.evaluate(() => { window.__go = 1; });
+  await expect(steps.getByText(FACTS[0].text)).toBeVisible();
+  await expect(steps.getByText("search failed")).toBeVisible();
+  await page.evaluate(() => { window.__go = 2; });
+  await expect(page.getByText("Double-checking the numbers…")).toBeVisible();
+  await page.evaluate(() => { window.__go = 3; });
+  await expect(page.getByTestId("assistant-message")).toHaveCount(1);
+  await expect(page.getByTestId("tool-steps")).toHaveCount(0);
 });
 
 test("users outside the sales team see a clear message", async ({ page }) => {

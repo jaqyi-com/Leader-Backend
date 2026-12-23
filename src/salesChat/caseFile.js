@@ -31,6 +31,7 @@ function mergeState(old, j) {
     last_from: transcript.length ? oneOf(j?.last_from, ["lead", "us"], transcript[transcript.length - 1].from) : "",
     summary: str(j?.summary, 500) || o.summary || "",
     intent: str(j?.intent, 200) || o.intent || "",
+    wants: str(j?.wants, 300) || o.wants || "",
     stage: oneOf(j?.stage, prompts.STAGES, o.stage || "new"),
     temperature: oneOf(j?.temperature, ["hot", "warm", "cold"], o.temperature || "warm"),
     objections: Array.isArray(j?.objections) ? strList(j.objections, 6, 80) : (o.objections || []),

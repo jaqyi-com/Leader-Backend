@@ -4,7 +4,7 @@
 // screenshots are never stored).
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
-  ArrowUp, Check, ChevronDown, ClipboardList, Copy, Database, Lightbulb, Loader2, LogOut, Menu,
+  ArrowUp, Check, ChevronDown, CircleCheck, CircleX, ClipboardList, Copy, Database, Lightbulb, Loader2, LogOut, Menu,
   MessageCircle, Paperclip, Pencil, Plus, Search, Trash2, TriangleAlert, X,
 } from "lucide-react";
 import logo from "../assets/doott-logo.png";
@@ -23,7 +23,8 @@ const STARTERS = [
   "Lead says he already uses another data provider",
 ];
 const STAGE_TEXT = {
-  reading: "Reading the screenshots…", thinking: "Understanding…", checking: "Checking Doott data…", writing: "Writing replies…",
+  reading: "Reading the screenshots…", thinking: "Understanding…", checking: "Looking up Doott's live data…", writing: "Writing replies…",
+  verifying: "Double-checking the numbers…",
 };
 const STAGE_LABEL = {
   new: "New lead", asking_questions: "Asking questions", interested: "Interested", price_objection: "Price objection",
@@ -222,8 +223,32 @@ function ReplyCard({ r, phone, first }) {
   );
 }
 
+/** One looked-up fact: what was checked, the result, and where it came from. */
+function FactLine({ f }) {
+  const [label, ...rest] = String(f.text || "").split(/: (.*)/s);
+  const result = rest.join("") || f.text;
+  return (
+    <li className="flex gap-2">
+      {f.error
+        ? <CircleX size={15} className="mt-0.5 shrink-0 text-text-3" />
+        : <CircleCheck size={15} className="mt-0.5 shrink-0 text-green-600 dark:text-green-400" />}
+      <span className="min-w-0">
+        <span className="font-medium text-text">{label}</span>
+        {rest.length > 0 && <span className="text-text-2">: {result}</span>}
+        {f.source && f.source !== "none" && (
+          <span className="ml-1.5 rounded bg-surface-2 px-1.5 py-px text-[10px] font-semibold uppercase tracking-wide text-text-3">{f.source === "live" ? "live" : "nightly"}{f.cached ? " · cached" : ""}</span>
+        )}
+      </span>
+    </li>
+  );
+}
+
+/** Facts from the agent (new chats), or the old fixed data checks (chats from before 2026-12-23). */
 function DataChecks({ checks }) {
   if (!checks?.length) return null;
+  if (checks.some((c) => c.text)) {
+    return <ul className="space-y-1.5 text-sm" data-testid="facts">{checks.filter((c) => c.text).map((f, i) => <FactLine key={i} f={f} />)}</ul>;
+  }
   return (
     <div className="space-y-2 text-sm">
       {checks.map((c, i) => (
@@ -245,7 +270,9 @@ function AssistantMessage({ m, phone, last, onSuggest, busy }) {
   const d = m.data || {};
   const [open, setOpen] = useState(false);
   const cost = d.usage?.cost_usd != null ? ` · ≈₹${(d.usage.cost_usd * 85).toFixed(2)}` : "";
-  const hasDetails = d.next_step || d.follow_up?.text || d.checks?.length || d.facts_used?.length;
+  const facts = d.facts || d.checks || [];
+  const hasDetails = d.next_step || d.follow_up?.text || facts.length || d.facts_used?.length;
+  const looked = (d.facts || []).filter((f) => !f.error).length;
   return (
     <div className="flex gap-3" data-testid="assistant-message">
       <img src={logo} alt="" className="mt-0.5 h-7 w-7 shrink-0 rounded-lg" />
@@ -264,7 +291,7 @@ function AssistantMessage({ m, phone, last, onSuggest, busy }) {
         {hasDetails && (
           <div>
             <button onClick={() => setOpen((o) => !o)} className="inline-flex items-center gap-1 text-xs font-semibold text-text-3 hover:text-text">
-              <ChevronDown size={14} className={open ? "rotate-180" : ""} /> Next step, follow-up and data
+              <ChevronDown size={14} className={open ? "rotate-180" : ""} /> Next step, follow-up and sources{looked ? ` (${looked} looked up)` : ""}
             </button>
             {open && (
               <div className="mt-2 space-y-3 rounded-xl border border-border bg-surface p-3 text-sm">
@@ -276,7 +303,7 @@ function AssistantMessage({ m, phone, last, onSuggest, busy }) {
                     <CopyButton text={d.follow_up.text} label="Copy follow-up" />
                   </div>
                 )}
-                {d.checks?.length > 0 && <div><p className="mb-1 flex items-center gap-1.5 font-semibold text-text"><Database size={14} /> Doott data</p><DataChecks checks={d.checks} /></div>}
+                {facts.length > 0 && <div><p className="mb-1 flex items-center gap-1.5 font-semibold text-text"><Database size={14} /> Looked up in Doott's database</p><DataChecks checks={facts} /></div>}
                 {d.facts_used?.length > 0 && (
                   <div><p className="mb-1 font-semibold text-text">Facts used</p>
                     <ul className="list-disc space-y-0.5 pl-5 text-text-2">{d.facts_used.map((f, i) => <li key={i}>{f}</li>)}</ul></div>
@@ -301,11 +328,27 @@ function AssistantMessage({ m, phone, last, onSuggest, busy }) {
   );
 }
 
-function Pending({ stage }) {
+function Pending({ stage, tools = [] }) {
   return (
     <div className="flex gap-3" aria-live="polite">
       <img src={logo} alt="" className="mt-0.5 h-7 w-7 shrink-0 rounded-lg" />
-      <p className="flex items-center gap-2 pt-1 text-sm text-text-2"><Loader2 size={15} className="animate-spin text-accent" /> {STAGE_TEXT[stage] || "Thinking…"}</p>
+      <div className="min-w-0 space-y-2 pt-1">
+        <p className="flex items-center gap-2 text-sm text-text-2"><Loader2 size={15} className="animate-spin text-accent" /> {STAGE_TEXT[stage] || "Thinking…"}</p>
+        {tools.length > 0 && (
+          <ul className="space-y-1 border-l-2 border-border pl-3 text-[13px]" data-testid="tool-steps">
+            {tools.map((t) => (
+              <li key={t.id} className="flex gap-2">
+                {t.status === "running" && <Loader2 size={14} className="mt-0.5 shrink-0 animate-spin text-text-3" />}
+                {t.status === "done" && <CircleCheck size={14} className="mt-0.5 shrink-0 text-green-600 dark:text-green-400" />}
+                {t.status === "error" && <CircleX size={14} className="mt-0.5 shrink-0 text-text-3" />}
+                <span className="min-w-0 text-text-2">
+                  {t.status === "running" ? t.label : (t.result || t.label)}
+                </span>
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
     </div>
   );
 }
@@ -547,10 +590,15 @@ function Chat({ me, onSignOut, onExpired }) {
     form.append("language", language);
     form.append("goal", goal);
     setError("");
-    setPending({ text: body, urls, images: sendFiles.length, stage: sendFiles.length ? "reading" : "thinking" });
+    setPending({ text: body, urls, images: sendFiles.length, stage: sendFiles.length ? "reading" : "thinking", tools: [] });
     if (!overrideText) { setText(""); setFiles([]); }
     try {
-      const done = await api.chat(form, (stage) => setPending((p) => (p ? { ...p, stage } : p)));
+      const done = await api.chat(form, (ev) => setPending((p) => {
+        if (!p) return p;
+        if (ev.type === "stage") return { ...p, stage: ev.stage };
+        const tools = p.tools.some((t) => t.id === ev.id) ? p.tools.map((t) => (t.id === ev.id ? { ...t, ...ev } : t)) : [...p.tools, ev];
+        return { ...p, tools };
+      }));
       const [userMsg] = done.messages;
       if (userMsg && urls.length) localImages.current.set(userMsg.id, urls);
       setCurrent((cur) => ({ thread: done.thread, messages: [...(cur?.thread?.id === done.thread.id ? cur.messages : []), ...done.messages] }));
@@ -655,7 +703,7 @@ function Chat({ me, onSignOut, onExpired }) {
               {pending && (
                 <>
                   <UserMessage m={{ text: pending.text, images: pending.images }} urls={pending.urls} />
-                  <Pending stage={pending.stage} />
+                  <Pending stage={pending.stage} tools={pending.tools} />
                 </>
               )}
             </div>

@@ -56,10 +56,11 @@ export const deleteThread = (id) => call("DELETE", `/sales-chat/threads/${encode
 
 /**
  * Send one turn (text and/or screenshots). The server streams one JSON object per line:
- * {type:"stage"} while it works, then {type:"done", thread, messages} or {type:"error"}.
- * onStage(stage) is called for each stage; resolves with the "done" event.
+ * {type:"stage", stage} and {type:"tool", id, tool, label, status, result} while it works, then
+ * {type:"done", thread, messages} or {type:"error"}. onProgress(event) gets each stage / tool event;
+ * resolves with the "done" event.
  */
-export async function chat(form, onStage, timeoutMs = 300000) {
+export async function chat(form, onProgress, timeoutMs = 300000) {
   const headers = { "x-sales-device": deviceId() };
   const token = getToken();
   if (token) headers.authorization = `Bearer ${token}`;
@@ -82,7 +83,7 @@ export async function chat(form, onStage, timeoutMs = 300000) {
     if (!line.trim()) return null;
     let ev;
     try { ev = JSON.parse(line); } catch { return null; }
-    if (ev.type === "stage") { onStage?.(ev.stage); return null; }
+    if (ev.type === "stage" || ev.type === "tool") { onProgress?.(ev); return null; }
     if (ev.type === "error") throw new ApiError(ev.error || "Something went wrong.", 502, ev.code);
     if (ev.type === "done") return ev;
     return null;
