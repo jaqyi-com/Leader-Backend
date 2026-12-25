@@ -533,7 +533,9 @@ router.get("/stats", async (req, res) => {
 // ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 router.post("/refresh", async (req, res) => {
   try {
-    _schemaCache = null;
+    // The column list is fixed (KNOWN_PEOPLE_COLS) and getSchema() never rebuilds it, so reset it, never null it:
+    // a null here made every People search fail ("Cannot destructure 'selectSQL'") until the API restarted.
+    _schemaCache = buildSchemaObj(KNOWN_PEOPLE_COLS);
     await cacheDel(STATS_KEY);
     await cacheDel(COUNT_CACHE_KEY);
     await cacheDel("cache:final-people-categories-v1");

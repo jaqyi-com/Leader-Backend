@@ -43,6 +43,15 @@ test("search: list returns rows without internal columns", { skip }, async () =>
   }
 });
 
+test("refresh: the Refresh button does not break later searches", { skip }, async () => {
+  // POST /refresh used to null the column cache, which nothing rebuilt: every search then failed until a restart.
+  const r = await stack.http("POST", `${P}/refresh`, { token: user.token });
+  assert.equal(r.status, 200);
+  const after = await get("?limit=5");
+  assert.equal(after.status, 200);
+  assert.equal(after.json.records.length, 5);
+});
+
 test("pagination: limits are capped, bad values fall back, pages cover all rows exactly once", { skip }, async () => {
   assert.equal((await get("?limit=200")).json.records.length, 200, "250 and 500 per page are honoured (not capped at 100)");
   assert.equal((await get("?limit=1000")).json.records.length, 250, "limit capped at 500 (fixture has 250 rows)");
