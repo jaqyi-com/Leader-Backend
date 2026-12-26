@@ -1,3 +1,5 @@
+const { PEOPLE_M, COMPANIES_M } = require("../../utils/headline");
+
 
 const DEFAULT_FEATURE_FLAGS = [
   // ── 1. DATA ──
@@ -6,7 +8,7 @@ const DEFAULT_FEATURE_FLAGS = [
     title: "Companies Catalog",
     category: "lead_gen",
     categoryLabel: "Data",
-    description: "Search 1.5M+ B2B companies with phone numbers, domains, categories and locations.",
+    description: `Search ${COMPANIES_M}+ B2B companies with phone numbers, domains, categories and locations.`,
     path: "/app/companies",
     icon: "Building2",
     status: "enabled",
@@ -18,7 +20,7 @@ const DEFAULT_FEATURE_FLAGS = [
     title: "People Directory",
     category: "lead_gen",
     categoryLabel: "Data",
-    description: "Access 45M+ professional profiles with job titles, verified phones and location data.",
+    description: `Access ${PEOPLE_M}+ professional profiles with job titles, verified phones and location data.`,
     path: "/app/people",
     icon: "Users2",
     status: "enabled",

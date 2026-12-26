@@ -1,1305 +1,1371 @@
 {
- "generatedAt": "2026-11-12T14:44:30.948Z",
  "totals": {
-  "people": 45460624,
-  "companies": 1751626
+  "people": 47038022,
+  "companies": 4416248
  },
  "countries": [
   {
    "code": "IN",
    "name": "India",
-   "people": 21788231,
-   "companies": 305005
+   "people": 21792520,
+   "companies": 433305
   },
   {
    "code": "US",
    "name": "United States",
-   "people": 8985420,
-   "companies": 1190048
+   "people": 8998376,
+   "companies": 1524772
   },
   {
    "code": "CA",
    "name": "Canada",
-   "people": 153057,
-   "companies": 16361
-  },
-  {
-   "code": "GB",
-   "name": "United Kingdom",
-   "people": 1382,
-   "companies": 4157
+   "people": 154066,
+   "companies": 48903
   },
   {
    "code": "DE",
    "name": "Germany",
-   "people": 564,
-   "companies": 4091
+   "people": 2382,
+   "companies": 94543
   },
   {
-   "code": "PR",
-   "name": "Puerto Rico",
-   "people": 1800,
-   "companies": 415
-  },
-  {
-   "code": "AU",
-   "name": "Australia",
-   "people": 690,
-   "companies": 1415
-  },
-  {
-   "code": "FR",
-   "name": "France",
-   "people": 118,
-   "companies": 1608
-  },
-  {
-   "code": "JP",
-   "name": "Japan",
-   "people": 160,
-   "companies": 1532
-  },
-  {
-   "code": "RU",
-   "name": "Russia",
-   "people": 40,
-   "companies": 1434
-  },
-  {
-   "code": "NL",
-   "name": "Netherlands",
-   "people": 118,
-   "companies": 1343
-  },
-  {
-   "code": "AE",
-   "name": "United Arab Emirates",
-   "people": 1071,
-   "companies": 301
-  },
-  {
-   "code": "IT",
-   "name": "Italy",
-   "people": 77,
-   "companies": 1216
-  },
-  {
-   "code": "ES",
-   "name": "Spain",
-   "people": 109,
-   "companies": 1091
-  },
-  {
-   "code": "AT",
-   "name": "Austria",
-   "people": 549,
-   "companies": 564
-  },
-  {
-   "code": "IR",
-   "name": "Iran",
-   "people": 971,
-   "companies": 40
-  },
-  {
-   "code": "SE",
-   "name": "Sweden",
-   "people": 190,
-   "companies": 757
-  },
-  {
-   "code": "BR",
-   "name": "Brazil",
-   "people": 59,
-   "companies": 866
-  },
-  {
-   "code": "ZA",
-   "name": "South Africa",
-   "people": 663,
-   "companies": 229
-  },
-  {
-   "code": "VN",
-   "name": "Vietnam",
-   "people": 46,
-   "companies": 767
-  },
-  {
-   "code": "CH",
-   "name": "Switzerland",
-   "people": 71,
-   "companies": 715
-  },
-  {
-   "code": "PL",
-   "name": "Poland",
-   "people": 78,
-   "companies": 705
-  },
-  {
-   "code": "FI",
-   "name": "Finland",
-   "people": 301,
-   "companies": 470
-  },
-  {
-   "code": "SA",
-   "name": "Saudi Arabia",
-   "people": 548,
-   "companies": 129
-  },
-  {
-   "code": "PK",
-   "name": "Pakistan",
-   "people": 401,
-   "companies": 176
-  },
-  {
-   "code": "BE",
-   "name": "Belgium",
-   "people": 55,
-   "companies": 513
-  },
-  {
-   "code": "ID",
-   "name": "Indonesia",
-   "people": 120,
-   "companies": 403
-  },
-  {
-   "code": "DK",
-   "name": "Denmark",
-   "people": 27,
-   "companies": 461
-  },
-  {
-   "code": "NO",
-   "name": "Norway",
-   "people": 74,
-   "companies": 406
-  },
-  {
-   "code": "TR",
-   "name": "Türkiye",
-   "people": 27,
-   "companies": 427
-  },
-  {
-   "code": "CZ",
-   "name": "Czechia",
-   "people": 36,
-   "companies": 395
-  },
-  {
-   "code": "RO",
-   "name": "Romania",
-   "people": 148,
-   "companies": 243
-  },
-  {
-   "code": "CN",
-   "name": "China",
-   "people": 36,
-   "companies": 336
-  },
-  {
-   "code": "UA",
-   "name": "Ukraine",
-   "people": 17,
-   "companies": 348
-  },
-  {
-   "code": "MY",
-   "name": "Malaysia",
-   "people": 152,
-   "companies": 199
-  },
-  {
-   "code": "KR",
-   "name": "South Korea",
-   "people": 66,
-   "companies": 256
-  },
-  {
-   "code": "VI",
-   "name": "U.S. Virgin Islands",
-   "people": 275,
-   "companies": 38
-  },
-  {
-   "code": "GR",
-   "name": "Greece",
-   "people": 10,
-   "companies": 302
-  },
-  {
-   "code": "TH",
-   "name": "Thailand",
-   "people": 162,
-   "companies": 148
-  },
-  {
-   "code": "HK",
-   "name": "Hong Kong SAR China",
-   "people": 120,
-   "companies": 184
+   "code": "GB",
+   "name": "United Kingdom",
+   "people": 2957,
+   "companies": 45684
   },
   {
    "code": "IE",
    "name": "Ireland",
-   "people": 43,
-   "companies": 261
+   "people": 229,
+   "companies": 34684
   },
   {
-   "code": "NP",
-   "name": "Nepal",
-   "people": 177,
-   "companies": 119
+   "code": "FR",
+   "name": "France",
+   "people": 496,
+   "companies": 32242
   },
   {
-   "code": "OM",
-   "name": "Oman",
-   "people": 272,
-   "companies": 15
+   "code": "NL",
+   "name": "Netherlands",
+   "people": 862,
+   "companies": 25616
   },
   {
-   "code": "NZ",
-   "name": "New Zealand",
-   "people": 49,
-   "companies": 227
+   "code": "IT",
+   "name": "Italy",
+   "people": 277,
+   "companies": 25787
   },
   {
-   "code": "IL",
-   "name": "Israel",
-   "people": 39,
-   "companies": 221
+   "code": "CH",
+   "name": "Switzerland",
+   "people": 843,
+   "companies": 20462
   },
   {
-   "code": "TW",
-   "name": "Taiwan",
-   "people": 21,
-   "companies": 236
+   "code": "AU",
+   "name": "Australia",
+   "people": 1764,
+   "companies": 16706
+  },
+  {
+   "code": "JP",
+   "name": "Japan",
+   "people": 184,
+   "companies": 18152
+  },
+  {
+   "code": "RU",
+   "name": "Russia",
+   "people": 81,
+   "companies": 17535
+  },
+  {
+   "code": "ES",
+   "name": "Spain",
+   "people": 274,
+   "companies": 16417
+  },
+  {
+   "code": "AT",
+   "name": "Austria",
+   "people": 981,
+   "companies": 13881
+  },
+  {
+   "code": "PL",
+   "name": "Poland",
+   "people": 786,
+   "companies": 12745
+  },
+  {
+   "code": "SE",
+   "name": "Sweden",
+   "people": 1386,
+   "companies": 11241
+  },
+  {
+   "code": "CZ",
+   "name": "Czechia",
+   "people": 393,
+   "companies": 10043
+  },
+  {
+   "code": "BE",
+   "name": "Belgium",
+   "people": 401,
+   "companies": 9442
+  },
+  {
+   "code": "FI",
+   "name": "Finland",
+   "people": 2714,
+   "companies": 6294
+  },
+  {
+   "code": "NO",
+   "name": "Norway",
+   "people": 1285,
+   "companies": 7067
+  },
+  {
+   "code": "CN",
+   "name": "China",
+   "people": 146,
+   "companies": 8005
+  },
+  {
+   "code": "VN",
+   "name": "Vietnam",
+   "people": 69,
+   "companies": 7545
+  },
+  {
+   "code": "TR",
+   "name": "Türkiye",
+   "people": 89,
+   "companies": 7369
+  },
+  {
+   "code": "BR",
+   "name": "Brazil",
+   "people": 95,
+   "companies": 7252
+  },
+  {
+   "code": "DK",
+   "name": "Denmark",
+   "people": 372,
+   "companies": 6657
+  },
+  {
+   "code": "ID",
+   "name": "Indonesia",
+   "people": 137,
+   "companies": 6113
+  },
+  {
+   "code": "AE",
+   "name": "United Arab Emirates",
+   "people": 1137,
+   "companies": 4878
+  },
+  {
+   "code": "UA",
+   "name": "Ukraine",
+   "people": 60,
+   "companies": 5338
+  },
+  {
+   "code": "GR",
+   "name": "Greece",
+   "people": 59,
+   "companies": 4562
   },
   {
    "code": "HU",
    "name": "Hungary",
-   "people": 14,
-   "companies": 241
+   "people": 101,
+   "companies": 4299
+  },
+  {
+   "code": "RO",
+   "name": "Romania",
+   "people": 228,
+   "companies": 3780
+  },
+  {
+   "code": "MY",
+   "name": "Malaysia",
+   "people": 233,
+   "companies": 3769
+  },
+  {
+   "code": "NZ",
+   "name": "New Zealand",
+   "people": 282,
+   "companies": 3047
   },
   {
    "code": "MX",
    "name": "Mexico",
-   "people": 22,
-   "companies": 221
-  },
-  {
-   "code": "PT",
-   "name": "Portugal",
-   "people": 13,
-   "companies": 226
-  },
-  {
-   "code": "SG",
-   "name": "Singapore",
-   "people": 5,
-   "companies": 209
-  },
-  {
-   "code": "NG",
-   "name": "Nigeria",
-   "people": 76,
-   "companies": 120
-  },
-  {
-   "code": "AR",
-   "name": "Argentina",
-   "people": 11,
-   "companies": 181
-  },
-  {
-   "code": "BD",
-   "name": "Bangladesh",
-   "people": 50,
-   "companies": 130
-  },
-  {
-   "code": "PH",
-   "name": "Philippines",
-   "people": 65,
-   "companies": 114
-  },
-  {
-   "code": "EE",
-   "name": "Estonia",
-   "people": 30,
-   "companies": 127
+   "people": 140,
+   "companies": 3030
   },
   {
    "code": "SK",
    "name": "Slovakia",
-   "people": 4,
-   "companies": 149
+   "people": 100,
+   "companies": 3045
+  },
+  {
+   "code": "PT",
+   "name": "Portugal",
+   "people": 53,
+   "companies": 2848
+  },
+  {
+   "code": "TW",
+   "name": "Taiwan",
+   "people": 42,
+   "companies": 2847
+  },
+  {
+   "code": "PR",
+   "name": "Puerto Rico",
+   "people": 1801,
+   "companies": 1060
+  },
+  {
+   "code": "SG",
+   "name": "Singapore",
+   "people": 83,
+   "companies": 2753
+  },
+  {
+   "code": "IL",
+   "name": "Israel",
+   "people": 87,
+   "companies": 2691
+  },
+  {
+   "code": "ZA",
+   "name": "South Africa",
+   "people": 731,
+   "companies": 2019
+  },
+  {
+   "code": "PK",
+   "name": "Pakistan",
+   "people": 445,
+   "companies": 2232
+  },
+  {
+   "code": "TH",
+   "name": "Thailand",
+   "people": 184,
+   "companies": 2484
+  },
+  {
+   "code": "KR",
+   "name": "South Korea",
+   "people": 85,
+   "companies": 2467
+  },
+  {
+   "code": "EE",
+   "name": "Estonia",
+   "people": 316,
+   "companies": 2222
+  },
+  {
+   "code": "HK",
+   "name": "Hong Kong SAR China",
+   "people": 153,
+   "companies": 2346
+  },
+  {
+   "code": "IR",
+   "name": "Iran",
+   "people": 982,
+   "companies": 1374
+  },
+  {
+   "code": "AR",
+   "name": "Argentina",
+   "people": 18,
+   "companies": 2202
   },
   {
    "code": "CL",
    "name": "Chile",
-   "people": 40,
-   "companies": 100
-  },
-  {
-   "code": "EG",
-   "name": "Egypt",
-   "people": 50,
-   "companies": 90
-  },
-  {
-   "code": "BH",
-   "name": "Bahrain",
-   "people": 115,
-   "companies": 19
-  },
-  {
-   "code": "KW",
-   "name": "Kuwait",
-   "people": 105,
-   "companies": 21
-  },
-  {
-   "code": "LT",
-   "name": "Lithuania",
-   "people": 33,
-   "companies": 86
-  },
-  {
-   "code": "RS",
-   "name": "Serbia",
-   "people": 5,
-   "companies": 113
+   "people": 49,
+   "companies": 2030
   },
   {
    "code": "HR",
    "name": "Croatia",
-   "people": 6,
-   "companies": 101
-  },
-  {
-   "code": "KE",
-   "name": "Kenya",
-   "people": 21,
-   "companies": 86
-  },
-  {
-   "code": "BG",
-   "name": "Bulgaria",
-   "people": 10,
-   "companies": 96
-  },
-  {
-   "code": "LK",
-   "name": "Sri Lanka",
-   "people": 61,
-   "companies": 45
-  },
-  {
-   "code": "MA",
-   "name": "Morocco",
-   "people": 57,
-   "companies": 45
-  },
-  {
-   "code": "SI",
-   "name": "Slovenia",
-   "people": 9,
-   "companies": 77
-  },
-  {
-   "code": "MM",
-   "name": "Myanmar (Burma)",
-   "people": 71,
-   "companies": 11
+   "people": 33,
+   "companies": 1953
   },
   {
    "code": "LV",
    "name": "Latvia",
-   "people": 8,
-   "companies": 73
+   "people": 143,
+   "companies": 1773
+  },
+  {
+   "code": "LT",
+   "name": "Lithuania",
+   "people": 116,
+   "companies": 1641
+  },
+  {
+   "code": "SA",
+   "name": "Saudi Arabia",
+   "people": 561,
+   "companies": 1143
+  },
+  {
+   "code": "BD",
+   "name": "Bangladesh",
+   "people": 91,
+   "companies": 1551
   },
   {
    "code": "CO",
    "name": "Colombia",
-   "people": 4,
-   "companies": 75
+   "people": 14,
+   "companies": 1601
   },
   {
-   "code": "LU",
-   "name": "Luxembourg",
-   "people": 16,
-   "companies": 62
+   "code": "RS",
+   "name": "Serbia",
+   "people": 23,
+   "companies": 1538
   },
   {
-   "code": "KZ",
-   "name": "Kazakhstan",
-   "people": 12,
-   "companies": 56
+   "code": "NG",
+   "name": "Nigeria",
+   "people": 98,
+   "companies": 1403
   },
   {
-   "code": "IS",
-   "name": "Iceland",
-   "people": 1,
-   "companies": 66
+   "code": "EG",
+   "name": "Egypt",
+   "people": 59,
+   "companies": 1259
+  },
+  {
+   "code": "PH",
+   "name": "Philippines",
+   "people": 80,
+   "companies": 1226
+  },
+  {
+   "code": "BG",
+   "name": "Bulgaria",
+   "people": 20,
+   "companies": 1261
+  },
+  {
+   "code": "SI",
+   "name": "Slovenia",
+   "people": 35,
+   "companies": 1170
+  },
+  {
+   "code": "NP",
+   "name": "Nepal",
+   "people": 209,
+   "companies": 893
   },
   {
    "code": "PE",
    "name": "Peru",
-   "people": 4,
-   "companies": 61
+   "people": 12,
+   "companies": 963
+  },
+  {
+   "code": "LU",
+   "name": "Luxembourg",
+   "people": 70,
+   "companies": 817
   },
   {
    "code": "CY",
    "name": "Cyprus",
-   "people": 12,
-   "companies": 51
+   "people": 28,
+   "companies": 818
   },
   {
-   "code": "QA",
-   "name": "Qatar",
-   "people": 30,
-   "companies": 33
+   "code": "MA",
+   "name": "Morocco",
+   "people": 62,
+   "companies": 750
   },
   {
-   "code": "GH",
-   "name": "Ghana",
-   "people": 21,
-   "companies": 40
+   "code": "LK",
+   "name": "Sri Lanka",
+   "people": 75,
+   "companies": 710
+  },
+  {
+   "code": "KE",
+   "name": "Kenya",
+   "people": 43,
+   "companies": 723
+  },
+  {
+   "code": "KZ",
+   "name": "Kazakhstan",
+   "people": 17,
+   "companies": 670
+  },
+  {
+   "code": "CR",
+   "name": "Costa Rica",
+   "people": 40,
+   "companies": 603
   },
   {
    "code": "BY",
    "name": "Belarus",
    "people": 2,
-   "companies": 55
+   "companies": 612
   },
   {
-   "code": "TZ",
-   "name": "Tanzania",
-   "people": 35,
-   "companies": 22
+   "code": "IS",
+   "name": "Iceland",
+   "people": 22,
+   "companies": 566
   },
   {
-   "code": "AM",
-   "name": "Armenia",
-   "people": 6,
-   "companies": 49
-  },
-  {
-   "code": "KH",
-   "name": "Cambodia",
-   "people": 15,
-   "companies": 37
-  },
-  {
-   "code": "AF",
-   "name": "Afghanistan",
-   "people": 45,
-   "companies": 6
-  },
-  {
-   "code": "AZ",
-   "name": "Azerbaijan",
-   "people": 7,
-   "companies": 43
-  },
-  {
-   "code": "JO",
-   "name": "Jordan",
-   "people": 27,
-   "companies": 23
-  },
-  {
-   "code": "CR",
-   "name": "Costa Rica",
-   "people": 21,
-   "companies": 28
-  },
-  {
-   "code": "UG",
-   "name": "Uganda",
-   "people": 24,
-   "companies": 25
+   "code": "DO",
+   "name": "Dominican Republic",
+   "people": 4,
+   "companies": 577
   },
   {
    "code": "LB",
    "name": "Lebanon",
-   "people": 13,
-   "companies": 35
+   "people": 21,
+   "companies": 526
+  },
+  {
+   "code": "BA",
+   "name": "Bosnia & Herzegovina",
+   "people": 8,
+   "companies": 533
+  },
+  {
+   "code": "EC",
+   "name": "Ecuador",
+   "people": 4,
+   "companies": 526
+  },
+  {
+   "code": "GH",
+   "name": "Ghana",
+   "people": 31,
+   "companies": 496
+  },
+  {
+   "code": "MT",
+   "name": "Malta",
+   "people": 15,
+   "companies": 476
+  },
+  {
+   "code": "OM",
+   "name": "Oman",
+   "people": 286,
+   "companies": 194
+  },
+  {
+   "code": "KH",
+   "name": "Cambodia",
+   "people": 28,
+   "companies": 405
+  },
+  {
+   "code": "KW",
+   "name": "Kuwait",
+   "people": 107,
+   "companies": 310
+  },
+  {
+   "code": "UG",
+   "name": "Uganda",
+   "people": 27,
+   "companies": 390
+  },
+  {
+   "code": "QA",
+   "name": "Qatar",
+   "people": 44,
+   "companies": 371
+  },
+  {
+   "code": "VI",
+   "name": "U.S. Virgin Islands",
+   "people": 275,
+   "companies": 128
+  },
+  {
+   "code": "AZ",
+   "name": "Azerbaijan",
+   "people": 8,
+   "companies": 393
+  },
+  {
+   "code": "JO",
+   "name": "Jordan",
+   "people": 33,
+   "companies": 331
+  },
+  {
+   "code": "AM",
+   "name": "Armenia",
+   "people": 7,
+   "companies": 351
+  },
+  {
+   "code": "UY",
+   "name": "Uruguay",
+   "people": 9,
+   "companies": 341
+  },
+  {
+   "code": "PA",
+   "name": "Panama",
+   "people": 19,
+   "companies": 319
+  },
+  {
+   "code": "GE",
+   "name": "Georgia",
+   "people": 8,
+   "companies": 328
+  },
+  {
+   "code": "BH",
+   "name": "Bahrain",
+   "people": 141,
+   "companies": 188
+  },
+  {
+   "code": "TZ",
+   "name": "Tanzania",
+   "people": 36,
+   "companies": 293
+  },
+  {
+   "code": "GT",
+   "name": "Guatemala",
+   "people": 2,
+   "companies": 318
+  },
+  {
+   "code": "AL",
+   "name": "Albania",
+   "people": 9,
+   "companies": 274
+  },
+  {
+   "code": "MD",
+   "name": "Moldova",
+   "people": 5,
+   "companies": 273
   },
   {
    "code": "TN",
    "name": "Tunisia",
    "people": 28,
-   "companies": 16
+   "companies": 250
   },
   {
-   "code": "GE",
-   "name": "Georgia",
+   "code": "JM",
+   "name": "Jamaica",
+   "people": 11,
+   "companies": 262
+  },
+  {
+   "code": "MK",
+   "name": "North Macedonia",
    "people": 7,
-   "companies": 36
+   "companies": 259
   },
   {
-   "code": "DO",
-   "name": "Dominican Republic",
+   "code": "VE",
+   "name": "Venezuela",
    "people": 2,
-   "companies": 39
+   "companies": 241
   },
   {
-   "code": "BA",
-   "name": "Bosnia & Herzegovina",
-   "people": 2,
-   "companies": 38
+   "code": "MM",
+   "name": "Myanmar (Burma)",
+   "people": 76,
+   "companies": 160
   },
   {
-   "code": "MT",
-   "name": "Malta",
-   "people": 5,
-   "companies": 32
+   "code": "ME",
+   "name": "Montenegro",
+   "people": 1,
+   "companies": 234
   },
   {
-   "code": "TT",
-   "name": "Trinidad & Tobago",
-   "people": 16,
-   "companies": 21
-  },
-  {
-   "code": "CU",
-   "name": "Cuba",
-   "people": 26,
-   "companies": 10
+   "code": "IQ",
+   "name": "Iraq",
+   "people": 13,
+   "companies": 220
   },
   {
    "code": "UZ",
    "name": "Uzbekistan",
    "people": 4,
-   "companies": 30
-  },
-  {
-   "code": "EC",
-   "name": "Ecuador",
-   "people": 1,
-   "companies": 32
-  },
-  {
-   "code": "UY",
-   "name": "Uruguay",
-   "people": 3,
-   "companies": 30
-  },
-  {
-   "code": "MK",
-   "name": "North Macedonia",
-   "people": 4,
-   "companies": 24
-  },
-  {
-   "code": "JM",
-   "name": "Jamaica",
-   "people": 10,
-   "companies": 17
+   "companies": 190
   },
   {
    "code": "MU",
    "name": "Mauritius",
-   "people": 14,
-   "companies": 12
+   "people": 15,
+   "companies": 163
   },
   {
-   "code": "KG",
-   "name": "Kyrgyzstan",
-   "people": 0,
-   "companies": 25
+   "code": "TT",
+   "name": "Trinidad & Tobago",
+   "people": 19,
+   "companies": 159
   },
   {
-   "code": "MD",
-   "name": "Moldova",
-   "people": 2,
-   "companies": 23
-  },
-  {
-   "code": "AL",
-   "name": "Albania",
-   "people": 7,
-   "companies": 17
-  },
-  {
-   "code": "DZ",
-   "name": "Algeria",
-   "people": 8,
-   "companies": 16
-  },
-  {
-   "code": "IQ",
-   "name": "Iraq",
+   "code": "PY",
+   "name": "Paraguay",
    "people": 4,
-   "companies": 20
+   "companies": 171
   },
   {
-   "code": "LY",
-   "name": "Libya",
-   "people": 21,
-   "companies": 2
+   "code": "JE",
+   "name": "Jersey",
+   "people": 11,
+   "companies": 163
   },
   {
-   "code": "GT",
-   "name": "Guatemala",
-   "people": 0,
-   "companies": 21
-  },
-  {
-   "code": "BM",
-   "name": "Bermuda",
-   "people": 8,
-   "companies": 11
+   "code": "CM",
+   "name": "Cameroon",
+   "people": 3,
+   "companies": 165
   },
   {
    "code": "MN",
    "name": "Mongolia",
    "people": 0,
-   "companies": 17
-  },
-  {
-   "code": "VE",
-   "name": "Venezuela",
-   "people": 1,
-   "companies": 15
-  },
-  {
-   "code": "YE",
-   "name": "Yemen",
-   "people": 12,
-   "companies": 3
-  },
-  {
-   "code": "BO",
-   "name": "Bolivia",
-   "people": 2,
-   "companies": 12
-  },
-  {
-   "code": "CD",
-   "name": "Congo - Kinshasa",
-   "people": 7,
-   "companies": 7
-  },
-  {
-   "code": "SV",
-   "name": "El Salvador",
-   "people": 3,
-   "companies": 11
-  },
-  {
-   "code": "XK",
-   "name": "Kosovo",
-   "people": 0,
-   "companies": 14
-  },
-  {
-   "code": "PS",
-   "name": "Palestinian Territories",
-   "people": 5,
-   "companies": 9
-  },
-  {
-   "code": "PY",
-   "name": "Paraguay",
-   "people": 3,
-   "companies": 11
-  },
-  {
-   "code": "BB",
-   "name": "Barbados",
-   "people": 9,
-   "companies": 4
-  },
-  {
-   "code": "ET",
-   "name": "Ethiopia",
-   "people": 3,
-   "companies": 10
-  },
-  {
-   "code": "MO",
-   "name": "Macao SAR China",
-   "people": 1,
-   "companies": 12
-  },
-  {
-   "code": "MV",
-   "name": "Maldives",
-   "people": 0,
-   "companies": 13
-  },
-  {
-   "code": "NA",
-   "name": "Namibia",
-   "people": 5,
-   "companies": 8
-  },
-  {
-   "code": "NI",
-   "name": "Nicaragua",
-   "people": 9,
-   "companies": 4
-  },
-  {
-   "code": "PA",
-   "name": "Panama",
-   "people": 3,
-   "companies": 9
+   "companies": 168
   },
   {
    "code": "SN",
    "name": "Senegal",
    "people": 2,
-   "companies": 10
-  },
-  {
-   "code": "ZM",
-   "name": "Zambia",
-   "people": 10,
-   "companies": 2
-  },
-  {
-   "code": "CM",
-   "name": "Cameroon",
-   "people": 1,
-   "companies": 10
-  },
-  {
-   "code": "MC",
-   "name": "Monaco",
-   "people": 2,
-   "companies": 9
-  },
-  {
-   "code": "AO",
-   "name": "Angola",
-   "people": 3,
-   "companies": 7
-  },
-  {
-   "code": "HT",
-   "name": "Haiti",
-   "people": 5,
-   "companies": 5
-  },
-  {
-   "code": "RE",
-   "name": "Réunion",
-   "people": 1,
-   "companies": 9
-  },
-  {
-   "code": "SO",
-   "name": "Somalia",
-   "people": 4,
-   "companies": 6
-  },
-  {
-   "code": "VA",
-   "name": "Vatican City",
-   "people": 0,
-   "companies": 10
-  },
-  {
-   "code": "ZW",
-   "name": "Zimbabwe",
-   "people": 3,
-   "companies": 7
-  },
-  {
-   "code": "BT",
-   "name": "Bhutan",
-   "people": 3,
-   "companies": 6
-  },
-  {
-   "code": "BW",
-   "name": "Botswana",
-   "people": 7,
-   "companies": 2
-  },
-  {
-   "code": "CI",
-   "name": "Côte d’Ivoire",
-   "people": 0,
-   "companies": 8
-  },
-  {
-   "code": "GN",
-   "name": "Guinea",
-   "people": 2,
-   "companies": 6
-  },
-  {
-   "code": "MG",
-   "name": "Madagascar",
-   "people": 5,
-   "companies": 3
-  },
-  {
-   "code": "ME",
-   "name": "Montenegro",
-   "people": 0,
-   "companies": 8
-  },
-  {
-   "code": "SD",
-   "name": "Sudan",
-   "people": 7,
-   "companies": 1
+   "companies": 165
   },
   {
    "code": "BS",
    "name": "Bahamas",
    "people": 0,
-   "companies": 7
+   "companies": 165
   },
   {
-   "code": "FO",
-   "name": "Faroe Islands",
-   "people": 3,
-   "companies": 4
-  },
-  {
-   "code": "MZ",
-   "name": "Mozambique",
-   "people": 4,
-   "companies": 3
-  },
-  {
-   "code": "KN",
-   "name": "St. Kitts & Nevis",
-   "people": 0,
-   "companies": 7
-  },
-  {
-   "code": "TC",
-   "name": "Turks & Caicos Islands",
+   "code": "XK",
+   "name": "Kosovo",
    "people": 2,
-   "companies": 5
+   "companies": 163
   },
   {
-   "code": "KY",
-   "name": "Cayman Islands",
-   "people": 2,
-   "companies": 4
-  },
-  {
-   "code": "CW",
-   "name": "Curaçao",
-   "people": 2,
-   "companies": 4
-  },
-  {
-   "code": "GU",
-   "name": "Guam",
-   "people": 0,
-   "companies": 6
+   "code": "DZ",
+   "name": "Algeria",
+   "people": 10,
+   "companies": 148
   },
   {
    "code": "LI",
    "name": "Liechtenstein",
-   "people": 0,
-   "companies": 6
+   "people": 12,
+   "companies": 146
   },
   {
-   "code": "MW",
-   "name": "Malawi",
-   "people": 1,
-   "companies": 5
-  },
-  {
-   "code": "MR",
-   "name": "Mauritania",
-   "people": 3,
-   "companies": 3
-  },
-  {
-   "code": "PG",
-   "name": "Papua New Guinea",
-   "people": 0,
-   "companies": 6
-  },
-  {
-   "code": "RW",
-   "name": "Rwanda",
-   "people": 0,
-   "companies": 6
-  },
-  {
-   "code": "TJ",
-   "name": "Tajikistan",
-   "people": 1,
-   "companies": 5
-  },
-  {
-   "code": "TG",
-   "name": "Togo",
-   "people": 0,
-   "companies": 6
-  },
-  {
-   "code": "BQ",
-   "name": "Caribbean Netherlands",
-   "people": 0,
-   "companies": 5
-  },
-  {
-   "code": "HN",
-   "name": "Honduras",
-   "people": 0,
-   "companies": 5
-  },
-  {
-   "code": "SC",
-   "name": "Seychelles",
+   "code": "MC",
+   "name": "Monaco",
    "people": 2,
-   "companies": 3
+   "companies": 154
   },
   {
-   "code": "SY",
-   "name": "Syria",
+   "code": "CD",
+   "name": "Congo - Kinshasa",
+   "people": 16,
+   "companies": 133
+  },
+  {
+   "code": "RE",
+   "name": "Réunion",
+   "people": 8,
+   "companies": 132
+  },
+  {
+   "code": "SV",
+   "name": "El Salvador",
    "people": 3,
-   "companies": 2
+   "companies": 135
+  },
+  {
+   "code": "BO",
+   "name": "Bolivia",
+   "people": 4,
+   "companies": 132
+  },
+  {
+   "code": "BM",
+   "name": "Bermuda",
+   "people": 12,
+   "companies": 120
+  },
+  {
+   "code": "CI",
+   "name": "Côte d’Ivoire",
+   "people": 0,
+   "companies": 131
+  },
+  {
+   "code": "KG",
+   "name": "Kyrgyzstan",
+   "people": 0,
+   "companies": 129
+  },
+  {
+   "code": "BB",
+   "name": "Barbados",
+   "people": 10,
+   "companies": 117
   },
   {
    "code": "BZ",
    "name": "Belize",
    "people": 0,
-   "companies": 4
+   "companies": 124
   },
   {
-   "code": "BF",
-   "name": "Burkina Faso",
-   "people": 1,
-   "companies": 3
-  },
-  {
-   "code": "CG",
-   "name": "Congo - Brazzaville",
+   "code": "RW",
+   "name": "Rwanda",
    "people": 2,
-   "companies": 2
+   "companies": 117
   },
   {
-   "code": "GM",
-   "name": "Gambia",
-   "people": 0,
-   "companies": 4
+   "code": "ET",
+   "name": "Ethiopia",
+   "people": 3,
+   "companies": 115
   },
   {
-   "code": "GI",
-   "name": "Gibraltar",
+   "code": "AW",
+   "name": "Aruba",
+   "people": 33,
+   "companies": 83
+  },
+  {
+   "code": "KY",
+   "name": "Cayman Islands",
+   "people": 13,
+   "companies": 103
+  },
+  {
+   "code": "ZW",
+   "name": "Zimbabwe",
+   "people": 3,
+   "companies": 110
+  },
+  {
+   "code": "AF",
+   "name": "Afghanistan",
+   "people": 45,
+   "companies": 64
+  },
+  {
+   "code": "NA",
+   "name": "Namibia",
+   "people": 7,
+   "companies": 102
+  },
+  {
+   "code": "ZM",
+   "name": "Zambia",
+   "people": 20,
+   "companies": 86
+  },
+  {
+   "code": "HN",
+   "name": "Honduras",
    "people": 1,
-   "companies": 3
+   "companies": 104
   },
   {
-   "code": "GG",
-   "name": "Guernsey",
+   "code": "MV",
+   "name": "Maldives",
+   "people": 9,
+   "companies": 95
+  },
+  {
+   "code": "AO",
+   "name": "Angola",
+   "people": 5,
+   "companies": 94
+  },
+  {
+   "code": "MO",
+   "name": "Macao SAR China",
    "people": 1,
-   "companies": 3
+   "companies": 97
+  },
+  {
+   "code": "CW",
+   "name": "Curaçao",
+   "people": 4,
+   "companies": 92
+  },
+  {
+   "code": "GP",
+   "name": "Guadeloupe",
+   "people": 1,
+   "companies": 88
+  },
+  {
+   "code": "MZ",
+   "name": "Mozambique",
+   "people": 6,
+   "companies": 70
+  },
+  {
+   "code": "CU",
+   "name": "Cuba",
+   "people": 26,
+   "companies": 47
   },
   {
    "code": "IM",
    "name": "Isle of Man",
-   "people": 2,
-   "companies": 2
-  },
-  {
-   "code": "JE",
-   "name": "Jersey",
-   "people": 0,
-   "companies": 4
-  },
-  {
-   "code": "LA",
-   "name": "Laos",
-   "people": 3,
-   "companies": 1
-  },
-  {
-   "code": "ML",
-   "name": "Mali",
-   "people": 2,
-   "companies": 2
-  },
-  {
-   "code": "NC",
-   "name": "New Caledonia",
-   "people": 2,
-   "companies": 2
-  },
-  {
-   "code": "NE",
-   "name": "Niger",
-   "people": 1,
-   "companies": 3
-  },
-  {
-   "code": "WS",
-   "name": "Samoa",
-   "people": 3,
-   "companies": 1
-  },
-  {
-   "code": "SL",
-   "name": "Sierra Leone",
-   "people": 2,
-   "companies": 2
-  },
-  {
-   "code": "SX",
-   "name": "Sint Maarten",
-   "people": 2,
-   "companies": 2
-  },
-  {
-   "code": "VC",
-   "name": "St. Vincent & Grenadines",
-   "people": 2,
-   "companies": 2
-  },
-  {
-   "code": "SR",
-   "name": "Suriname",
-   "people": 2,
-   "companies": 2
-  },
-  {
-   "code": "VU",
-   "name": "Vanuatu",
-   "people": 2,
-   "companies": 2
-  },
-  {
-   "code": "AS",
-   "name": "American Samoa",
-   "people": 0,
-   "companies": 3
-  },
-  {
-   "code": "AD",
-   "name": "Andorra",
-   "people": 2,
-   "companies": 1
-  },
-  {
-   "code": "AG",
-   "name": "Antigua & Barbuda",
-   "people": 2,
-   "companies": 1
-  },
-  {
-   "code": "VG",
-   "name": "British Virgin Islands",
-   "people": 0,
-   "companies": 3
-  },
-  {
-   "code": "BN",
-   "name": "Brunei",
-   "people": 0,
-   "companies": 3
-  },
-  {
-   "code": "BI",
-   "name": "Burundi",
-   "people": 2,
-   "companies": 1
-  },
-  {
-   "code": "CF",
-   "name": "Central African Republic",
-   "people": 2,
-   "companies": 1
-  },
-  {
-   "code": "FJ",
-   "name": "Fiji",
-   "people": 0,
-   "companies": 3
-  },
-  {
-   "code": "GA",
-   "name": "Gabon",
-   "people": 0,
-   "companies": 3
-  },
-  {
-   "code": "GL",
-   "name": "Greenland",
-   "people": 0,
-   "companies": 3
-  },
-  {
-   "code": "LS",
-   "name": "Lesotho",
-   "people": 2,
-   "companies": 1
+   "people": 5,
+   "companies": 66
   },
   {
    "code": "MQ",
    "name": "Martinique",
    "people": 0,
-   "companies": 3
+   "companies": 71
   },
   {
-   "code": "SM",
-   "name": "San Marino",
-   "people": 0,
-   "companies": 3
-  },
-  {
-   "code": "LC",
-   "name": "St. Lucia",
-   "people": 3,
-   "companies": 0
-  },
-  {
-   "code": "AX",
-   "name": "Åland Islands",
-   "people": 0,
-   "companies": 2
-  },
-  {
-   "code": "AI",
-   "name": "Anguilla",
-   "people": 0,
-   "companies": 2
-  },
-  {
-   "code": "AW",
-   "name": "Aruba",
-   "people": 0,
-   "companies": 2
-  },
-  {
-   "code": "KM",
-   "name": "Comoros",
-   "people": 0,
-   "companies": 2
-  },
-  {
-   "code": "SZ",
-   "name": "Eswatini",
-   "people": 1,
-   "companies": 1
-  },
-  {
-   "code": "GF",
-   "name": "French Guiana",
-   "people": 0,
-   "companies": 2
+   "code": "NI",
+   "name": "Nicaragua",
+   "people": 9,
+   "companies": 58
   },
   {
    "code": "PF",
    "name": "French Polynesia",
    "people": 0,
-   "companies": 2
+   "companies": 64
   },
   {
-   "code": "GP",
-   "name": "Guadeloupe",
+   "code": "HT",
+   "name": "Haiti",
+   "people": 5,
+   "companies": 59
+  },
+  {
+   "code": "PS",
+   "name": "Palestinian Territories",
+   "people": 5,
+   "companies": 59
+  },
+  {
+   "code": "MG",
+   "name": "Madagascar",
+   "people": 5,
+   "companies": 58
+  },
+  {
+   "code": "SY",
+   "name": "Syria",
+   "people": 4,
+   "companies": 59
+  },
+  {
+   "code": "YE",
+   "name": "Yemen",
+   "people": 12,
+   "companies": 51
+  },
+  {
+   "code": "BW",
+   "name": "Botswana",
+   "people": 7,
+   "companies": 54
+  },
+  {
+   "code": "FO",
+   "name": "Faroe Islands",
+   "people": 3,
+   "companies": 57
+  },
+  {
+   "code": "SC",
+   "name": "Seychelles",
+   "people": 2,
+   "companies": 58
+  },
+  {
+   "code": "SO",
+   "name": "Somalia",
+   "people": 6,
+   "companies": 54
+  },
+  {
+   "code": "FJ",
+   "name": "Fiji",
+   "people": 9,
+   "companies": 50
+  },
+  {
+   "code": "AG",
+   "name": "Antigua & Barbuda",
+   "people": 15,
+   "companies": 40
+  },
+  {
+   "code": "GU",
+   "name": "Guam",
    "people": 0,
-   "companies": 2
+   "companies": 55
   },
   {
-   "code": "MP",
-   "name": "Northern Mariana Islands",
+   "code": "MW",
+   "name": "Malawi",
+   "people": 3,
+   "companies": 52
+  },
+  {
+   "code": "BN",
+   "name": "Brunei",
+   "people": 0,
+   "companies": 54
+  },
+  {
+   "code": "BT",
+   "name": "Bhutan",
+   "people": 6,
+   "companies": 47
+  },
+  {
+   "code": "AD",
+   "name": "Andorra",
+   "people": 2,
+   "companies": 50
+  },
+  {
+   "code": "BF",
+   "name": "Burkina Faso",
+   "people": 5,
+   "companies": 45
+  },
+  {
+   "code": "LY",
+   "name": "Libya",
+   "people": 21,
+   "companies": 27
+  },
+  {
+   "code": "SX",
+   "name": "Sint Maarten",
+   "people": 4,
+   "companies": 43
+  },
+  {
+   "code": "GG",
+   "name": "Guernsey",
    "people": 1,
-   "companies": 1
+   "companies": 43
   },
   {
-   "code": "ST",
-   "name": "São Tomé & Príncipe",
+   "code": "SD",
+   "name": "Sudan",
+   "people": 7,
+   "companies": 37
+  },
+  {
+   "code": "LA",
+   "name": "Laos",
+   "people": 5,
+   "companies": 38
+  },
+  {
+   "code": "TG",
+   "name": "Togo",
+   "people": 2,
+   "companies": 41
+  },
+  {
+   "code": "BQ",
+   "name": "Caribbean Netherlands",
    "people": 0,
-   "companies": 2
+   "companies": 41
   },
   {
-   "code": "TM",
-   "name": "Turkmenistan",
+   "code": "GN",
+   "name": "Guinea",
+   "people": 3,
+   "companies": 38
+  },
+  {
+   "code": "ML",
+   "name": "Mali",
+   "people": 2,
+   "companies": 39
+  },
+  {
+   "code": "GY",
+   "name": "Guyana",
+   "people": 5,
+   "companies": 35
+  },
+  {
+   "code": "VG",
+   "name": "British Virgin Islands",
    "people": 1,
-   "companies": 1
+   "companies": 37
   },
   {
-   "code": "BJ",
-   "name": "Benin",
+   "code": "SR",
+   "name": "Suriname",
+   "people": 2,
+   "companies": 36
+  },
+  {
+   "code": "CV",
+   "name": "Cape Verde",
    "people": 0,
-   "companies": 1
+   "companies": 36
   },
   {
-   "code": "TD",
-   "name": "Chad",
+   "code": "LC",
+   "name": "St. Lucia",
+   "people": 3,
+   "companies": 32
+  },
+  {
+   "code": "TJ",
+   "name": "Tajikistan",
    "people": 1,
-   "companies": 0
+   "companies": 34
   },
   {
-   "code": "CK",
-   "name": "Cook Islands",
-   "people": 0,
-   "companies": 1
-  },
-  {
-   "code": "DM",
-   "name": "Dominica",
-   "people": 1,
-   "companies": 0
-  },
-  {
-   "code": "GQ",
-   "name": "Equatorial Guinea",
-   "people": 0,
-   "companies": 1
+   "code": "TC",
+   "name": "Turks & Caicos Islands",
+   "people": 2,
+   "companies": 33
   },
   {
    "code": "GD",
    "name": "Grenada",
    "people": 0,
-   "companies": 1
+   "companies": 34
   },
   {
-   "code": "GY",
-   "name": "Guyana",
+   "code": "GM",
+   "name": "Gambia",
    "people": 0,
-   "companies": 1
+   "companies": 33
+  },
+  {
+   "code": "KN",
+   "name": "St. Kitts & Nevis",
+   "people": 0,
+   "companies": 33
+  },
+  {
+   "code": "TM",
+   "name": "Turkmenistan",
+   "people": 1,
+   "companies": 32
+  },
+  {
+   "code": "BJ",
+   "name": "Benin",
+   "people": 0,
+   "companies": 31
+  },
+  {
+   "code": "NC",
+   "name": "New Caledonia",
+   "people": 2,
+   "companies": 29
+  },
+  {
+   "code": "SL",
+   "name": "Sierra Leone",
+   "people": 2,
+   "companies": 29
+  },
+  {
+   "code": "GA",
+   "name": "Gabon",
+   "people": 1,
+   "companies": 29
+  },
+  {
+   "code": "GI",
+   "name": "Gibraltar",
+   "people": 1,
+   "companies": 29
+  },
+  {
+   "code": "MR",
+   "name": "Mauritania",
+   "people": 3,
+   "companies": 27
+  },
+  {
+   "code": "PG",
+   "name": "Papua New Guinea",
+   "people": 0,
+   "companies": 28
+  },
+  {
+   "code": "SM",
+   "name": "San Marino",
+   "people": 0,
+   "companies": 28
+  },
+  {
+   "code": "VU",
+   "name": "Vanuatu",
+   "people": 2,
+   "companies": 22
+  },
+  {
+   "code": "CG",
+   "name": "Congo - Brazzaville",
+   "people": 2,
+   "companies": 21
+  },
+  {
+   "code": "GF",
+   "name": "French Guiana",
+   "people": 0,
+   "companies": 19
+  },
+  {
+   "code": "VC",
+   "name": "St. Vincent & Grenadines",
+   "people": 2,
+   "companies": 17
+  },
+  {
+   "code": "BI",
+   "name": "Burundi",
+   "people": 2,
+   "companies": 16
+  },
+  {
+   "code": "TD",
+   "name": "Chad",
+   "people": 1,
+   "companies": 17
+  },
+  {
+   "code": "NE",
+   "name": "Niger",
+   "people": 2,
+   "companies": 16
+  },
+  {
+   "code": "AI",
+   "name": "Anguilla",
+   "people": 0,
+   "companies": 17
   },
   {
    "code": "LR",
    "name": "Liberia",
    "people": 0,
-   "companies": 1
-  },
-  {
-   "code": "PW",
-   "name": "Palau",
-   "people": 0,
-   "companies": 1
+   "companies": 17
   },
   {
    "code": "SS",
    "name": "South Sudan",
    "people": 0,
-   "companies": 1
+   "companies": 16
   },
   {
-   "code": "SJ",
-   "name": "Svalbard & Jan Mayen",
+   "code": "MP",
+   "name": "Northern Mariana Islands",
+   "people": 1,
+   "companies": 14
+  },
+  {
+   "code": "VA",
+   "name": "Vatican City",
    "people": 0,
-   "companies": 1
+   "companies": 15
+  },
+  {
+   "code": "DM",
+   "name": "Dominica",
+   "people": 1,
+   "companies": 13
+  },
+  {
+   "code": "SZ",
+   "name": "Eswatini",
+   "people": 1,
+   "companies": 13
+  },
+  {
+   "code": "LS",
+   "name": "Lesotho",
+   "people": 2,
+   "companies": 9
+  },
+  {
+   "code": "PW",
+   "name": "Palau",
+   "people": 0,
+   "companies": 11
   },
   {
    "code": "TL",
    "name": "Timor-Leste",
    "people": 0,
+   "companies": 11
+  },
+  {
+   "code": "BL",
+   "name": "St. Barthélemy",
+   "people": 0,
+   "companies": 9
+  },
+  {
+   "code": "AX",
+   "name": "Åland Islands",
+   "people": 0,
+   "companies": 8
+  },
+  {
+   "code": "AS",
+   "name": "American Samoa",
+   "people": 0,
+   "companies": 8
+  },
+  {
+   "code": "CF",
+   "name": "Central African Republic",
+   "people": 2,
+   "companies": 6
+  },
+  {
+   "code": "GQ",
+   "name": "Equatorial Guinea",
+   "people": 0,
+   "companies": 8
+  },
+  {
+   "code": "GL",
+   "name": "Greenland",
+   "people": 0,
+   "companies": 8
+  },
+  {
+   "code": "KM",
+   "name": "Comoros",
+   "people": 0,
+   "companies": 7
+  },
+  {
+   "code": "CK",
+   "name": "Cook Islands",
+   "people": 0,
+   "companies": 7
+  },
+  {
+   "code": "YT",
+   "name": "Mayotte",
+   "people": 0,
+   "companies": 7
+  },
+  {
+   "code": "WS",
+   "name": "Samoa",
+   "people": 3,
+   "companies": 4
+  },
+  {
+   "code": "ST",
+   "name": "São Tomé & Príncipe",
+   "people": 0,
+   "companies": 7
+  },
+  {
+   "code": "MH",
+   "name": "Marshall Islands",
+   "people": 0,
+   "companies": 6
+  },
+  {
+   "code": "SJ",
+   "name": "Svalbard & Jan Mayen",
+   "people": 0,
+   "companies": 5
+  },
+  {
+   "code": "DJ",
+   "name": "Djibouti",
+   "people": 0,
+   "companies": 4
+  },
+  {
+   "code": "FM",
+   "name": "Micronesia",
+   "people": 0,
+   "companies": 4
+  },
+  {
+   "code": "ER",
+   "name": "Eritrea",
+   "people": 0,
+   "companies": 3
+  },
+  {
+   "code": "GW",
+   "name": "Guinea-Bissau",
+   "people": 0,
+   "companies": 3
+  },
+  {
+   "code": "MS",
+   "name": "Montserrat",
+   "people": 0,
+   "companies": 2
+  },
+  {
+   "code": "IO",
+   "name": "British Indian Ocean Territory",
+   "people": 0,
+   "companies": 1
+  },
+  {
+   "code": "KP",
+   "name": "North Korea",
+   "people": 0,
    "companies": 1
   }
- ]
+ ],
+ "generatedAt": "2026-12-25T21:32:14.405Z"
 }

@@ -1,1418 +1,6374 @@
 {
-  "generatedAt": "2026-11-12T15:09:23.314Z",
   "countries": {
-    "CA": {
-      "name": "Canada",
+    "AE": {
+      "name": "United Arab Emirates",
+      "people": [
+        {
+          "name": "Dubai",
+          "count": 54
+        }
+      ],
       "companies": [
         {
-          "name": "Toronto",
-          "state": "ON",
-          "count": 2032
+          "name": "Dubai",
+          "count": 1222
         },
         {
-          "name": "Vancouver",
-          "state": "BC",
-          "count": 1038
+          "name": "Abu Dhabi",
+          "count": 202
         },
         {
-          "name": "Calgary",
-          "state": "AB",
-          "count": 954
+          "name": "Sharjah",
+          "count": 118
         },
         {
-          "name": "Montreal",
-          "state": "QC",
-          "count": 776
+          "name": "Ajman",
+          "count": 22
+        }
+      ]
+    },
+    "AL": {
+      "name": "Albania",
+      "people": [],
+      "companies": [
+        {
+          "name": "Tirana",
+          "count": 57
+        }
+      ]
+    },
+    "AM": {
+      "name": "Armenia",
+      "people": [],
+      "companies": [
+        {
+          "name": "Yerevan",
+          "count": 48
+        }
+      ]
+    },
+    "AR": {
+      "name": "Argentina",
+      "people": [],
+      "companies": [
+        {
+          "name": "Buenos Aires",
+          "count": 574
         },
         {
-          "name": "Ottawa",
-          "state": "ON",
-          "count": 668
-        },
-        {
-          "name": "Mississauga",
-          "state": "ON",
-          "count": 624
-        },
-        {
-          "name": "Edmonton",
-          "state": "AB",
-          "count": 468
-        },
-        {
-          "name": "Winnipeg",
-          "state": "MB",
-          "count": 334
-        },
-        {
-          "name": "Markham",
-          "state": "ON",
-          "count": 250
-        },
-        {
-          "name": "London",
-          "state": "ON",
-          "count": 207
-        },
-        {
-          "name": "Victoria",
-          "state": "BC",
-          "count": 193
-        },
-        {
-          "name": "Burnaby",
-          "state": "BC",
-          "count": 178
-        },
-        {
-          "name": "Burlington",
-          "state": "ON",
-          "count": 157
-        },
-        {
-          "name": "Richmond",
-          "state": "BC",
-          "count": 146
-        },
-        {
-          "name": "Brampton",
-          "state": "ON",
-          "count": 142
-        },
-        {
-          "name": "Kitchener",
-          "state": "ON",
-          "count": 138
-        },
-        {
-          "name": "Oakville",
-          "state": "ON",
-          "count": 131
-        },
-        {
-          "name": "Guelph",
-          "state": "ON",
-          "count": 130
-        },
-        {
-          "name": "Surrey",
-          "state": "BC",
-          "count": 130
-        },
-        {
-          "name": "Milton",
-          "state": "ON",
-          "count": 130
-        },
-        {
-          "name": "Windsor",
-          "state": "ON",
-          "count": 126
-        },
-        {
-          "name": "Halifax",
-          "state": "NS",
-          "count": 123
-        },
-        {
-          "name": "North York",
-          "state": "ON",
-          "count": 114
-        },
-        {
-          "name": "Richmond Hill",
-          "state": "ON",
-          "count": 113
-        },
-        {
-          "name": "Waterloo",
-          "state": "ON",
-          "count": 112
-        },
-        {
-          "name": "Hamilton",
-          "state": "ON",
-          "count": 104
-        },
-        {
-          "name": "Etobicoke",
-          "state": "ON",
-          "count": 99
-        },
-        {
-          "name": "Laval",
-          "state": "QC",
-          "count": 95
-        },
-        {
-          "name": "Saskatoon",
-          "state": "SK",
-          "count": 92
-        },
-        {
-          "name": "Saint-Laurent",
-          "state": "QC",
-          "count": 87
-        },
-        {
-          "name": "Quebec",
-          "state": "QC",
-          "count": 87
-        },
-        {
-          "name": "Concord",
-          "state": "ON",
-          "count": 86
-        },
-        {
-          "name": "Scarborough",
-          "state": "ON",
-          "count": 82
-        },
-        {
-          "name": "Regina",
-          "state": "SK",
-          "count": 79
-        },
-        {
-          "name": "Cambridge",
-          "state": "ON",
-          "count": 79
-        },
-        {
-          "name": "Kelowna",
-          "state": "BC",
-          "count": 79
-        },
-        {
-          "name": "North Vancouver",
-          "state": "BC",
-          "count": 78
-        },
-        {
-          "name": "Dartmouth",
-          "state": "NS",
-          "count": 76
-        },
-        {
-          "name": "Brantford",
-          "state": "ON",
-          "count": 65
-        },
-        {
-          "name": "Delta",
-          "state": "BC",
-          "count": 64
-        },
-        {
-          "name": "Barrie",
-          "state": "ON",
-          "count": 60
-        },
-        {
-          "name": "Woodbridge",
-          "state": "ON",
-          "count": 60
-        },
-        {
-          "name": "St Catharines",
-          "state": "ON",
-          "count": 55
-        },
-        {
-          "name": "Vaughan",
-          "state": "ON",
-          "count": 54
-        },
-        {
-          "name": "Coquitlam",
-          "state": "BC",
-          "count": 53
-        },
-        {
-          "name": "Kingston",
-          "state": "ON",
+          "name": "Córdoba",
           "count": 50
         },
         {
-          "name": "Langley",
-          "state": "BC",
-          "count": 49
+          "name": "Rosario",
+          "count": 46
         },
         {
-          "name": "Newmarket",
-          "state": "ON",
+          "name": "Ciudad Autónoma de Buenos Aires",
+          "count": 31
+        }
+      ]
+    },
+    "AT": {
+      "name": "Austria",
+      "people": [
+        {
+          "name": "Wien",
+          "count": 207
+        },
+        {
+          "name": "Salzburg",
+          "count": 26
+        }
+      ],
+      "companies": [
+        {
+          "name": "Wien",
+          "count": 1479
+        },
+        {
+          "name": "Graz",
+          "count": 246
+        },
+        {
+          "name": "Salzburg",
+          "count": 216
+        },
+        {
+          "name": "Linz",
+          "count": 182
+        },
+        {
+          "name": "Innsbruck",
+          "count": 138
+        },
+        {
+          "name": "Klagenfurt",
+          "count": 52
+        },
+        {
+          "name": "Vienna",
+          "count": 51
+        },
+        {
+          "name": "Dornbirn",
           "count": 47
         },
         {
-          "name": "Sudbury",
-          "state": "ON",
+          "name": "Bregenz",
+          "count": 47
+        },
+        {
+          "name": "Feldkirch",
           "count": 45
         },
         {
-          "name": "St-Laurent",
-          "state": "QC",
+          "name": "Mödling",
           "count": 44
         },
         {
-          "name": "Fredericton",
-          "state": "NB",
-          "count": 43
-        },
-        {
-          "name": "Gatineau",
-          "state": "QC",
-          "count": 42
-        },
-        {
-          "name": "Kanata",
-          "state": "ON",
-          "count": 42
-        },
-        {
-          "name": "Longueuil",
-          "state": "QC",
-          "count": 41
-        },
-        {
-          "name": "Niagara Falls",
-          "state": "ON",
-          "count": 41
-        },
-        {
-          "name": "Pickering",
-          "state": "ON",
-          "count": 40
-        },
-        {
-          "name": "St. John'S",
-          "state": "NL",
-          "count": 37
-        },
-        {
-          "name": "Dorval",
-          "state": "QC",
+          "name": "Wels",
           "count": 36
         },
         {
-          "name": "Boucherville",
-          "state": "QC",
-          "count": 35
-        },
-        {
-          "name": "Whitby",
-          "state": "ON",
-          "count": 35
-        },
-        {
-          "name": "Lethbridge",
-          "state": "AB",
-          "count": 35
-        },
-        {
-          "name": "Peterborough",
-          "state": "ON",
-          "count": 34
-        },
-        {
-          "name": "Nanaimo",
-          "state": "BC",
-          "count": 33
-        },
-        {
-          "name": "Pointe-Claire",
-          "state": "QC",
-          "count": 33
-        },
-        {
-          "name": "Red Deer",
-          "state": "AB",
-          "count": 33
-        },
-        {
-          "name": "Charlottetown",
-          "state": "PE",
-          "count": 32
-        },
-        {
-          "name": "New Westminster",
-          "state": "BC",
-          "count": 32
-        },
-        {
-          "name": "Abbotsford",
-          "state": "BC",
+          "name": "St. Pölten",
           "count": 31
         },
         {
-          "name": "Oshawa",
-          "state": "ON",
-          "count": 31
-        },
-        {
-          "name": "Prince George",
-          "state": "BC",
-          "count": 31
-        },
-        {
-          "name": "St. Catharines",
-          "state": "ON",
+          "name": "Baden",
           "count": 30
         },
         {
-          "name": "Belleville",
-          "state": "ON",
-          "count": 29
+          "name": "Villach",
+          "count": 30
         },
         {
-          "name": "Moncton",
-          "state": "NB",
+          "name": "Wiener Neustadt",
           "count": 28
         },
         {
-          "name": "Nepean",
-          "state": "ON",
-          "count": 28
+          "name": "Sankt Pölten",
+          "count": 27
         },
         {
-          "name": "Sherwood Park",
-          "state": "AB",
-          "count": 28
-        },
-        {
-          "name": "Thunder Bay",
-          "state": "ON",
-          "count": 28
-        },
-        {
-          "name": "Kamloops",
-          "state": "BC",
-          "count": 26
-        },
-        {
-          "name": "Aurora",
-          "state": "ON",
-          "count": 26
-        },
-        {
-          "name": "Grande Prairie",
-          "state": "AB",
+          "name": "Eisenstadt",
           "count": 25
         },
         {
-          "name": "Port Coquitlam",
-          "state": "BC",
-          "count": 25
+          "name": "Steyr",
+          "count": 24
         },
         {
-          "name": "Quebec City",
-          "state": "QC",
-          "count": 25
-        },
-        {
-          "name": "Saint John",
-          "state": "NB",
-          "count": 25
-        },
-        {
-          "name": "North Bay",
-          "state": "ON",
-          "count": 23
-        },
-        {
-          "name": "Thornhill",
-          "state": "ON",
-          "count": 23
-        },
-        {
-          "name": "West Vancouver",
-          "state": "BC",
-          "count": 23
-        },
-        {
-          "name": "Vernon",
-          "state": "BC",
+          "name": "Schladming",
           "count": 22
-        },
-        {
-          "name": "Ajax",
-          "state": "ON",
-          "count": 21
-        },
-        {
-          "name": "Anjou",
-          "state": "QC",
-          "count": 21
-        },
-        {
-          "name": "Stoney Creek",
-          "state": "ON",
-          "count": 20
         }
-      ],
+      ]
+    },
+    "AU": {
+      "name": "Australia",
       "people": [
         {
-          "name": "Toronto",
-          "state": "ON",
-          "count": 30425
-        },
-        {
-          "name": "Ottawa",
-          "state": "ON",
-          "count": 9788
-        },
-        {
-          "name": "Montreal",
-          "state": "QC",
-          "count": 9622
-        },
-        {
-          "name": "Vancouver",
-          "state": "BC",
-          "count": 9505
-        },
-        {
-          "name": "Calgary",
-          "state": "AB",
-          "count": 9300
-        },
-        {
-          "name": "Mississauga",
-          "state": "ON",
-          "count": 6660
-        },
-        {
-          "name": "Edmonton",
-          "state": "AB",
-          "count": 4461
-        },
-        {
-          "name": "Winnipeg",
-          "state": "MB",
-          "count": 3252
-        },
-        {
-          "name": "Markham",
-          "state": "ON",
-          "count": 2941
-        },
-        {
-          "name": "Burnaby",
-          "state": "BC",
-          "count": 2200
-        },
-        {
-          "name": "Waterloo",
-          "state": "ON",
-          "count": 2184
-        },
-        {
-          "name": "Richmond",
-          "state": "BC",
-          "count": 1814
-        },
-        {
-          "name": "Victoria",
-          "state": "BC",
-          "count": 1694
-        },
-        {
-          "name": "London",
-          "state": "ON",
-          "count": 1505
-        },
-        {
-          "name": "Halifax",
-          "state": "NS",
-          "count": 1440
-        },
-        {
-          "name": "Burlington",
-          "state": "ON",
-          "count": 1334
-        },
-        {
-          "name": "Brampton",
-          "state": "ON",
-          "count": 1328
-        },
-        {
-          "name": "Oakville",
-          "state": "ON",
-          "count": 1193
-        },
-        {
-          "name": "Kitchener",
-          "state": "ON",
-          "count": 1152
-        },
-        {
-          "name": "Richmond Hill",
-          "state": "ON",
-          "count": 1152
-        },
-        {
-          "name": "Guelph",
-          "state": "ON",
-          "count": 1089
-        },
-        {
-          "name": "Milton",
-          "state": "ON",
-          "count": 1084
-        },
-        {
-          "name": "Etobicoke",
-          "state": "ON",
-          "count": 1073
-        },
-        {
-          "name": "Concord",
-          "state": "ON",
-          "count": 974
-        },
-        {
-          "name": "Saint-Laurent",
-          "state": "QC",
-          "count": 919
-        },
-        {
-          "name": "Saint Laurent",
-          "state": "QC",
-          "count": 919
-        },
-        {
-          "name": "Hamilton",
-          "state": "ON",
-          "count": 902
-        },
-        {
-          "name": "Surrey",
-          "state": "BC",
-          "count": 891
-        },
-        {
-          "name": "Saskatoon",
-          "state": "SK",
-          "count": 858
-        },
-        {
-          "name": "Regina",
-          "state": "SK",
-          "count": 834
-        },
-        {
-          "name": "Quebec",
-          "state": "QC",
-          "count": 778
-        },
-        {
-          "name": "North York",
-          "state": "ON",
-          "count": 777
-        },
-        {
-          "name": "Windsor",
-          "state": "ON",
-          "count": 694
-        },
-        {
-          "name": "Laval",
-          "state": "QC",
-          "count": 694
-        },
-        {
-          "name": "St-Laurent",
-          "state": "QC",
-          "count": 680
-        },
-        {
-          "name": "Gatineau",
-          "state": "QC",
-          "count": 670
-        },
-        {
-          "name": "Kelowna",
-          "state": "BC",
-          "count": 619
-        },
-        {
-          "name": "Cambridge",
-          "state": "ON",
-          "count": 598
-        },
-        {
-          "name": "Vaughan",
-          "state": "ON",
-          "count": 569
-        },
-        {
-          "name": "Hull",
-          "state": "QC",
-          "count": 555
-        },
-        {
-          "name": "Dartmouth",
-          "state": "NS",
-          "count": 515
-        },
-        {
-          "name": "St. John S",
-          "state": "NL",
-          "count": 505
-        },
-        {
-          "name": "Pointe-Claire",
-          "state": "QC",
-          "count": 493
-        },
-        {
-          "name": "Scarborough",
-          "state": "ON",
-          "count": 487
-        },
-        {
-          "name": "North Vancouver",
-          "state": "BC",
-          "count": 481
-        },
-        {
-          "name": "Fredericton",
-          "state": "NB",
-          "count": 470
-        },
-        {
-          "name": "Coquitlam",
-          "state": "BC",
-          "count": 466
-        },
-        {
-          "name": "Delta",
-          "state": "BC",
-          "count": 461
-        },
-        {
-          "name": "Moncton",
-          "state": "NB",
-          "count": 459
-        },
-        {
-          "name": "Sherwood Park",
-          "state": "AB",
-          "count": 452
-        },
-        {
-          "name": "Lethbridge",
-          "state": "AB",
-          "count": 451
-        },
-        {
-          "name": "Brantford",
-          "state": "ON",
-          "count": 448
-        },
-        {
-          "name": "Longueuil",
-          "state": "QC",
-          "count": 440
-        },
-        {
-          "name": "Woodbridge",
-          "state": "ON",
-          "count": 431
-        },
-        {
-          "name": "St. John'S",
-          "state": "NL",
-          "count": 417
-        },
-        {
-          "name": "St Catharines",
-          "state": "ON",
-          "count": 405
-        },
-        {
-          "name": "Barrie",
-          "state": "ON",
-          "count": 396
-        },
-        {
-          "name": "Kingston",
-          "state": "ON",
-          "count": 369
-        },
-        {
-          "name": "Langley",
-          "state": "BC",
-          "count": 367
-        },
-        {
-          "name": "Oshawa",
-          "state": "ON",
-          "count": 364
-        },
-        {
-          "name": "Boucherville",
-          "state": "QC",
-          "count": 352
-        },
-        {
-          "name": "Pickering",
-          "state": "ON",
-          "count": 351
-        },
-        {
-          "name": "Dorval",
-          "state": "QC",
-          "count": 339
-        },
-        {
-          "name": "Kanata",
-          "state": "ON",
-          "count": 339
-        },
-        {
-          "name": "Nanaimo",
-          "state": "BC",
-          "count": 327
-        },
-        {
-          "name": "Aurora",
-          "state": "ON",
-          "count": 326
-        },
-        {
-          "name": "New Westminster",
-          "state": "BC",
-          "count": 308
-        },
-        {
-          "name": "Newmarket",
-          "state": "ON",
-          "count": 299
-        },
-        {
-          "name": "Sudbury",
-          "state": "ON",
-          "count": 289
-        },
-        {
-          "name": "Saint John",
-          "state": "NB",
-          "count": 287
-        },
-        {
-          "name": "Niagara Falls",
-          "state": "ON",
-          "count": 278
-        },
-        {
-          "name": "St. Catharines",
-          "state": "ON",
-          "count": 278
-        },
-        {
-          "name": "Yellowknife",
-          "state": "NT",
-          "count": 277
-        },
-        {
-          "name": "Peterborough",
-          "state": "ON",
-          "count": 255
-        },
-        {
-          "name": "Quebec City",
-          "state": "QC",
-          "count": 253
-        },
-        {
-          "name": "Prince George",
-          "state": "BC",
-          "count": 247
-        },
-        {
-          "name": "Whitby",
-          "state": "ON",
-          "count": 244
-        },
-        {
-          "name": "Red Deer",
-          "state": "AB",
-          "count": 243
-        },
-        {
-          "name": "Sellarton",
-          "state": "NS",
-          "count": 239
-        },
-        {
-          "name": "Thunder Bay",
-          "state": "ON",
-          "count": 238
-        },
-        {
-          "name": "Abbotsford",
-          "state": "BC",
-          "count": 235
-        },
-        {
-          "name": "Thornhill",
-          "state": "ON",
-          "count": 230
-        },
-        {
-          "name": "Charlottetown",
-          "state": "PE",
-          "count": 224
-        },
-        {
-          "name": "Nepean",
-          "state": "ON",
-          "count": 223
-        },
-        {
-          "name": "West Saint-Laurent",
-          "state": "QC",
-          "count": 221
-        },
-        {
-          "name": "Vernon",
-          "state": "BC",
-          "count": 214
-        },
-        {
-          "name": "Kamloops",
-          "state": "BC",
-          "count": 195
-        },
-        {
-          "name": "Port Coquitlam",
-          "state": "BC",
-          "count": 192
-        },
-        {
-          "name": "Dollard-D-Ormeaux",
-          "state": "QC",
-          "count": 192
-        },
-        {
-          "name": "Banff",
-          "state": "AB",
-          "count": 176
-        },
-        {
-          "name": "Brockville",
-          "state": "ON",
-          "count": 176
-        },
-        {
-          "name": "St. John",
-          "state": "NB",
-          "count": 176
-        },
-        {
-          "name": "Sarnia",
-          "state": "ON",
-          "count": 173
-        },
-        {
-          "name": "Gander",
-          "state": "NL",
-          "count": 171
-        },
-        {
-          "name": "Belleville",
-          "state": "ON",
-          "count": 168
-        },
-        {
-          "name": "Lachine",
-          "state": "QC",
-          "count": 168
-        },
-        {
-          "name": "Woodstock",
-          "state": "ON",
-          "count": 168
-        },
-        {
-          "name": "Saint-Leonard",
-          "state": "QC",
-          "count": 167
-        },
-        {
-          "name": "Ajax",
-          "state": "ON",
-          "count": 165
-        },
-        {
-          "name": "Bolton",
-          "state": "ON",
-          "count": 165
-        },
-        {
-          "name": "Campbell River",
-          "state": "BC",
-          "count": 164
-        },
-        {
-          "name": "Mont-Royal",
-          "state": "QC",
-          "count": 162
-        },
-        {
-          "name": "Lasalle",
-          "state": "QC",
-          "count": 161
-        },
+          "name": "Sydney",
+          "count": 68
+        }
+      ],
+      "companies": [
         {
           "name": "Sydney",
-          "state": "NS",
-          "count": 160
+          "count": 1176
         },
         {
-          "name": "Stoney Creek",
-          "state": "ON",
-          "count": 159
+          "name": "Melbourne",
+          "count": 735
         },
         {
-          "name": "St Thomas",
-          "state": "ON",
-          "count": 156
+          "name": "Brisbane",
+          "count": 316
         },
         {
-          "name": "St. Laurent",
-          "state": "QC",
-          "count": 153
+          "name": "Perth",
+          "count": 280
         },
         {
-          "name": "Drummondville",
-          "state": "QC",
-          "count": 150
+          "name": "Adelaide",
+          "count": 227
         },
         {
-          "name": "Welland",
-          "state": "ON",
-          "count": 145
-        },
-        {
-          "name": "Anjou",
-          "state": "QC",
-          "count": 142
-        },
-        {
-          "name": "Sault Ste Marie",
-          "state": "ON",
-          "count": 141
-        },
-        {
-          "name": "Grande Prairie",
-          "state": "AB",
-          "count": 140
-        },
-        {
-          "name": "Westmount",
-          "state": "QC",
+          "name": "Canberra",
           "count": 137
         },
         {
-          "name": "North Bay",
-          "state": "ON",
-          "count": 136
+          "name": "Southport",
+          "count": 87
         },
         {
-          "name": "West Vancouver",
-          "state": "BC",
-          "count": 131
+          "name": "Parramatta",
+          "count": 75
         },
         {
-          "name": "Sherbrooke",
-          "state": "QC",
-          "count": 127
+          "name": "Newcastle",
+          "count": 72
         },
         {
-          "name": "Niagara-On-The-Lake",
-          "state": "ON",
-          "count": 120
+          "name": "Geelong",
+          "count": 64
         },
         {
-          "name": "Niagara On The Lake",
-          "state": "ON",
-          "count": 120
+          "name": "Hobart",
+          "count": 63
         },
         {
-          "name": "Trois-Rivires",
-          "state": "QC",
-          "count": 119
+          "name": "Clayton",
+          "count": 63
         },
         {
-          "name": "QuÃ©bec",
-          "state": "QC",
-          "count": 117
+          "name": "Dandenong",
+          "count": 63
         },
         {
-          "name": "Georgetown",
-          "state": "ON",
+          "name": "Blacktown",
+          "count": 57
+        },
+        {
+          "name": "Croydon",
+          "count": 53
+        },
+        {
+          "name": "Toowoomba",
+          "count": 48
+        },
+        {
+          "name": "Ringwood",
+          "count": 46
+        },
+        {
+          "name": "Liverpool",
+          "count": 45
+        },
+        {
+          "name": "Darwin",
+          "count": 43
+        },
+        {
+          "name": "Tweed Heads",
+          "count": 43
+        },
+        {
+          "name": "Bankstown",
+          "count": 42
+        },
+        {
+          "name": "Wollongong",
+          "count": 39
+        },
+        {
+          "name": "Sutherland",
+          "count": 39
+        },
+        {
+          "name": "Terrey Hills",
+          "count": 37
+        },
+        {
+          "name": "Nambour",
+          "count": 35
+        },
+        {
+          "name": "Townsville",
+          "count": 34
+        },
+        {
+          "name": "Ballarat",
+          "count": 30
+        },
+        {
+          "name": "Albury",
+          "count": 29
+        },
+        {
+          "name": "Gosford",
+          "count": 29
+        },
+        {
+          "name": "Bendigo",
+          "count": 27
+        },
+        {
+          "name": "North Sydney",
+          "count": 25
+        },
+        {
+          "name": "Spearwood",
+          "count": 24
+        },
+        {
+          "name": "Penrith",
+          "count": 23
+        },
+        {
+          "name": "Noosaville",
+          "count": 23
+        },
+        {
+          "name": "Wanneroo",
+          "count": 22
+        },
+        {
+          "name": "Eltham",
+          "count": 22
+        },
+        {
+          "name": "Caboolture",
+          "count": 21
+        },
+        {
+          "name": "McLaren Vale",
+          "count": 21
+        },
+        {
+          "name": "Cairns",
+          "count": 21
+        },
+        {
+          "name": "Windsor",
+          "count": 21
+        },
+        {
+          "name": "Port Macquarie",
+          "count": 20
+        },
+        {
+          "name": "Campbelltown",
+          "count": 20
+        }
+      ]
+    },
+    "AZ": {
+      "name": "Azerbaijan",
+      "people": [],
+      "companies": [
+        {
+          "name": "Baku",
           "count": 115
         },
         {
-          "name": "Saint-Hyacinthe",
-          "state": "QC",
-          "count": 113
+          "name": "Bakı",
+          "count": 22
+        }
+      ]
+    },
+    "BA": {
+      "name": "Bosnia & Herzegovina",
+      "people": [],
+      "companies": [
+        {
+          "name": "Sarajevo",
+          "count": 30
         },
         {
-          "name": "Whistler",
-          "state": "BC",
-          "count": 111
+          "name": "Banja Luka",
+          "count": 27
+        }
+      ]
+    },
+    "BD": {
+      "name": "Bangladesh",
+      "people": [],
+      "companies": [
+        {
+          "name": "Dhaka",
+          "count": 186
+        }
+      ]
+    },
+    "BE": {
+      "name": "Belgium",
+      "people": [
+        {
+          "name": "Bruxelles",
+          "count": 35
         },
         {
-          "name": "Sault Ste. Marie",
-          "state": "ON",
-          "count": 110
+          "name": "Leuven",
+          "count": 30
+        }
+      ],
+      "companies": [
+        {
+          "name": "Bruxelles",
+          "count": 766
         },
         {
-          "name": "Mirabel",
-          "state": "QC",
-          "count": 109
+          "name": "Antwerp",
+          "count": 415
         },
         {
-          "name": "Ontario",
-          "state": "ON",
-          "count": 109
+          "name": "Ghent",
+          "count": 160
         },
         {
-          "name": "Boisbriand",
-          "state": "QC",
-          "count": 107
+          "name": "Hasselt",
+          "count": 130
         },
         {
-          "name": "Brossard",
-          "state": "QC",
-          "count": 107
+          "name": "Leuven",
+          "count": 126
         },
         {
-          "name": "Rougemont",
-          "state": "QC",
-          "count": 107
+          "name": "Kortrijk",
+          "count": 117
         },
         {
-          "name": "Bedford",
-          "state": "NS",
-          "count": 104
+          "name": "Liège",
+          "count": 93
         },
         {
-          "name": "Kirkland",
-          "state": "QC",
-          "count": 104
+          "name": "Bruges",
+          "count": 78
         },
         {
-          "name": "Gloucester",
-          "state": "ON",
-          "count": 103
+          "name": "Herentals",
+          "count": 75
+        },
+        {
+          "name": "Genk",
+          "count": 70
+        },
+        {
+          "name": "Mechelen",
+          "count": 69
+        },
+        {
+          "name": "Namur",
+          "count": 68
+        },
+        {
+          "name": "Roeselare",
+          "count": 58
+        },
+        {
+          "name": "Gent",
+          "count": 57
+        },
+        {
+          "name": "Antwerpen",
+          "count": 56
+        },
+        {
+          "name": "Brussel",
+          "count": 54
+        },
+        {
+          "name": "Verviers",
+          "count": 53
+        },
+        {
+          "name": "Charleroi",
+          "count": 48
+        },
+        {
+          "name": "Stavelot",
+          "count": 44
+        },
+        {
+          "name": "Wavre",
+          "count": 42
+        },
+        {
+          "name": "Aalst",
+          "count": 40
+        },
+        {
+          "name": "Tournai",
+          "count": 36
+        },
+        {
+          "name": "Mons",
+          "count": 33
+        },
+        {
+          "name": "Libramont-Chevigny",
+          "count": 33
+        },
+        {
+          "name": "Brussels",
+          "count": 27
+        },
+        {
+          "name": "Dendermonde",
+          "count": 26
+        },
+        {
+          "name": "Tongeren",
+          "count": 26
+        },
+        {
+          "name": "Brugge",
+          "count": 22
+        },
+        {
+          "name": "Ronse",
+          "count": 21
+        }
+      ]
+    },
+    "BG": {
+      "name": "Bulgaria",
+      "people": [],
+      "companies": [
+        {
+          "name": "Sofia",
+          "count": 155
+        },
+        {
+          "name": "София",
+          "count": 57
+        },
+        {
+          "name": "Varna",
+          "count": 20
+        }
+      ]
+    },
+    "BR": {
+      "name": "Brazil",
+      "people": [
+        {
+          "name": "São Paulo",
+          "count": 43
+        }
+      ],
+      "companies": [
+        {
+          "name": "São Paulo",
+          "count": 2143
+        },
+        {
+          "name": "Rio de Janeiro",
+          "count": 464
+        },
+        {
+          "name": "Brasília",
+          "count": 87
+        },
+        {
+          "name": "Belo Horizonte",
+          "count": 79
+        },
+        {
+          "name": "Curitiba",
+          "count": 76
+        },
+        {
+          "name": "Campinas",
+          "count": 59
+        },
+        {
+          "name": "Porto Alegre",
+          "count": 58
+        },
+        {
+          "name": "Goiânia",
+          "count": 53
+        },
+        {
+          "name": "Florianópolis",
+          "count": 42
+        },
+        {
+          "name": "Mato Grosso",
+          "count": 39
+        },
+        {
+          "name": "Centro",
+          "count": 30
+        },
+        {
+          "name": "Fortaleza",
+          "count": 29
+        },
+        {
+          "name": "Vitória",
+          "count": 28
+        },
+        {
+          "name": "Ribeirão Preto",
+          "count": 25
+        },
+        {
+          "name": "Manaus",
+          "count": 24
+        },
+        {
+          "name": "Barueri",
+          "count": 24
+        },
+        {
+          "name": "Salvador",
+          "count": 23
+        },
+        {
+          "name": "Belém",
+          "count": 21
+        }
+      ]
+    },
+    "BY": {
+      "name": "Belarus",
+      "people": [],
+      "companies": [
+        {
+          "name": "Минск",
+          "count": 65
+        }
+      ]
+    },
+    "CA": {
+      "name": "Canada",
+      "people": [
+        {
+          "name": "Toronto",
+          "count": 30464,
+          "state": "ON"
+        },
+        {
+          "name": "Ottawa",
+          "count": 9800,
+          "state": "ON"
+        },
+        {
+          "name": "Montreal",
+          "count": 9629,
+          "state": "QC"
+        },
+        {
+          "name": "Vancouver",
+          "count": 9553,
+          "state": "BC"
+        },
+        {
+          "name": "Calgary",
+          "count": 9306,
+          "state": "AB"
+        },
+        {
+          "name": "Mississauga",
+          "count": 6665,
+          "state": "ON"
+        },
+        {
+          "name": "Edmonton",
+          "count": 4476,
+          "state": "AB"
+        },
+        {
+          "name": "Winnipeg",
+          "count": 3254,
+          "state": "MB"
+        },
+        {
+          "name": "Markham",
+          "count": 2941,
+          "state": "ON"
+        },
+        {
+          "name": "Burnaby",
+          "count": 2213,
+          "state": "BC"
+        },
+        {
+          "name": "Waterloo",
+          "count": 2184,
+          "state": "ON"
+        },
+        {
+          "name": "Richmond",
+          "count": 1814,
+          "state": "BC"
+        },
+        {
+          "name": "Victoria",
+          "count": 1694,
+          "state": "BC"
+        },
+        {
+          "name": "London",
+          "count": 1505,
+          "state": "ON"
+        },
+        {
+          "name": "Halifax",
+          "count": 1440,
+          "state": "NS"
+        },
+        {
+          "name": "Burlington",
+          "count": 1334,
+          "state": "ON"
+        },
+        {
+          "name": "Brampton",
+          "count": 1328,
+          "state": "ON"
+        },
+        {
+          "name": "Oakville",
+          "count": 1193,
+          "state": "ON"
+        },
+        {
+          "name": "Kitchener",
+          "count": 1154,
+          "state": "ON"
+        },
+        {
+          "name": "Richmond Hill",
+          "count": 1152,
+          "state": "ON"
+        },
+        {
+          "name": "Guelph",
+          "count": 1090,
+          "state": "ON"
+        },
+        {
+          "name": "Milton",
+          "count": 1088,
+          "state": "ON"
+        },
+        {
+          "name": "Etobicoke",
+          "count": 1074,
+          "state": "ON"
+        },
+        {
+          "name": "Concord",
+          "count": 974,
+          "state": "ON"
+        },
+        {
+          "name": "Saint-Laurent",
+          "count": 919,
+          "state": "QC"
+        },
+        {
+          "name": "Saint Laurent",
+          "count": 919,
+          "state": "QC"
+        },
+        {
+          "name": "Hamilton",
+          "count": 906,
+          "state": "ON"
+        },
+        {
+          "name": "Surrey",
+          "count": 897,
+          "state": "BC"
+        },
+        {
+          "name": "Saskatoon",
+          "count": 870,
+          "state": "SK"
+        },
+        {
+          "name": "Regina",
+          "count": 844,
+          "state": "SK"
+        },
+        {
+          "name": "Quebec",
+          "count": 791,
+          "state": "QC"
+        },
+        {
+          "name": "North York",
+          "count": 777,
+          "state": "ON"
+        },
+        {
+          "name": "Windsor",
+          "count": 694,
+          "state": "ON"
+        },
+        {
+          "name": "Laval",
+          "count": 694,
+          "state": "QC"
+        },
+        {
+          "name": "St-Laurent",
+          "count": 680,
+          "state": "QC"
+        },
+        {
+          "name": "Gatineau",
+          "count": 670,
+          "state": "QC"
+        },
+        {
+          "name": "Kelowna",
+          "count": 627,
+          "state": "BC"
+        },
+        {
+          "name": "Cambridge",
+          "count": 598,
+          "state": "ON"
+        },
+        {
+          "name": "Vaughan",
+          "count": 569,
+          "state": "ON"
+        },
+        {
+          "name": "Hull",
+          "count": 555,
+          "state": "QC"
+        },
+        {
+          "name": "Dartmouth",
+          "count": 515,
+          "state": "NS"
+        },
+        {
+          "name": "Sherwood Park",
+          "count": 513,
+          "state": "AB"
+        },
+        {
+          "name": "St. John S",
+          "count": 506,
+          "state": "NL"
+        },
+        {
+          "name": "Pointe-Claire",
+          "count": 499,
+          "state": "QC"
+        },
+        {
+          "name": "Scarborough",
+          "count": 489,
+          "state": "ON"
+        },
+        {
+          "name": "North Vancouver",
+          "count": 482,
+          "state": "BC"
+        },
+        {
+          "name": "Fredericton",
+          "count": 470,
+          "state": "NB"
+        },
+        {
+          "name": "Coquitlam",
+          "count": 466,
+          "state": "BC"
+        },
+        {
+          "name": "Delta",
+          "count": 461,
+          "state": "BC"
+        },
+        {
+          "name": "Moncton",
+          "count": 459,
+          "state": "NB"
+        },
+        {
+          "name": "Lethbridge",
+          "count": 451,
+          "state": "AB"
+        },
+        {
+          "name": "Brantford",
+          "count": 450,
+          "state": "ON"
+        },
+        {
+          "name": "Longueuil",
+          "count": 440,
+          "state": "QC"
+        },
+        {
+          "name": "Woodbridge",
+          "count": 431,
+          "state": "ON"
+        },
+        {
+          "name": "St. John'S",
+          "count": 418,
+          "state": "NL"
+        },
+        {
+          "name": "St Catharines",
+          "count": 409,
+          "state": "ON"
+        },
+        {
+          "name": "Barrie",
+          "count": 396,
+          "state": "ON"
+        },
+        {
+          "name": "Kingston",
+          "count": 369,
+          "state": "ON"
+        },
+        {
+          "name": "Langley",
+          "count": 368,
+          "state": "BC"
+        },
+        {
+          "name": "Oshawa",
+          "count": 367,
+          "state": "ON"
+        },
+        {
+          "name": "Boucherville",
+          "count": 355,
+          "state": "QC"
+        },
+        {
+          "name": "Pickering",
+          "count": 351,
+          "state": "ON"
+        },
+        {
+          "name": "Dorval",
+          "count": 339,
+          "state": "QC"
+        },
+        {
+          "name": "Kanata",
+          "count": 339,
+          "state": "ON"
+        },
+        {
+          "name": "Aurora",
+          "count": 336,
+          "state": "ON"
+        },
+        {
+          "name": "Nanaimo",
+          "count": 327,
+          "state": "BC"
+        },
+        {
+          "name": "New Westminster",
+          "count": 308,
+          "state": "BC"
+        },
+        {
+          "name": "Newmarket",
+          "count": 301,
+          "state": "ON"
+        },
+        {
+          "name": "Sudbury",
+          "count": 289,
+          "state": "ON"
+        },
+        {
+          "name": "Saint John",
+          "count": 287,
+          "state": "NB"
+        },
+        {
+          "name": "St. Catharines",
+          "count": 282,
+          "state": "ON"
+        },
+        {
+          "name": "Yellowknife",
+          "count": 280,
+          "state": "NT"
+        },
+        {
+          "name": "Niagara Falls",
+          "count": 278,
+          "state": "ON"
+        },
+        {
+          "name": "Quebec City",
+          "count": 266,
+          "state": "QC"
+        },
+        {
+          "name": "Peterborough",
+          "count": 255,
+          "state": "ON"
+        },
+        {
+          "name": "Prince George",
+          "count": 247,
+          "state": "BC"
+        },
+        {
+          "name": "Red Deer",
+          "count": 245,
+          "state": "AB"
+        },
+        {
+          "name": "Whitby",
+          "count": 244,
+          "state": "ON"
+        },
+        {
+          "name": "Sellarton",
+          "count": 239,
+          "state": "NS"
+        },
+        {
+          "name": "Thunder Bay",
+          "count": 238,
+          "state": "ON"
+        },
+        {
+          "name": "Abbotsford",
+          "count": 237,
+          "state": "BC"
+        },
+        {
+          "name": "Thornhill",
+          "count": 230,
+          "state": "ON"
+        },
+        {
+          "name": "Charlottetown",
+          "count": 224,
+          "state": "PE"
+        },
+        {
+          "name": "Nepean",
+          "count": 223,
+          "state": "ON"
+        },
+        {
+          "name": "West Saint-Laurent",
+          "count": 221,
+          "state": "QC"
+        },
+        {
+          "name": "Vernon",
+          "count": 214,
+          "state": "BC"
+        },
+        {
+          "name": "Kamloops",
+          "count": 195,
+          "state": "BC"
+        },
+        {
+          "name": "Port Coquitlam",
+          "count": 192,
+          "state": "BC"
+        },
+        {
+          "name": "Dollard-D-Ormeaux",
+          "count": 192,
+          "state": "QC"
+        },
+        {
+          "name": "Banff",
+          "count": 176,
+          "state": "AB"
+        },
+        {
+          "name": "Brockville",
+          "count": 176,
+          "state": "ON"
+        },
+        {
+          "name": "St. John",
+          "count": 176,
+          "state": "NB"
+        },
+        {
+          "name": "Sarnia",
+          "count": 173,
+          "state": "ON"
+        },
+        {
+          "name": "Gander",
+          "count": 171,
+          "state": "NL"
+        },
+        {
+          "name": "Belleville",
+          "count": 168,
+          "state": "ON"
+        },
+        {
+          "name": "Lachine",
+          "count": 168,
+          "state": "QC"
+        },
+        {
+          "name": "Woodstock",
+          "count": 168,
+          "state": "ON"
+        },
+        {
+          "name": "Saint-Leonard",
+          "count": 167,
+          "state": "QC"
+        },
+        {
+          "name": "Ajax",
+          "count": 165,
+          "state": "ON"
+        },
+        {
+          "name": "Bolton",
+          "count": 165,
+          "state": "ON"
+        },
+        {
+          "name": "Campbell River",
+          "count": 165,
+          "state": "BC"
+        },
+        {
+          "name": "Mont-Royal",
+          "count": 162,
+          "state": "QC"
+        },
+        {
+          "name": "Lasalle",
+          "count": 161,
+          "state": "QC"
+        },
+        {
+          "name": "Sydney",
+          "count": 160,
+          "state": "NS"
+        },
+        {
+          "name": "Stoney Creek",
+          "count": 159,
+          "state": "ON"
+        },
+        {
+          "name": "St Thomas",
+          "count": 159,
+          "state": "ON"
+        },
+        {
+          "name": "St. Laurent",
+          "count": 153,
+          "state": "QC"
+        },
+        {
+          "name": "Drummondville",
+          "count": 150,
+          "state": "QC"
+        },
+        {
+          "name": "Welland",
+          "count": 146,
+          "state": "ON"
+        },
+        {
+          "name": "Anjou",
+          "count": 142,
+          "state": "QC"
+        },
+        {
+          "name": "Sault Ste Marie",
+          "count": 142,
+          "state": "ON"
+        },
+        {
+          "name": "Grande Prairie",
+          "count": 140,
+          "state": "AB"
+        },
+        {
+          "name": "Sherbrooke",
+          "count": 139,
+          "state": "QC"
+        },
+        {
+          "name": "Westmount",
+          "count": 137,
+          "state": "QC"
+        },
+        {
+          "name": "North Bay",
+          "count": 136,
+          "state": "ON"
+        },
+        {
+          "name": "West Vancouver",
+          "count": 131,
+          "state": "BC"
+        },
+        {
+          "name": "Niagara-On-The-Lake",
+          "count": 120,
+          "state": "ON"
+        },
+        {
+          "name": "Niagara On The Lake",
+          "count": 120,
+          "state": "ON"
+        },
+        {
+          "name": "Trois-Rivires",
+          "count": 119,
+          "state": "QC"
+        },
+        {
+          "name": "QuÃ©bec",
+          "count": 117,
+          "state": "QC"
+        },
+        {
+          "name": "Georgetown",
+          "count": 115,
+          "state": "ON"
         },
         {
           "name": "Brandon",
-          "state": "MB",
-          "count": 101
+          "count": 114,
+          "state": "MB"
+        },
+        {
+          "name": "Saint-Hyacinthe",
+          "count": 114,
+          "state": "QC"
+        },
+        {
+          "name": "Sault Ste. Marie",
+          "count": 111,
+          "state": "ON"
+        },
+        {
+          "name": "Whistler",
+          "count": 111,
+          "state": "BC"
+        },
+        {
+          "name": "Mirabel",
+          "count": 109,
+          "state": "QC"
+        },
+        {
+          "name": "Ontario",
+          "count": 109,
+          "state": "ON"
+        },
+        {
+          "name": "Boisbriand",
+          "count": 107,
+          "state": "QC"
+        },
+        {
+          "name": "Brossard",
+          "count": 107,
+          "state": "QC"
+        },
+        {
+          "name": "Rougemont",
+          "count": 107,
+          "state": "QC"
+        },
+        {
+          "name": "Bedford",
+          "count": 104,
+          "state": "NS"
+        },
+        {
+          "name": "Kirkland",
+          "count": 104,
+          "state": "QC"
+        },
+        {
+          "name": "Gloucester",
+          "count": 103,
+          "state": "ON"
         },
         {
           "name": "Nisku",
-          "state": "AB",
-          "count": 101
+          "count": 101,
+          "state": "AB"
         },
         {
           "name": "Ottowa",
-          "state": "ON",
-          "count": 100
+          "count": 100,
+          "state": "ON"
         },
         {
           "name": "Collingwood",
-          "state": "ON",
-          "count": 98
+          "count": 98,
+          "state": "ON"
         },
         {
           "name": "Stellarton",
-          "state": "NS",
-          "count": 98
+          "count": 98,
+          "state": "NS"
         },
         {
           "name": "Verdun",
-          "state": "QC",
-          "count": 98
+          "count": 98,
+          "state": "QC"
         },
         {
           "name": "Chatham",
-          "state": "ON",
-          "count": 92
+          "count": 92,
+          "state": "ON"
         },
         {
           "name": "Cornwall",
-          "state": "ON",
-          "count": 91
+          "count": 91,
+          "state": "ON"
         },
         {
           "name": "Levis",
-          "state": "QC",
-          "count": 88
+          "count": 88,
+          "state": "QC"
         },
         {
           "name": "Stonewall",
-          "state": "MB",
-          "count": 88
+          "count": 88,
+          "state": "MB"
         },
         {
           "name": "Dollard Des Ormeaux",
-          "state": "QC",
-          "count": 88
+          "count": 88,
+          "state": "QC"
         },
         {
           "name": "Dollard-Des-Ormeaux",
-          "state": "QC",
-          "count": 88
+          "count": 88,
+          "state": "QC"
         },
         {
           "name": "Fort Erie",
-          "state": "ON",
-          "count": 86
+          "count": 86,
+          "state": "ON"
         },
         {
           "name": "Sainte-Foy",
-          "state": "QC",
-          "count": 85
-        },
-        {
-          "name": "Ancaster",
-          "state": "ON",
-          "count": 83
-        },
-        {
-          "name": "New Hamburg",
-          "state": "ON",
-          "count": 83
+          "count": 85,
+          "state": "QC"
         },
         {
           "name": "Sidney",
-          "state": "BC",
-          "count": 83
+          "count": 84,
+          "state": "BC"
         },
         {
-          "name": "Castlegar",
-          "state": "BC",
-          "count": 82
+          "name": "Ancaster",
+          "count": 83,
+          "state": "ON"
+        },
+        {
+          "name": "New Hamburg",
+          "count": 83,
+          "state": "ON"
+        },
+        {
+          "name": "Granby",
+          "count": 83,
+          "state": "QC"
+        }
+      ],
+      "companies": [
+        {
+          "name": "Toronto",
+          "count": 3134,
+          "state": "ON"
+        },
+        {
+          "name": "Vancouver",
+          "count": 1755,
+          "state": "BC"
+        },
+        {
+          "name": "Montreal",
+          "count": 1610,
+          "state": "QC"
+        },
+        {
+          "name": "Calgary",
+          "count": 1600,
+          "state": "AB"
+        },
+        {
+          "name": "Ottawa",
+          "count": 1024,
+          "state": "ON"
+        },
+        {
+          "name": "Mississauga",
+          "count": 935,
+          "state": "ON"
+        },
+        {
+          "name": "Edmonton",
+          "count": 903,
+          "state": "AB"
+        },
+        {
+          "name": "Winnipeg",
+          "count": 551,
+          "state": "MB"
+        },
+        {
+          "name": "Victoria",
+          "count": 464,
+          "state": "BC"
+        },
+        {
+          "name": "Markham",
+          "count": 370,
+          "state": "ON"
+        },
+        {
+          "name": "London",
+          "count": 359,
+          "state": "ON"
+        },
+        {
+          "name": "Milton",
+          "count": 311,
+          "state": "ON"
+        },
+        {
+          "name": "Surrey",
+          "count": 310,
+          "state": "BC"
+        },
+        {
+          "name": "Burnaby",
+          "count": 294,
+          "state": "BC"
+        },
+        {
+          "name": "Brampton",
+          "count": 261,
+          "state": "ON"
+        },
+        {
+          "name": "Burlington",
+          "count": 253,
+          "state": "ON"
+        },
+        {
+          "name": "Richmond",
+          "count": 253,
+          "state": "BC"
+        },
+        {
+          "name": "North York",
+          "count": 250,
+          "state": "ON"
+        },
+        {
+          "name": "Halifax",
+          "count": 245,
+          "state": "NS"
+        },
+        {
+          "name": "Kitchener",
+          "count": 241,
+          "state": "ON"
+        },
+        {
+          "name": "Hamilton",
+          "count": 239,
+          "state": "ON"
+        },
+        {
+          "name": "Kelowna",
+          "count": 239,
+          "state": "BC"
+        },
+        {
+          "name": "Oakville",
+          "count": 232,
+          "state": "ON"
+        },
+        {
+          "name": "Quebec",
+          "count": 220,
+          "state": "QC"
+        },
+        {
+          "name": "Guelph",
+          "count": 218,
+          "state": "ON"
+        },
+        {
+          "name": "Saskatoon",
+          "count": 203,
+          "state": "SK"
+        },
+        {
+          "name": "Etobicoke",
+          "count": 202,
+          "state": "ON"
+        },
+        {
+          "name": "Windsor",
+          "count": 198,
+          "state": "ON"
+        },
+        {
+          "name": "Scarborough",
+          "count": 192,
+          "state": "ON"
+        },
+        {
+          "name": "North Vancouver",
+          "count": 171,
+          "state": "BC"
+        },
+        {
+          "name": "Regina",
+          "count": 167,
+          "state": "SK"
+        },
+        {
+          "name": "Waterloo",
+          "count": 166,
+          "state": "ON"
+        },
+        {
+          "name": "Richmond Hill",
+          "count": 161,
+          "state": "ON"
+        },
+        {
+          "name": "Quebec City",
+          "count": 154,
+          "state": "QC"
+        },
+        {
+          "name": "Barrie",
+          "count": 148,
+          "state": "ON"
+        },
+        {
+          "name": "Laval",
+          "count": 143,
+          "state": "QC"
+        },
+        {
+          "name": "Langley",
+          "count": 140,
+          "state": "BC"
+        },
+        {
+          "name": "Kingston",
+          "count": 134,
+          "state": "ON"
+        },
+        {
+          "name": "Cambridge",
+          "count": 133,
+          "state": "ON"
+        },
+        {
+          "name": "Concord",
+          "count": 132,
+          "state": "ON"
+        },
+        {
+          "name": "Niagara Falls",
+          "count": 128,
+          "state": "ON"
+        },
+        {
+          "name": "Brantford",
+          "count": 116,
+          "state": "ON"
+        },
+        {
+          "name": "Dartmouth",
+          "count": 113,
+          "state": "NS"
+        },
+        {
+          "name": "Woodbridge",
+          "count": 113,
+          "state": "ON"
+        },
+        {
+          "name": "Coquitlam",
+          "count": 111,
+          "state": "BC"
+        },
+        {
+          "name": "Saint-Laurent",
+          "count": 109,
+          "state": "QC"
+        },
+        {
+          "name": "St Catharines",
+          "count": 107,
+          "state": "ON"
+        },
+        {
+          "name": "Abbotsford",
+          "count": 99,
+          "state": "BC"
+        },
+        {
+          "name": "Nanaimo",
+          "count": 97,
+          "state": "BC"
+        },
+        {
+          "name": "Newmarket",
+          "count": 95,
+          "state": "ON"
+        },
+        {
+          "name": "Gatineau",
+          "count": 95,
+          "state": "QC"
+        },
+        {
+          "name": "St. John'S",
+          "count": 91,
+          "state": "NL"
+        },
+        {
+          "name": "Longueuil",
+          "count": 91,
+          "state": "QC"
+        },
+        {
+          "name": "Vaughan",
+          "count": 89,
+          "state": "ON"
+        },
+        {
+          "name": "Sudbury",
+          "count": 88,
+          "state": "ON"
+        },
+        {
+          "name": "Lethbridge",
+          "count": 83,
+          "state": "AB"
+        },
+        {
+          "name": "St. Catharines",
+          "count": 82,
+          "state": "ON"
+        },
+        {
+          "name": "Peterborough",
+          "count": 78,
+          "state": "ON"
+        },
+        {
+          "name": "Fredericton",
+          "count": 77,
+          "state": "NB"
+        },
+        {
+          "name": "Kamloops",
+          "count": 77,
+          "state": "BC"
+        },
+        {
+          "name": "Red Deer",
+          "count": 76,
+          "state": "AB"
+        },
+        {
+          "name": "Moncton",
+          "count": 75,
+          "state": "NB"
+        },
+        {
+          "name": "Delta",
+          "count": 74,
+          "state": "BC"
+        },
+        {
+          "name": "Whitby",
+          "count": 71,
+          "state": "ON"
+        },
+        {
+          "name": "Oshawa",
+          "count": 71,
+          "state": "ON"
+        },
+        {
+          "name": "Charlottetown",
+          "count": 67,
+          "state": "PE"
+        },
+        {
+          "name": "Thunder Bay",
+          "count": 67,
+          "state": "ON"
+        },
+        {
+          "name": "Belleville",
+          "count": 63,
+          "state": "ON"
+        },
+        {
+          "name": "Kanata",
+          "count": 63,
+          "state": "ON"
+        },
+        {
+          "name": "Grande Prairie",
+          "count": 62,
+          "state": "AB"
+        },
+        {
+          "name": "Pointe-Claire",
+          "count": 60,
+          "state": "QC"
+        },
+        {
+          "name": "Prince George",
+          "count": 58,
+          "state": "BC"
+        },
+        {
+          "name": "Pickering",
+          "count": 58,
+          "state": "ON"
+        },
+        {
+          "name": "Sherbrooke",
+          "count": 57,
+          "state": "QC"
+        },
+        {
+          "name": "Aurora",
+          "count": 56,
+          "state": "ON"
+        },
+        {
+          "name": "Boucherville",
+          "count": 55,
+          "state": "QC"
+        },
+        {
+          "name": "Sherwood Park",
+          "count": 53,
+          "state": "AB"
+        },
+        {
+          "name": "Ajax",
+          "count": 53,
+          "state": "ON"
+        },
+        {
+          "name": "New Westminster",
+          "count": 53,
+          "state": "BC"
+        },
+        {
+          "name": "Dorval",
+          "count": 51,
+          "state": "QC"
+        },
+        {
+          "name": "Vernon",
+          "count": 51,
+          "state": "BC"
+        },
+        {
+          "name": "West Vancouver",
+          "count": 50,
+          "state": "BC"
+        },
+        {
+          "name": "Chilliwack",
+          "count": 50,
+          "state": "BC"
+        },
+        {
+          "name": "Trois-Rivieres",
+          "count": 50,
+          "state": "QC"
+        },
+        {
+          "name": "Saint John",
+          "count": 45,
+          "state": "NB"
+        },
+        {
+          "name": "St-Laurent",
+          "count": 45,
+          "state": "QC"
+        },
+        {
+          "name": "Port Coquitlam",
+          "count": 44,
+          "state": "BC"
+        },
+        {
+          "name": "Thornhill",
+          "count": 43,
+          "state": "ON"
+        },
+        {
+          "name": "Granby",
+          "count": 42,
+          "state": "QC"
+        },
+        {
+          "name": "Nepean",
+          "count": 41,
+          "state": "ON"
+        },
+        {
+          "name": "Sarnia",
+          "count": 41,
+          "state": "ON"
+        },
+        {
+          "name": "Drummondville",
+          "count": 40,
+          "state": "QC"
+        },
+        {
+          "name": "Lasalle",
+          "count": 40,
+          "state": "QC"
+        },
+        {
+          "name": "Woodstock",
+          "count": 40,
+          "state": "ON"
+        },
+        {
+          "name": "Medicine Hat",
+          "count": 40,
+          "state": "AB"
+        },
+        {
+          "name": "North Bay",
+          "count": 39,
+          "state": "ON"
+        },
+        {
+          "name": "Greater Sudbury",
+          "count": 39,
+          "state": "ON"
+        },
+        {
+          "name": "Québec",
+          "count": 38,
+          "state": "QC"
+        },
+        {
+          "name": "Brandon",
+          "count": 37,
+          "state": "MB"
+        },
+        {
+          "name": "Whistler",
+          "count": 37,
+          "state": "BC"
+        },
+        {
+          "name": "Campbell River",
+          "count": 36,
+          "state": "BC"
+        },
+        {
+          "name": "Chicoutimi",
+          "count": 35,
+          "state": "QC"
+        },
+        {
+          "name": "Sault Ste. Marie",
+          "count": 35,
+          "state": "ON"
+        },
+        {
+          "name": "Saint-Jean-Sur-Richelieu",
+          "count": 35,
+          "state": "QC"
+        },
+        {
+          "name": "Maple Ridge",
+          "count": 34,
+          "state": "BC"
+        },
+        {
+          "name": "Yellowknife",
+          "count": 33,
+          "state": "NT"
+        },
+        {
+          "name": "St. Albert",
+          "count": 33,
+          "state": "AB"
+        },
+        {
+          "name": "Duncan",
+          "count": 32,
+          "state": "BC"
+        },
+        {
+          "name": "Stoney Creek",
+          "count": 32,
+          "state": "ON"
+        },
+        {
+          "name": "Penticton",
+          "count": 32,
+          "state": "BC"
+        },
+        {
+          "name": "Sydney",
+          "count": 32,
+          "state": "NS"
+        },
+        {
+          "name": "Brockville",
+          "count": 30,
+          "state": "ON"
+        },
+        {
+          "name": "Airdrie",
+          "count": 30,
+          "state": "AB"
+        },
+        {
+          "name": "Stratford",
+          "count": 29,
+          "state": "ON"
+        },
+        {
+          "name": "Collingwood",
+          "count": 29,
+          "state": "ON"
+        },
+        {
+          "name": "Chatham",
+          "count": 29,
+          "state": "ON"
+        },
+        {
+          "name": "Georgetown",
+          "count": 29,
+          "state": "ON"
+        },
+        {
+          "name": "Courtenay",
+          "count": 29,
+          "state": "BC"
+        },
+        {
+          "name": "Orillia",
+          "count": 29,
+          "state": "ON"
+        },
+        {
+          "name": "Bolton",
+          "count": 28,
+          "state": "ON"
+        },
+        {
+          "name": "Owen Sound",
+          "count": 28,
+          "state": "ON"
+        },
+        {
+          "name": "Victoriaville",
+          "count": 28,
+          "state": "QC"
+        },
+        {
+          "name": "Saint-Eustache",
+          "count": 28,
+          "state": "QC"
+        },
+        {
+          "name": "Nelson",
+          "count": 28,
+          "state": "BC"
+        },
+        {
+          "name": "Saint-Hubert",
+          "count": 27,
+          "state": "QC"
+        },
+        {
+          "name": "Saint-Hyacinthe",
+          "count": 27,
+          "state": "QC"
+        },
+        {
+          "name": "Midland",
+          "count": 26,
+          "state": "ON"
+        },
+        {
+          "name": "Levis",
+          "count": 26,
+          "state": "QC"
+        },
+        {
+          "name": "Orangeville",
+          "count": 26,
+          "state": "ON"
+        },
+        {
+          "name": "Repentigny",
+          "count": 26,
+          "state": "QC"
+        },
+        {
+          "name": "Cornwall",
+          "count": 25,
+          "state": "ON"
+        },
+        {
+          "name": "Parksville",
+          "count": 24,
+          "state": "BC"
+        },
+        {
+          "name": "Dundas",
+          "count": 24,
+          "state": "ON"
+        },
+        {
+          "name": "Fort Mcmurray",
+          "count": 24,
+          "state": "AB"
+        },
+        {
+          "name": "Saint-Jerome",
+          "count": 24,
+          "state": "QC"
+        },
+        {
+          "name": "Welland",
+          "count": 23,
+          "state": "ON"
+        },
+        {
+          "name": "Whitehorse",
+          "count": 23,
+          "state": "YT"
+        },
+        {
+          "name": "St. Thomas",
+          "count": 23,
+          "state": "ON"
+        },
+        {
+          "name": "Anjou",
+          "count": 23,
+          "state": "QC"
+        },
+        {
+          "name": "Canmore",
+          "count": 23,
+          "state": "AB"
+        },
+        {
+          "name": "Ancaster",
+          "count": 23,
+          "state": "ON"
+        },
+        {
+          "name": "Terrebonne",
+          "count": 22,
+          "state": "QC"
+        },
+        {
+          "name": "Cranbrook",
+          "count": 22,
+          "state": "BC"
+        },
+        {
+          "name": "Port Alberni",
+          "count": 21,
+          "state": "BC"
+        },
+        {
+          "name": "Banff",
+          "count": 21,
+          "state": "AB"
+        },
+        {
+          "name": "Uxbridge",
+          "count": 21,
+          "state": "ON"
+        },
+        {
+          "name": "Bracebridge",
+          "count": 21,
+          "state": "ON"
+        },
+        {
+          "name": "Mission",
+          "count": 21,
+          "state": "BC"
+        },
+        {
+          "name": "Orleans",
+          "count": 21,
+          "state": "ON"
+        },
+        {
+          "name": "Westmount",
+          "count": 21,
+          "state": "QC"
+        }
+      ]
+    },
+    "CH": {
+      "name": "Switzerland",
+      "people": [
+        {
+          "name": "Zürich",
+          "count": 98
+        },
+        {
+          "name": "Lausanne",
+          "count": 50
+        },
+        {
+          "name": "Basel",
+          "count": 25
+        },
+        {
+          "name": "Luzern",
+          "count": 20
+        }
+      ],
+      "companies": [
+        {
+          "name": "Zürich",
+          "count": 1502
+        },
+        {
+          "name": "Luzern",
+          "count": 742
+        },
+        {
+          "name": "Geneva",
+          "count": 632
+        },
+        {
+          "name": "Bern",
+          "count": 560
+        },
+        {
+          "name": "St. Gallen",
+          "count": 537
+        },
+        {
+          "name": "Lausanne",
+          "count": 524
+        },
+        {
+          "name": "Basel",
+          "count": 494
+        },
+        {
+          "name": "Olten",
+          "count": 379
+        },
+        {
+          "name": "Winterthur",
+          "count": 360
+        },
+        {
+          "name": "Chur",
+          "count": 308
+        },
+        {
+          "name": "Bellinzona",
+          "count": 276
+        },
+        {
+          "name": "Baden",
+          "count": 242
+        },
+        {
+          "name": "Sion",
+          "count": 231
+        },
+        {
+          "name": "Fribourg",
+          "count": 225
+        },
+        {
+          "name": "Thun",
+          "count": 206
+        },
+        {
+          "name": "Rapperswil",
+          "count": 194
+        },
+        {
+          "name": "Genève",
+          "count": 60
+        },
+        {
+          "name": "Zurich",
+          "count": 25
+        }
+      ]
+    },
+    "CL": {
+      "name": "Chile",
+      "people": [],
+      "companies": [
+        {
+          "name": "Santiago",
+          "count": 506
+        },
+        {
+          "name": "Providencia",
+          "count": 31
+        },
+        {
+          "name": "Valparaíso",
+          "count": 29
+        },
+        {
+          "name": "Las Condes",
+          "count": 24
+        },
+        {
+          "name": "Temuco",
+          "count": 22
+        },
+        {
+          "name": "Concepción",
+          "count": 21
+        }
+      ]
+    },
+    "CN": {
+      "name": "China",
+      "people": [],
+      "companies": [
+        {
+          "name": "Shenzhen",
+          "count": 538
+        },
+        {
+          "name": "Guangzhou",
+          "count": 367
+        },
+        {
+          "name": "Hangzhou",
+          "count": 322
+        },
+        {
+          "name": "Taizhou",
+          "count": 255
+        },
+        {
+          "name": "Wenzhou",
+          "count": 216
+        },
+        {
+          "name": "Wuxi",
+          "count": 153
+        },
+        {
+          "name": "Ningbo",
+          "count": 146
+        },
+        {
+          "name": "Suzhou",
+          "count": 139
+        },
+        {
+          "name": "Changzhou",
+          "count": 139
+        },
+        {
+          "name": "Dongguan",
+          "count": 138
+        },
+        {
+          "name": "Jinhua",
+          "count": 116
+        },
+        {
+          "name": "Qingdao",
+          "count": 113
+        },
+        {
+          "name": "Zhengzhou",
+          "count": 105
+        },
+        {
+          "name": "Xiamen",
+          "count": 86
+        },
+        {
+          "name": "Foshan",
+          "count": 85
+        },
+        {
+          "name": "Jinan",
+          "count": 79
+        },
+        {
+          "name": "Shanghai",
+          "count": 78
+        },
+        {
+          "name": "Wuhan",
+          "count": 70
+        },
+        {
+          "name": "Nanjing",
+          "count": 65
+        },
+        {
+          "name": "Xuzhou",
+          "count": 59
+        },
+        {
+          "name": "Tianjin",
+          "count": 53
+        },
+        {
+          "name": "Jiaxing",
+          "count": 44
+        },
+        {
+          "name": "Changsha",
+          "count": 43
+        },
+        {
+          "name": "Shaoxing",
+          "count": 43
+        },
+        {
+          "name": "Quanzhou",
+          "count": 42
+        },
+        {
+          "name": "Chengdu",
+          "count": 41
+        },
+        {
+          "name": "Wuqing District",
+          "count": 39
+        },
+        {
+          "name": "Fuzhou",
+          "count": 33
+        },
+        {
+          "name": "Yantai",
+          "count": 30
+        },
+        {
+          "name": "Zhongshan",
+          "count": 30
+        },
+        {
+          "name": "Nantong",
+          "count": 27
+        },
+        {
+          "name": "Huzhou",
+          "count": 24
+        },
+        {
+          "name": "Zibo",
+          "count": 23
+        },
+        {
+          "name": "Beichen District",
+          "count": 23
+        },
+        {
+          "name": "Baoding",
+          "count": 22
+        },
+        {
+          "name": "Anyang",
+          "count": 22
+        },
+        {
+          "name": "Jinghai District",
+          "count": 20
+        }
+      ]
+    },
+    "CO": {
+      "name": "Colombia",
+      "people": [],
+      "companies": [
+        {
+          "name": "Bogotá",
+          "count": 150
+        },
+        {
+          "name": "Medellín",
+          "count": 65
+        },
+        {
+          "name": "Cali",
+          "count": 23
+        }
+      ]
+    },
+    "CR": {
+      "name": "Costa Rica",
+      "people": [],
+      "companies": [
+        {
+          "name": "San José",
+          "count": 27
+        }
+      ]
+    },
+    "CY": {
+      "name": "Cyprus",
+      "people": [],
+      "companies": [
+        {
+          "name": "Limassol",
+          "count": 30
+        },
+        {
+          "name": "Nicosia",
+          "count": 20
+        }
+      ]
+    },
+    "CZ": {
+      "name": "Czechia",
+      "people": [],
+      "companies": [
+        {
+          "name": "Prague",
+          "count": 511
+        },
+        {
+          "name": "Praha",
+          "count": 320
+        },
+        {
+          "name": "Brno",
+          "count": 84
+        },
+        {
+          "name": "Praha 1",
+          "count": 61
+        },
+        {
+          "name": "Ostrava",
+          "count": 33
+        },
+        {
+          "name": "Praha 5",
+          "count": 32
+        },
+        {
+          "name": "Praha 4",
+          "count": 28
+        },
+        {
+          "name": "Praha 2",
+          "count": 23
+        },
+        {
+          "name": "Praha 10",
+          "count": 23
+        },
+        {
+          "name": "Praha 8",
+          "count": 22
+        },
+        {
+          "name": "Praha 3",
+          "count": 21
+        },
+        {
+          "name": "Liberec",
+          "count": 21
+        },
+        {
+          "name": "Praha 9",
+          "count": 20
         }
       ]
     },
     "DE": {
       "name": "Germany",
-      "companies": [
-        {
-          "name": "Berlin",
-          "count": 462
-        },
+      "people": [
         {
           "name": "München",
-          "count": 218
-        },
-        {
-          "name": "Hamburg",
-          "count": 167
-        },
-        {
-          "name": "Köln",
-          "count": 89
-        },
-        {
-          "name": "Stuttgart",
-          "count": 88
-        },
-        {
-          "name": "Frankfurt am Main",
-          "count": 86
-        },
-        {
-          "name": "Düsseldorf",
-          "count": 76
-        },
-        {
-          "name": "Bonn",
-          "count": 76
-        },
-        {
-          "name": "Dresden",
-          "count": 47
-        },
-        {
-          "name": "Hannover",
-          "count": 44
+          "count": 69
         },
         {
           "name": "Nürnberg",
-          "count": 44
+          "count": 59
         },
         {
-          "name": "Leipzig",
-          "count": 36
-        },
-        {
-          "name": "Bremen",
-          "count": 35
-        },
-        {
-          "name": "Karlsruhe",
-          "count": 33
-        },
-        {
-          "name": "Heidelberg",
-          "count": 32
-        },
-        {
-          "name": "Kiel",
-          "count": 27
-        },
-        {
-          "name": "Münster",
-          "count": 27
-        },
-        {
-          "name": "Aachen",
-          "count": 23
-        },
-        {
-          "name": "Dortmund",
-          "count": 23
-        },
-        {
-          "name": "Freiburg im Breisgau",
-          "count": 23
-        },
-        {
-          "name": "Osnabrück",
-          "count": 22
-        },
-        {
-          "name": "Mannheim",
-          "count": 22
-        },
-        {
-          "name": "Essen",
-          "count": 21
-        }
-      ],
-      "people": [
-        {
-          "name": "Köln",
-          "count": 38
+          "name": "Hamburg",
+          "count": 49
         },
         {
           "name": "Berlin",
+          "count": 44
+        },
+        {
+          "name": "Köln",
+          "count": 43
+        },
+        {
+          "name": "Baden-Baden",
           "count": 25
         },
         {
+          "name": "Frankfurt am Main",
+          "count": 21
+        }
+      ],
+      "companies": [
+        {
+          "name": "Berlin",
+          "count": 4085
+        },
+        {
           "name": "München",
+          "count": 2129
+        },
+        {
+          "name": "Hamburg",
+          "count": 2093
+        },
+        {
+          "name": "Osnabrück",
+          "count": 1390
+        },
+        {
+          "name": "Köln",
+          "count": 1101
+        },
+        {
+          "name": "Frankfurt",
+          "count": 969
+        },
+        {
+          "name": "Frankfurt am Main",
+          "count": 923
+        },
+        {
+          "name": "Stuttgart",
+          "count": 866
+        },
+        {
+          "name": "Düsseldorf",
+          "count": 821
+        },
+        {
+          "name": "Lingen",
+          "count": 636
+        },
+        {
+          "name": "Hannover",
+          "count": 594
+        },
+        {
+          "name": "Bonn",
+          "count": 530
+        },
+        {
+          "name": "Dresden",
+          "count": 509
+        },
+        {
+          "name": "Nürnberg",
+          "count": 508
+        },
+        {
+          "name": "Essen",
+          "count": 429
+        },
+        {
+          "name": "Bremen",
+          "count": 380
+        },
+        {
+          "name": "Leipzig",
+          "count": 365
+        },
+        {
+          "name": "Münster",
+          "count": 364
+        },
+        {
+          "name": "Regensburg",
+          "count": 360
+        },
+        {
+          "name": "Karlsruhe",
+          "count": 350
+        },
+        {
+          "name": "Dortmund",
+          "count": 337
+        },
+        {
+          "name": "Heidelberg",
+          "count": 325
+        },
+        {
+          "name": "Baden-Baden",
+          "count": 281
+        },
+        {
+          "name": "Freiburg",
+          "count": 274
+        },
+        {
+          "name": "Aachen",
+          "count": 258
+        },
+        {
+          "name": "Augsburg",
+          "count": 258
+        },
+        {
+          "name": "Freiburg im breisgau",
+          "count": 240
+        },
+        {
+          "name": "Wuppertal",
+          "count": 231
+        },
+        {
+          "name": "Bielefeld",
+          "count": 229
+        },
+        {
+          "name": "Mainz",
+          "count": 226
+        },
+        {
+          "name": "Kiel",
+          "count": 225
+        },
+        {
+          "name": "Wiesbaden",
+          "count": 219
+        },
+        {
+          "name": "Mannheim",
+          "count": 200
+        },
+        {
+          "name": "Bochum",
+          "count": 197
+        },
+        {
+          "name": "Potsdam",
+          "count": 192
+        },
+        {
+          "name": "Darmstadt",
+          "count": 187
+        },
+        {
+          "name": "Kassel",
+          "count": 167
+        },
+        {
+          "name": "Würzburg",
+          "count": 161
+        },
+        {
+          "name": "Oldenburg",
+          "count": 156
+        },
+        {
+          "name": "Erfurt",
+          "count": 147
+        },
+        {
+          "name": "Lübeck",
+          "count": 140
+        },
+        {
+          "name": "Saarbrücken",
+          "count": 135
+        },
+        {
+          "name": "Duisburg",
+          "count": 133
+        },
+        {
+          "name": "Braunschweig",
+          "count": 132
+        },
+        {
+          "name": "Rostock",
+          "count": 130
+        },
+        {
+          "name": "Reutlingen",
+          "count": 117
+        },
+        {
+          "name": "Göttingen",
+          "count": 114
+        },
+        {
+          "name": "Solingen",
+          "count": 113
+        },
+        {
+          "name": "Magdeburg",
+          "count": 104
+        },
+        {
+          "name": "Flensburg",
+          "count": 103
+        },
+        {
+          "name": "Tübingen",
+          "count": 97
+        },
+        {
+          "name": "Krefeld",
+          "count": 92
+        },
+        {
+          "name": "Jena",
+          "count": 86
+        },
+        {
+          "name": "Gelsenkirchen",
+          "count": 85
+        },
+        {
+          "name": "Bayreuth",
+          "count": 84
+        },
+        {
+          "name": "Siegburg",
+          "count": 84
+        },
+        {
+          "name": "Mönchengladbach",
+          "count": 84
+        },
+        {
+          "name": "Trier",
+          "count": 83
+        },
+        {
+          "name": "Bamberg",
+          "count": 82
+        },
+        {
+          "name": "Fulda",
+          "count": 82
+        },
+        {
+          "name": "Schwerin",
+          "count": 80
+        },
+        {
+          "name": "Paderborn",
+          "count": 79
+        },
+        {
+          "name": "Erding",
+          "count": 79
+        },
+        {
+          "name": "Giessen",
+          "count": 78
+        },
+        {
+          "name": "Erlangen",
+          "count": 76
+        },
+        {
+          "name": "Konstanz",
+          "count": 74
+        },
+        {
+          "name": "Freising",
+          "count": 74
+        },
+        {
+          "name": "Pforzheim",
+          "count": 73
+        },
+        {
+          "name": "Marburg",
+          "count": 69
+        },
+        {
+          "name": "Lüneburg",
+          "count": 67
+        },
+        {
+          "name": "Neuss",
+          "count": 67
+        },
+        {
+          "name": "Friedrichshafen",
+          "count": 66
+        },
+        {
+          "name": "Aschaffenburg",
+          "count": 63
+        },
+        {
+          "name": "Böblingen",
+          "count": 63
+        },
+        {
+          "name": "Witten",
+          "count": 63
+        },
+        {
+          "name": "Waiblingen",
+          "count": 61
+        },
+        {
+          "name": "Pinneberg",
+          "count": 59
+        },
+        {
+          "name": "Hagen",
+          "count": 55
+        },
+        {
+          "name": "Göppingen",
+          "count": 54
+        },
+        {
+          "name": "Kaiserslautern",
+          "count": 53
+        },
+        {
+          "name": "Hanau",
+          "count": 53
+        },
+        {
+          "name": "Siegen",
+          "count": 53
+        },
+        {
+          "name": "Ravensburg",
+          "count": 52
+        },
+        {
+          "name": "Offenburg",
+          "count": 52
+        },
+        {
+          "name": "Cottbus",
+          "count": 52
+        },
+        {
+          "name": "Ludwigshafen",
+          "count": 52
+        },
+        {
+          "name": "Herford",
+          "count": 51
+        },
+        {
+          "name": "Passau",
+          "count": 51
+        },
+        {
+          "name": "Lörrach",
+          "count": 48
+        },
+        {
+          "name": "Schwäbisch Gmünd",
+          "count": 48
+        },
+        {
+          "name": "Neckarsulm",
+          "count": 47
+        },
+        {
+          "name": "Ratingen",
+          "count": 47
+        },
+        {
+          "name": "Remscheid",
+          "count": 47
+        },
+        {
+          "name": "Landshut",
+          "count": 46
+        },
+        {
+          "name": "Hildesheim",
+          "count": 46
+        },
+        {
+          "name": "Starnberg",
+          "count": 46
+        },
+        {
+          "name": "Coburg",
+          "count": 46
+        },
+        {
+          "name": "Frechen",
+          "count": 45
+        },
+        {
+          "name": "Neumünster",
+          "count": 44
+        },
+        {
+          "name": "Leverkusen",
+          "count": 43
+        },
+        {
+          "name": "Aalen",
+          "count": 43
+        },
+        {
+          "name": "Worms",
+          "count": 42
+        },
+        {
+          "name": "Zwickau",
+          "count": 42
+        },
+        {
+          "name": "Ansbach",
+          "count": 42
+        },
+        {
+          "name": "Rendsburg",
+          "count": 41
+        },
+        {
+          "name": "Gütersloh",
+          "count": 41
+        },
+        {
+          "name": "Munich",
+          "count": 41
+        },
+        {
+          "name": "Montabaur",
+          "count": 40
+        },
+        {
+          "name": "Ahrensburg",
+          "count": 40
+        },
+        {
+          "name": "Bensheim",
+          "count": 39
+        },
+        {
+          "name": "Düren",
+          "count": 39
+        },
+        {
+          "name": "Brandenburg an der Havel",
+          "count": 38
+        },
+        {
+          "name": "Falkensee",
+          "count": 38
+        },
+        {
+          "name": "Detmold",
+          "count": 38
+        },
+        {
+          "name": "Fürstenfeldbruck",
+          "count": 37
+        },
+        {
+          "name": "Elmshorn",
+          "count": 37
+        },
+        {
+          "name": "Velbert",
+          "count": 37
+        },
+        {
+          "name": "Bremerhaven",
+          "count": 37
+        },
+        {
+          "name": "Dachau",
+          "count": 36
+        },
+        {
+          "name": "Nordhorn",
+          "count": 36
+        },
+        {
+          "name": "Bad Soden am Taunus",
+          "count": 35
+        },
+        {
+          "name": "Speyer",
+          "count": 35
+        },
+        {
+          "name": "Moers",
+          "count": 35
+        },
+        {
+          "name": "Nürtingen",
+          "count": 35
+        },
+        {
+          "name": "Greifswald",
+          "count": 34
+        },
+        {
+          "name": "Bergisch Gladbach",
+          "count": 34
+        },
+        {
+          "name": "Schweinfurt",
+          "count": 34
+        },
+        {
+          "name": "Bad Vilbel",
+          "count": 34
+        },
+        {
+          "name": "Balingen",
+          "count": 34
+        },
+        {
+          "name": "Herne",
+          "count": 33
+        },
+        {
+          "name": "Bruchsal",
+          "count": 33
+        },
+        {
+          "name": "Bad Kreuznach",
+          "count": 33
+        },
+        {
+          "name": "Hameln",
+          "count": 33
+        },
+        {
+          "name": "Rheine",
+          "count": 33
+        },
+        {
+          "name": "Herrenberg",
+          "count": 33
+        },
+        {
+          "name": "Chemnitz",
+          "count": 33
+        },
+        {
+          "name": "Rottweil",
+          "count": 33
+        },
+        {
+          "name": "Gummersbach",
+          "count": 32
+        },
+        {
+          "name": "Neustadt an der Weinstraße",
+          "count": 32
+        },
+        {
+          "name": "Recklinghausen",
+          "count": 32
+        },
+        {
+          "name": "Straubing",
+          "count": 31
+        },
+        {
+          "name": "Landau in der Pfalz",
+          "count": 31
+        },
+        {
+          "name": "Kirchheim unter Teck",
+          "count": 31
+        },
+        {
+          "name": "Bünde",
+          "count": 31
+        },
+        {
+          "name": "Gera",
+          "count": 31
+        },
+        {
+          "name": "Bietigheim-Bissingen",
+          "count": 30
+        },
+        {
+          "name": "Emmendingen",
+          "count": 30
+        },
+        {
+          "name": "Olching",
+          "count": 30
+        },
+        {
+          "name": "Wolfsburg",
+          "count": 30
+        },
+        {
+          "name": "Görlitz",
+          "count": 30
+        }
+      ]
+    },
+    "DK": {
+      "name": "Denmark",
+      "people": [],
+      "companies": [
+        {
+          "name": "København",
+          "count": 121
+        },
+        {
+          "name": "København K",
+          "count": 121
+        },
+        {
+          "name": "København Ø",
+          "count": 121
+        },
+        {
+          "name": "København V",
+          "count": 121
+        },
+        {
+          "name": "Copenhagen",
+          "count": 33
+        },
+        {
+          "name": "Odense",
+          "count": 26
+        }
+      ]
+    },
+    "DO": {
+      "name": "Dominican Republic",
+      "people": [],
+      "companies": [
+        {
+          "name": "Santo Domingo",
+          "count": 30
+        }
+      ]
+    },
+    "DZ": {
+      "name": "Algeria",
+      "people": [],
+      "companies": [
+        {
+          "name": "Algiers",
+          "count": 20
+        }
+      ]
+    },
+    "EC": {
+      "name": "Ecuador",
+      "people": [],
+      "companies": [
+        {
+          "name": "Quito",
+          "count": 44
+        }
+      ]
+    },
+    "EE": {
+      "name": "Estonia",
+      "people": [],
+      "companies": [
+        {
+          "name": "Tallinn",
+          "count": 107
+        },
+        {
+          "name": "Tartu",
+          "count": 54
+        },
+        {
+          "name": "Pärnu",
+          "count": 23
+        }
+      ]
+    },
+    "EG": {
+      "name": "Egypt",
+      "people": [],
+      "companies": [
+        {
+          "name": "Cairo",
+          "count": 52
+        },
+        {
+          "name": "10th Of Ramadan",
+          "count": 40
+        },
+        {
+          "name": "Alexandria",
+          "count": 21
+        }
+      ]
+    },
+    "ES": {
+      "name": "Spain",
+      "people": [],
+      "companies": [
+        {
+          "name": "Madrid",
+          "count": 1578
+        },
+        {
+          "name": "Barcelona",
+          "count": 1155
+        },
+        {
+          "name": "València",
+          "count": 255
+        },
+        {
+          "name": "Málaga",
+          "count": 194
+        },
+        {
+          "name": "Alicante",
+          "count": 173
+        },
+        {
+          "name": "Sevilla",
+          "count": 166
+        },
+        {
+          "name": "Palma",
+          "count": 159
+        },
+        {
+          "name": "Balearic Islands",
+          "count": 147
+        },
+        {
+          "name": "Zaragoza",
+          "count": 139
+        },
+        {
+          "name": "A Coruña",
+          "count": 136
+        },
+        {
+          "name": "Murcia",
+          "count": 132
+        },
+        {
+          "name": "Girona",
+          "count": 120
+        },
+        {
+          "name": "Pontevedra",
+          "count": 113
+        },
+        {
+          "name": "Las Palmas",
+          "count": 108
+        },
+        {
+          "name": "Granada",
+          "count": 106
+        },
+        {
+          "name": "Castellón",
+          "count": 95
+        },
+        {
+          "name": "Tarragona",
+          "count": 86
+        },
+        {
+          "name": "Valencia",
+          "count": 70
+        },
+        {
+          "name": "Córdoba",
+          "count": 63
+        },
+        {
+          "name": "Tenerife",
+          "count": 62
+        },
+        {
+          "name": "Valladolid",
+          "count": 56
+        },
+        {
+          "name": "Lleida",
+          "count": 53
+        },
+        {
+          "name": "Salamanca",
+          "count": 46
+        },
+        {
+          "name": "Albacete",
+          "count": 43
+        },
+        {
+          "name": "Cádiz",
+          "count": 40
+        },
+        {
+          "name": "Burgos",
+          "count": 40
+        },
+        {
+          "name": "León",
+          "count": 39
+        },
+        {
+          "name": "Almería",
+          "count": 38
+        },
+        {
+          "name": "Badajoz",
+          "count": 37
+        },
+        {
+          "name": "Palencia",
+          "count": 35
+        },
+        {
+          "name": "Jaén",
+          "count": 35
+        },
+        {
+          "name": "Ourense",
+          "count": 34
+        },
+        {
+          "name": "Huesca",
+          "count": 34
+        },
+        {
+          "name": "Toledo",
+          "count": 32
+        },
+        {
+          "name": "Cáceres",
+          "count": 29
+        },
+        {
+          "name": "Huelva",
           "count": 25
+        },
+        {
+          "name": "Ciudad Real",
+          "count": 24
+        },
+        {
+          "name": "Palma de Mallorca",
+          "count": 23
+        },
+        {
+          "name": "Marbella",
+          "count": 22
+        },
+        {
+          "name": "Bilbao",
+          "count": 22
+        },
+        {
+          "name": "Vigo",
+          "count": 21
+        }
+      ]
+    },
+    "FI": {
+      "name": "Finland",
+      "people": [],
+      "companies": [
+        {
+          "name": "Helsinki",
+          "count": 329
+        },
+        {
+          "name": "Espoo",
+          "count": 38
+        },
+        {
+          "name": "Oulu",
+          "count": 31
+        },
+        {
+          "name": "Vantaa",
+          "count": 27
+        },
+        {
+          "name": "Turku",
+          "count": 24
+        }
+      ]
+    },
+    "FR": {
+      "name": "France",
+      "people": [
+        {
+          "name": "Paris",
+          "count": 34
+        }
+      ],
+      "companies": [
+        {
+          "name": "Paris",
+          "count": 2187
+        },
+        {
+          "name": "Marseille",
+          "count": 195
+        },
+        {
+          "name": "Lyon",
+          "count": 188
+        },
+        {
+          "name": "Clermont-Ferrand",
+          "count": 173
+        },
+        {
+          "name": "Nantes",
+          "count": 137
+        },
+        {
+          "name": "Lille",
+          "count": 132
+        },
+        {
+          "name": "Strasbourg",
+          "count": 115
+        },
+        {
+          "name": "Rennes",
+          "count": 102
+        },
+        {
+          "name": "Boulogne-Billancourt",
+          "count": 91
+        },
+        {
+          "name": "Nanterre",
+          "count": 86
+        },
+        {
+          "name": "Bordeaux",
+          "count": 82
+        },
+        {
+          "name": "Tours",
+          "count": 82
+        },
+        {
+          "name": "Toulouse",
+          "count": 81
+        },
+        {
+          "name": "Angers",
+          "count": 75
+        },
+        {
+          "name": "Montpellier",
+          "count": 71
+        },
+        {
+          "name": "Nice",
+          "count": 70
+        },
+        {
+          "name": "Dijon",
+          "count": 54
+        },
+        {
+          "name": "Metz",
+          "count": 53
+        },
+        {
+          "name": "Besançon",
+          "count": 52
+        },
+        {
+          "name": "Mulhouse",
+          "count": 51
+        },
+        {
+          "name": "Rouen",
+          "count": 51
+        },
+        {
+          "name": "Caen",
+          "count": 45
+        },
+        {
+          "name": "Reims",
+          "count": 42
+        },
+        {
+          "name": "Aix-en-provence",
+          "count": 41
+        },
+        {
+          "name": "Créteil",
+          "count": 36
+        },
+        {
+          "name": "Orléans",
+          "count": 35
+        },
+        {
+          "name": "Amiens",
+          "count": 34
+        },
+        {
+          "name": "Clichy",
+          "count": 34
+        },
+        {
+          "name": "Nancy",
+          "count": 34
+        },
+        {
+          "name": "Levallois-Perret",
+          "count": 33
+        },
+        {
+          "name": "Troyes",
+          "count": 32
+        },
+        {
+          "name": "Issy-les-Moulineaux",
+          "count": 32
+        },
+        {
+          "name": "Le Mans",
+          "count": 32
+        },
+        {
+          "name": "Versailles",
+          "count": 30
+        },
+        {
+          "name": "Saint-Denis",
+          "count": 30
+        },
+        {
+          "name": "Grenoble",
+          "count": 29
+        },
+        {
+          "name": "Bourges",
+          "count": 29
+        },
+        {
+          "name": "Roubaix",
+          "count": 28
+        },
+        {
+          "name": "Cergy",
+          "count": 27
+        },
+        {
+          "name": "Annecy",
+          "count": 26
+        },
+        {
+          "name": "Perpignan",
+          "count": 26
+        },
+        {
+          "name": "Brest",
+          "count": 26
+        },
+        {
+          "name": "Vannes",
+          "count": 25
+        },
+        {
+          "name": "Neuilly-sur-Seine",
+          "count": 25
+        },
+        {
+          "name": "Colmar",
+          "count": 24
+        },
+        {
+          "name": "Montreuil",
+          "count": 23
+        },
+        {
+          "name": "Cannes",
+          "count": 22
+        },
+        {
+          "name": "Courbevoie",
+          "count": 22
+        },
+        {
+          "name": "Chartres",
+          "count": 22
+        },
+        {
+          "name": "Sarreguemines",
+          "count": 21
+        },
+        {
+          "name": "Quimper",
+          "count": 21
+        },
+        {
+          "name": "Rueil-Malmaison",
+          "count": 20
+        },
+        {
+          "name": "Montrouge",
+          "count": 20
+        },
+        {
+          "name": "Blois",
+          "count": 20
+        },
+        {
+          "name": "Bobigny",
+          "count": 20
+        },
+        {
+          "name": "Villeneuve-D'Ascq",
+          "count": 20
+        },
+        {
+          "name": "Laval",
+          "count": 20
+        },
+        {
+          "name": "Avignon",
+          "count": 20
         }
       ]
     },
     "GB": {
       "name": "United Kingdom",
-      "companies": [
-        {
-          "name": "London",
-          "count": 988
-        },
-        {
-          "name": "Manchester",
-          "count": 73
-        },
-        {
-          "name": "Birmingham",
-          "count": 49
-        },
-        {
-          "name": "Edinburgh",
-          "count": 46
-        },
-        {
-          "name": "Bristol",
-          "count": 44
-        },
-        {
-          "name": "Glasgow",
-          "count": 44
-        },
-        {
-          "name": "Cambridge",
-          "count": 40
-        },
-        {
-          "name": "Liverpool",
-          "count": 30
-        },
-        {
-          "name": "Oxford",
-          "count": 26
-        },
-        {
-          "name": "Sheffield",
-          "count": 24
-        },
-        {
-          "name": "Bedford",
-          "count": 24
-        },
-        {
-          "name": "Norwich",
-          "count": 22
-        },
-        {
-          "name": "Reading",
-          "count": 22
-        },
-        {
-          "name": "Nottingham",
-          "count": 22
-        },
-        {
-          "name": "Belfast",
-          "count": 21
-        },
-        {
-          "name": "Bath",
-          "count": 20
-        },
-        {
-          "name": "Brighton",
-          "count": 20
-        }
-      ],
       "people": [
         {
           "name": "London",
-          "count": 348
+          "count": 475
+        },
+        {
+          "name": "Leicester",
+          "count": 60
         },
         {
           "name": "Manchester",
+          "count": 56
+        },
+        {
+          "name": "Leeds",
+          "count": 31
+        },
+        {
+          "name": "Cambridge",
+          "count": 24
+        },
+        {
+          "name": "Castle Douglas",
+          "count": 22
+        }
+      ],
+      "companies": [
+        {
+          "name": "London",
+          "count": 6538
+        },
+        {
+          "name": "Chester",
+          "count": 942
+        },
+        {
+          "name": "Manchester",
+          "count": 567
+        },
+        {
+          "name": "Birmingham",
+          "count": 464
+        },
+        {
+          "name": "Bedford",
+          "count": 450
+        },
+        {
+          "name": "Bourne",
+          "count": 322
+        },
+        {
+          "name": "Glasgow",
+          "count": 302
+        },
+        {
+          "name": "Leeds",
+          "count": 277
+        },
+        {
+          "name": "Bristol",
+          "count": 272
+        },
+        {
+          "name": "Edinburgh",
+          "count": 257
+        },
+        {
+          "name": "Liverpool",
+          "count": 233
+        },
+        {
+          "name": "Nottingham",
+          "count": 216
+        },
+        {
+          "name": "Brighton",
+          "count": 212
+        },
+        {
+          "name": "Norwich",
+          "count": 181
+        },
+        {
+          "name": "Sheffield",
+          "count": 179
+        },
+        {
+          "name": "Cambridge",
+          "count": 174
+        },
+        {
+          "name": "Reading",
+          "count": 163
+        },
+        {
+          "name": "Bournemouth",
+          "count": 154
+        },
+        {
+          "name": "Belfast",
+          "count": 154
+        },
+        {
+          "name": "Oxford",
+          "count": 153
+        },
+        {
+          "name": "Bath",
+          "count": 150
+        },
+        {
+          "name": "Coventry",
+          "count": 141
+        },
+        {
+          "name": "Leicester",
+          "count": 139
+        },
+        {
+          "name": "Northampton",
+          "count": 139
+        },
+        {
+          "name": "Cardiff",
+          "count": 138
+        },
+        {
+          "name": "York",
+          "count": 132
+        },
+        {
+          "name": "Guildford",
+          "count": 131
+        },
+        {
+          "name": "Southampton",
+          "count": 117
+        },
+        {
+          "name": "Milton Keynes",
+          "count": 106
+        },
+        {
+          "name": "Warwick",
+          "count": 104
+        },
+        {
+          "name": "Bradford",
+          "count": 101
+        },
+        {
+          "name": "Lincoln",
+          "count": 101
+        },
+        {
+          "name": "Exeter",
+          "count": 97
+        },
+        {
+          "name": "Stoke-on-Trent",
+          "count": 95
+        },
+        {
+          "name": "Worcester",
+          "count": 94
+        },
+        {
+          "name": "Portsmouth",
+          "count": 92
+        },
+        {
+          "name": "Slough",
+          "count": 87
+        },
+        {
+          "name": "Ipswich",
+          "count": 87
+        },
+        {
+          "name": "Derby",
+          "count": 87
+        },
+        {
+          "name": "Tunbridge Wells",
+          "count": 84
+        },
+        {
+          "name": "Thame",
+          "count": 83
+        },
+        {
+          "name": "Maidstone",
+          "count": 82
+        },
+        {
+          "name": "Plymouth",
+          "count": 81
+        },
+        {
+          "name": "Chichester",
+          "count": 81
+        },
+        {
+          "name": "High Wycombe",
+          "count": 81
+        },
+        {
+          "name": "Cheltenham",
+          "count": 80
+        },
+        {
+          "name": "Colchester",
+          "count": 79
+        },
+        {
+          "name": "Swindon",
+          "count": 78
+        },
+        {
+          "name": "Preston",
+          "count": 76
+        },
+        {
+          "name": "Torquay",
+          "count": 75
+        },
+        {
+          "name": "Wakefield",
+          "count": 75
+        },
+        {
+          "name": "Wolverhampton",
+          "count": 75
+        },
+        {
+          "name": "Weybridge",
+          "count": 74
+        },
+        {
+          "name": "Swansea",
+          "count": 71
+        },
+        {
+          "name": "Watford",
+          "count": 71
+        },
+        {
+          "name": "Warrington",
+          "count": 69
+        },
+        {
+          "name": "Worthing",
+          "count": 68
+        },
+        {
+          "name": "Peterborough",
+          "count": 68
+        },
+        {
+          "name": "Huddersfield",
+          "count": 66
+        },
+        {
+          "name": "Gloucester",
+          "count": 66
+        },
+        {
+          "name": "Canterbury",
+          "count": 63
+        },
+        {
+          "name": "Bolton",
+          "count": 63
+        },
+        {
+          "name": "Doncaster",
+          "count": 63
+        },
+        {
+          "name": "Maidenhead",
+          "count": 62
+        },
+        {
+          "name": "Dover",
+          "count": 62
+        },
+        {
+          "name": "Basingstoke",
+          "count": 61
+        },
+        {
+          "name": "Eastbourne",
+          "count": 61
+        },
+        {
+          "name": "Sevenoaks",
+          "count": 61
+        },
+        {
+          "name": "Ashford",
+          "count": 61
+        },
+        {
+          "name": "Middlesbrough",
+          "count": 60
+        },
+        {
+          "name": "Harrogate",
+          "count": 59
+        },
+        {
+          "name": "Aberdeen",
+          "count": 59
+        },
+        {
+          "name": "Crawley",
+          "count": 59
+        },
+        {
+          "name": "Basildon",
+          "count": 58
+        },
+        {
+          "name": "Dudley",
+          "count": 58
+        },
+        {
+          "name": "Luton",
+          "count": 58
+        },
+        {
+          "name": "Taunton",
+          "count": 58
+        },
+        {
+          "name": "Aylesbury",
+          "count": 56
+        },
+        {
+          "name": "Chelmsford",
+          "count": 55
+        },
+        {
+          "name": "Redditch",
+          "count": 55
+        },
+        {
+          "name": "Wigan",
+          "count": 54
+        },
+        {
+          "name": "Macclesfield",
+          "count": 54
+        },
+        {
+          "name": "Truro",
+          "count": 54
+        },
+        {
+          "name": "Southend-on-Sea",
+          "count": 54
+        },
+        {
+          "name": "Burton-On-Trent",
+          "count": 54
+        },
+        {
+          "name": "Hemel Hempstead",
+          "count": 53
+        },
+        {
+          "name": "Stratford-Upon-Avon",
+          "count": 53
+        },
+        {
+          "name": "Alton",
+          "count": 53
+        },
+        {
+          "name": "Blackburn",
+          "count": 51
+        },
+        {
+          "name": "Ashbourne",
+          "count": 51
+        },
+        {
+          "name": "Shrewsbury",
+          "count": 51
+        },
+        {
+          "name": "Horsham",
+          "count": 51
+        },
+        {
+          "name": "Redhill",
+          "count": 50
+        },
+        {
+          "name": "Sunderland",
+          "count": 50
+        },
+        {
+          "name": "Abingdon",
+          "count": 49
+        },
+        {
+          "name": "Dartford",
+          "count": 49
+        },
+        {
+          "name": "Malvern",
+          "count": 49
+        },
+        {
+          "name": "Brentwood",
+          "count": 49
+        },
+        {
+          "name": "Blackpool",
+          "count": 48
+        },
+        {
+          "name": "Yeovil",
+          "count": 48
+        },
+        {
+          "name": "Weston-super-Mare",
+          "count": 48
+        },
+        {
+          "name": "Newport",
+          "count": 48
+        },
+        {
+          "name": "Hinckley",
+          "count": 47
+        },
+        {
+          "name": "Barnsley",
+          "count": 47
+        },
+        {
+          "name": "Chesterfield",
+          "count": 47
+        },
+        {
+          "name": "Telford",
+          "count": 47
+        },
+        {
+          "name": "Mansfield",
+          "count": 47
+        },
+        {
+          "name": "St Albans",
+          "count": 46
+        },
+        {
+          "name": "Rotherham",
+          "count": 46
+        },
+        {
+          "name": "Hitchin",
+          "count": 46
+        },
+        {
+          "name": "Halifax",
+          "count": 46
+        },
+        {
+          "name": "Stafford",
+          "count": 45
+        },
+        {
+          "name": "Wellingborough",
+          "count": 45
+        },
+        {
+          "name": "Camberley",
+          "count": 44
+        },
+        {
+          "name": "Rochdale",
+          "count": 44
+        },
+        {
+          "name": "Winchester",
+          "count": 44
+        },
+        {
+          "name": "Esher",
+          "count": 44
+        },
+        {
+          "name": "Wrexham",
+          "count": 44
+        },
+        {
+          "name": "Dundee",
+          "count": 43
+        },
+        {
+          "name": "Kettering",
+          "count": 43
+        },
+        {
+          "name": "Gravesend",
+          "count": 42
+        },
+        {
+          "name": "Bracknell",
+          "count": 42
+        },
+        {
+          "name": "Grimsby",
+          "count": 41
+        },
+        {
+          "name": "Dorchester",
+          "count": 41
+        },
+        {
+          "name": "Banbury",
+          "count": 41
+        },
+        {
+          "name": "Crewe",
+          "count": 41
+        },
+        {
+          "name": "Cannock",
+          "count": 41
+        },
+        {
+          "name": "Henley-on-Thames",
+          "count": 41
+        },
+        {
+          "name": "Hastings",
+          "count": 40
+        },
+        {
+          "name": "East Grinstead",
+          "count": 40
+        },
+        {
+          "name": "Thanet",
+          "count": 40
+        },
+        {
+          "name": "Barnstaple",
+          "count": 40
+        },
+        {
+          "name": "Haywards Heath",
+          "count": 40
+        },
+        {
+          "name": "Uxbridge",
+          "count": 39
+        },
+        {
+          "name": "Burnley",
+          "count": 39
+        },
+        {
+          "name": "Durham",
+          "count": 39
+        },
+        {
+          "name": "Hereford",
+          "count": 39
+        },
+        {
+          "name": "Loughborough",
+          "count": 38
+        },
+        {
+          "name": "Newton Abbot",
+          "count": 38
+        },
+        {
+          "name": "Romford",
+          "count": 38
+        },
+        {
+          "name": "Newcastle",
+          "count": 38
+        },
+        {
+          "name": "Rugby",
+          "count": 37
+        },
+        {
+          "name": "Folkestone",
+          "count": 37
+        },
+        {
+          "name": "Falmouth",
+          "count": 37
+        },
+        {
+          "name": "Bridgwater",
+          "count": 37
+        },
+        {
+          "name": "Newbury",
+          "count": 37
+        },
+        {
+          "name": "Andover",
+          "count": 36
+        },
+        {
+          "name": "Tamworth",
+          "count": 36
+        },
+        {
+          "name": "Stevenage",
+          "count": 36
+        },
+        {
+          "name": "Penzance",
+          "count": 36
+        }
+      ]
+    },
+    "GE": {
+      "name": "Georgia",
+      "people": [],
+      "companies": [
+        {
+          "name": "Tbilisi",
+          "count": 99
+        }
+      ]
+    },
+    "GH": {
+      "name": "Ghana",
+      "people": [],
+      "companies": [
+        {
+          "name": "Accra",
+          "count": 79
+        }
+      ]
+    },
+    "GR": {
+      "name": "Greece",
+      "people": [],
+      "companies": [
+        {
+          "name": "Θεσσαλονίκη",
+          "count": 209
+        },
+        {
+          "name": "Πάτρα",
+          "count": 47
+        },
+        {
+          "name": "Ηράκλειο",
+          "count": 45
+        },
+        {
+          "name": "Αθήνα",
+          "count": 38
+        },
+        {
+          "name": "Athens",
+          "count": 35
+        },
+        {
+          "name": "Chania",
+          "count": 27
+        },
+        {
+          "name": "Ιωάννινα",
+          "count": 27
+        },
+        {
+          "name": "Κέρκυρα",
+          "count": 24
+        }
+      ]
+    },
+    "GT": {
+      "name": "Guatemala",
+      "people": [],
+      "companies": [
+        {
+          "name": "Ciudad de Guatemala",
+          "count": 27
+        }
+      ]
+    },
+    "HK": {
+      "name": "Hong Kong SAR China",
+      "people": [],
+      "companies": [
+        {
+          "name": "Hong Kong",
+          "count": 61
+        },
+        {
+          "name": "Kowloon",
+          "count": 21
+        }
+      ]
+    },
+    "HR": {
+      "name": "Croatia",
+      "people": [],
+      "companies": [
+        {
+          "name": "Zagreb",
+          "count": 350
+        },
+        {
+          "name": "Zadar",
+          "count": 24
+        },
+        {
+          "name": "Varaždin",
+          "count": 20
+        }
+      ]
+    },
+    "HU": {
+      "name": "Hungary",
+      "people": [],
+      "companies": [
+        {
+          "name": "Budapest",
+          "count": 642
+        },
+        {
+          "name": "Szeged",
+          "count": 32
+        },
+        {
+          "name": "Pécs",
+          "count": 32
+        },
+        {
+          "name": "Győr",
+          "count": 25
+        },
+        {
+          "name": "Kecskemét",
+          "count": 23
+        },
+        {
+          "name": "Szombathely",
+          "count": 22
+        }
+      ]
+    },
+    "ID": {
+      "name": "Indonesia",
+      "people": [
+        {
+          "name": "Denpasar",
+          "count": 23
+        }
+      ],
+      "companies": [
+        {
+          "name": "Jakarta",
+          "count": 544
+        },
+        {
+          "name": "Jakarta Selatan",
+          "count": 180
+        },
+        {
+          "name": "Jakarta Utara",
+          "count": 94
+        },
+        {
+          "name": "Jakarta Barat",
+          "count": 86
+        },
+        {
+          "name": "Surabaya",
+          "count": 79
+        },
+        {
+          "name": "Kendari",
+          "count": 70
+        },
+        {
+          "name": "Denpasar",
+          "count": 67
+        },
+        {
+          "name": "Kota Jakarta Selatan",
+          "count": 54
+        },
+        {
+          "name": "Medan",
+          "count": 51
+        },
+        {
+          "name": "Jakarta Pusat",
+          "count": 49
+        },
+        {
+          "name": "Bandung",
+          "count": 48
+        },
+        {
+          "name": "Yogyakarta",
+          "count": 47
+        },
+        {
+          "name": "Pisangan Timur, Kota Jakarta Timur",
+          "count": 37
+        },
+        {
+          "name": "Tangerang",
+          "count": 31
+        },
+        {
+          "name": "Leverkusen",
+          "count": 30
+        },
+        {
+          "name": "Bogor",
           "count": 29
+        },
+        {
+          "name": "Kota Jakarta Barat",
+          "count": 27
+        },
+        {
+          "name": "Indonesia",
+          "count": 20
+        },
+        {
+          "name": "Bekasi",
+          "count": 20
+        }
+      ]
+    },
+    "IE": {
+      "name": "Ireland",
+      "people": [
+        {
+          "name": "Dublin",
+          "count": 38
+        }
+      ],
+      "companies": [
+        {
+          "name": "Dublin",
+          "count": 10925
+        },
+        {
+          "name": "Dublin 1",
+          "count": 2134
+        },
+        {
+          "name": "Cork",
+          "count": 2069
+        },
+        {
+          "name": "Dublin 2",
+          "count": 1555
+        },
+        {
+          "name": "Limerick",
+          "count": 1286
+        },
+        {
+          "name": "Galway",
+          "count": 1240
+        },
+        {
+          "name": "Waterford",
+          "count": 1075
+        },
+        {
+          "name": "Ennis",
+          "count": 878
+        },
+        {
+          "name": "Drogheda",
+          "count": 787
+        },
+        {
+          "name": "Dundalk",
+          "count": 718
+        },
+        {
+          "name": "Dublin 4",
+          "count": 714
+        },
+        {
+          "name": "Swords",
+          "count": 645
+        },
+        {
+          "name": "Dublin 6",
+          "count": 612
+        },
+        {
+          "name": "Dublin 8",
+          "count": 592
+        },
+        {
+          "name": "Sligo",
+          "count": 577
+        },
+        {
+          "name": "Bray",
+          "count": 576
+        },
+        {
+          "name": "Mullingar",
+          "count": 565
+        },
+        {
+          "name": "Navan",
+          "count": 564
+        },
+        {
+          "name": "Tralee",
+          "count": 556
+        },
+        {
+          "name": "Athlone",
+          "count": 527
+        },
+        {
+          "name": "Carlow",
+          "count": 524
+        },
+        {
+          "name": "Portlaoise",
+          "count": 490
+        },
+        {
+          "name": "Dublin 12",
+          "count": 437
+        },
+        {
+          "name": "Midleton",
+          "count": 391
+        },
+        {
+          "name": "Newbridge",
+          "count": 389
+        },
+        {
+          "name": "Maynooth",
+          "count": 363
+        },
+        {
+          "name": "Ashbourne",
+          "count": 342
+        },
+        {
+          "name": "Dublin 5",
+          "count": 341
+        },
+        {
+          "name": "Cavan",
+          "count": 334
+        },
+        {
+          "name": "Celbridge",
+          "count": 297
+        },
+        {
+          "name": "Naas",
+          "count": 284
+        },
+        {
+          "name": "Dublin 7",
+          "count": 271
+        },
+        {
+          "name": "Dublin 14",
+          "count": 264
+        },
+        {
+          "name": "Dublin 24",
+          "count": 264
+        },
+        {
+          "name": "Dublin 15",
+          "count": 228
+        },
+        {
+          "name": "Dublin 3",
+          "count": 221
+        },
+        {
+          "name": "Dublin 11",
+          "count": 213
+        },
+        {
+          "name": "Carrigaline",
+          "count": 210
+        },
+        {
+          "name": "Dublin 10",
+          "count": 198
+        },
+        {
+          "name": "Letterkenny",
+          "count": 178
+        },
+        {
+          "name": "Enniscorthy",
+          "count": 176
+        },
+        {
+          "name": "Dublin 18",
+          "count": 174
+        },
+        {
+          "name": "Dublin 22",
+          "count": 165
+        },
+        {
+          "name": "Dublin 6W",
+          "count": 162
+        },
+        {
+          "name": "Dublin 9",
+          "count": 158
+        },
+        {
+          "name": "Nenagh",
+          "count": 151
+        },
+        {
+          "name": "Blackrock",
+          "count": 144
+        },
+        {
+          "name": "Tuam",
+          "count": 140
+        },
+        {
+          "name": "Dublin 16",
+          "count": 139
+        },
+        {
+          "name": "Longford",
+          "count": 120
+        },
+        {
+          "name": "Carrick-On-Shannon",
+          "count": 116
+        },
+        {
+          "name": "Athy",
+          "count": 114
+        },
+        {
+          "name": "Ardee",
+          "count": 113
+        },
+        {
+          "name": "Oranmore",
+          "count": 113
+        },
+        {
+          "name": "Kinsale",
+          "count": 113
+        },
+        {
+          "name": "Trim",
+          "count": 110
+        },
+        {
+          "name": "Kells",
+          "count": 104
+        },
+        {
+          "name": "Gorey",
+          "count": 100
+        },
+        {
+          "name": "Carrickmacross",
+          "count": 94
+        },
+        {
+          "name": "Listowel",
+          "count": 92
+        },
+        {
+          "name": "Tipperary",
+          "count": 81
+        },
+        {
+          "name": "Lucan",
+          "count": 81
+        },
+        {
+          "name": "Ratoath",
+          "count": 79
+        },
+        {
+          "name": "Dublin 13",
+          "count": 72
+        },
+        {
+          "name": "Tullow",
+          "count": 72
+        },
+        {
+          "name": "Malahide",
+          "count": 59
+        },
+        {
+          "name": "Rush",
+          "count": 56
+        },
+        {
+          "name": "Dublin 20",
+          "count": 55
+        },
+        {
+          "name": "Portmarnock",
+          "count": 52
+        },
+        {
+          "name": "Ballybofey",
+          "count": 51
+        },
+        {
+          "name": "Dún Laoghaire",
+          "count": 51
+        },
+        {
+          "name": "Little Island",
+          "count": 49
+        },
+        {
+          "name": "Dublin 17",
+          "count": 46
+        },
+        {
+          "name": "Monkstown",
+          "count": 40
+        },
+        {
+          "name": "Leixlip",
+          "count": 35
+        },
+        {
+          "name": "Dun Laoghaire",
+          "count": 35
+        },
+        {
+          "name": "Glanmire",
+          "count": 34
+        },
+        {
+          "name": "Annacotty",
+          "count": 31
+        },
+        {
+          "name": "Carrigtohill",
+          "count": 30
+        },
+        {
+          "name": "Sallins",
+          "count": 29
+        },
+        {
+          "name": "Ballincollig",
+          "count": 28
+        },
+        {
+          "name": "Rathcoole",
+          "count": 26
+        },
+        {
+          "name": "Dungarvan",
+          "count": 26
+        },
+        {
+          "name": "Kildare",
+          "count": 22
+        },
+        {
+          "name": "Wexford",
+          "count": 22
+        },
+        {
+          "name": "Muine Bheag",
+          "count": 21
+        },
+        {
+          "name": "Clonmel",
+          "count": 21
+        },
+        {
+          "name": "Carraroe",
+          "count": 20
+        },
+        {
+          "name": "Kilkenny",
+          "count": 20
+        },
+        {
+          "name": "Belturbet",
+          "count": 20
+        }
+      ]
+    },
+    "IL": {
+      "name": "Israel",
+      "people": [],
+      "companies": [
+        {
+          "name": "Tel Aviv",
+          "count": 316
+        },
+        {
+          "name": "Jerusalem",
+          "count": 126
+        },
+        {
+          "name": "תל אביב",
+          "count": 53
+        },
+        {
+          "name": "Tel Aviv-Yafo",
+          "count": 35
+        },
+        {
+          "name": "תל אביב-יפו",
+          "count": 20
+        }
+      ]
+    },
+    "IR": {
+      "name": "Iran",
+      "people": [],
+      "companies": [
+        {
+          "name": "Tehran",
+          "count": 302
+        },
+        {
+          "name": "Tehran Province",
+          "count": 275
+        },
+        {
+          "name": "تهران",
+          "count": 87
+        }
+      ]
+    },
+    "IS": {
+      "name": "Iceland",
+      "people": [],
+      "companies": [
+        {
+          "name": "Reykjavík",
+          "count": 177
+        }
+      ]
+    },
+    "IT": {
+      "name": "Italy",
+      "people": [],
+      "companies": [
+        {
+          "name": "Milan",
+          "count": 1234
+        },
+        {
+          "name": "Milano",
+          "count": 1214
+        },
+        {
+          "name": "Roma",
+          "count": 1051
+        },
+        {
+          "name": "Torino",
+          "count": 343
+        },
+        {
+          "name": "Napoli",
+          "count": 304
+        },
+        {
+          "name": "Firenze",
+          "count": 300
+        },
+        {
+          "name": "Bologna",
+          "count": 261
+        },
+        {
+          "name": "Padova",
+          "count": 220
+        },
+        {
+          "name": "Brescia",
+          "count": 206
+        },
+        {
+          "name": "Venezia",
+          "count": 163
+        },
+        {
+          "name": "Verona",
+          "count": 163
+        },
+        {
+          "name": "Bolzano",
+          "count": 159
+        },
+        {
+          "name": "Bergamo",
+          "count": 158
+        },
+        {
+          "name": "Vicenza",
+          "count": 156
+        },
+        {
+          "name": "Genova",
+          "count": 145
+        },
+        {
+          "name": "Bari",
+          "count": 133
+        },
+        {
+          "name": "Treviso",
+          "count": 114
+        },
+        {
+          "name": "Palermo",
+          "count": 108
+        },
+        {
+          "name": "Rimini",
+          "count": 107
+        },
+        {
+          "name": "Ancona",
+          "count": 94
+        },
+        {
+          "name": "Busto Arsizio",
+          "count": 93
+        },
+        {
+          "name": "Como",
+          "count": 93
+        },
+        {
+          "name": "Modena",
+          "count": 90
+        },
+        {
+          "name": "Monza",
+          "count": 89
+        },
+        {
+          "name": "Perugia",
+          "count": 87
+        },
+        {
+          "name": "Trento",
+          "count": 86
+        },
+        {
+          "name": "Reggio Emilia",
+          "count": 85
+        },
+        {
+          "name": "Parma",
+          "count": 80
+        },
+        {
+          "name": "Reggio nell'Emilia",
+          "count": 74
+        },
+        {
+          "name": "Udine",
+          "count": 67
+        },
+        {
+          "name": "Catania",
+          "count": 67
+        },
+        {
+          "name": "Pescara",
+          "count": 64
+        },
+        {
+          "name": "Varese",
+          "count": 61
+        },
+        {
+          "name": "Piacenza",
+          "count": 60
+        },
+        {
+          "name": "Pesaro",
+          "count": 57
+        },
+        {
+          "name": "Salerno",
+          "count": 56
+        },
+        {
+          "name": "Livorno",
+          "count": 55
+        },
+        {
+          "name": "Pisa",
+          "count": 54
+        },
+        {
+          "name": "Ravenna",
+          "count": 54
+        },
+        {
+          "name": "Andria",
+          "count": 53
+        },
+        {
+          "name": "Trieste",
+          "count": 52
+        },
+        {
+          "name": "Pavia",
+          "count": 51
+        },
+        {
+          "name": "Novara",
+          "count": 49
+        },
+        {
+          "name": "Cagliari",
+          "count": 48
+        },
+        {
+          "name": "Pordenone",
+          "count": 48
+        },
+        {
+          "name": "Mantova",
+          "count": 48
+        },
+        {
+          "name": "Lucca",
+          "count": 46
+        },
+        {
+          "name": "Sondrio",
+          "count": 44
+        },
+        {
+          "name": "Lecce",
+          "count": 43
+        },
+        {
+          "name": "Prato",
+          "count": 42
+        },
+        {
+          "name": "Asti",
+          "count": 42
+        },
+        {
+          "name": "Forlì",
+          "count": 40
+        },
+        {
+          "name": "Bressanone",
+          "count": 39
+        },
+        {
+          "name": "Ferrara",
+          "count": 38
+        },
+        {
+          "name": "Lecco",
+          "count": 38
+        },
+        {
+          "name": "Bassano del Grappa",
+          "count": 38
+        },
+        {
+          "name": "Caserta",
+          "count": 38
+        },
+        {
+          "name": "Cuneo",
+          "count": 37
+        },
+        {
+          "name": "Alba",
+          "count": 37
+        },
+        {
+          "name": "Alessandria",
+          "count": 35
+        },
+        {
+          "name": "La Spezia",
+          "count": 35
+        },
+        {
+          "name": "Rome",
+          "count": 35
+        },
+        {
+          "name": "Empoli",
+          "count": 34
+        },
+        {
+          "name": "Cesena",
+          "count": 33
+        },
+        {
+          "name": "Foggia",
+          "count": 32
+        },
+        {
+          "name": "Frosinone",
+          "count": 32
+        },
+        {
+          "name": "Messina",
+          "count": 30
+        },
+        {
+          "name": "Ragusa",
+          "count": 28
+        },
+        {
+          "name": "Grosseto",
+          "count": 27
+        },
+        {
+          "name": "Pistoia",
+          "count": 27
+        },
+        {
+          "name": "Agrigento",
+          "count": 26
+        },
+        {
+          "name": "Teramo",
+          "count": 26
+        },
+        {
+          "name": "Rovereto",
+          "count": 26
+        },
+        {
+          "name": "Cremona",
+          "count": 26
+        },
+        {
+          "name": "Cosenza",
+          "count": 25
+        },
+        {
+          "name": "Belluno",
+          "count": 25
+        },
+        {
+          "name": "Viterbo",
+          "count": 24
+        },
+        {
+          "name": "Biella",
+          "count": 24
+        },
+        {
+          "name": "Taranto",
+          "count": 24
+        },
+        {
+          "name": "Faenza",
+          "count": 24
+        },
+        {
+          "name": "Savona",
+          "count": 24
+        },
+        {
+          "name": "Avellino",
+          "count": 23
+        },
+        {
+          "name": "Sassari",
+          "count": 23
+        },
+        {
+          "name": "Sassuolo",
+          "count": 22
+        },
+        {
+          "name": "Benevento",
+          "count": 22
+        },
+        {
+          "name": "San Benedetto del Tronto",
+          "count": 21
+        },
+        {
+          "name": "Matera",
+          "count": 21
+        },
+        {
+          "name": "Reggio Calabria",
+          "count": 20
+        },
+        {
+          "name": "Rovigo",
+          "count": 20
+        },
+        {
+          "name": "Pontedera",
+          "count": 20
+        }
+      ]
+    },
+    "JO": {
+      "name": "Jordan",
+      "people": [],
+      "companies": [
+        {
+          "name": "Amman",
+          "count": 86
+        }
+      ]
+    },
+    "JP": {
+      "name": "Japan",
+      "people": [
+        {
+          "name": "Tokyo",
+          "count": 45
+        }
+      ],
+      "companies": [
+        {
+          "name": "Tokyo",
+          "count": 3906
+        },
+        {
+          "name": "Osaka",
+          "count": 732
+        },
+        {
+          "name": "Yokohama",
+          "count": 357
+        },
+        {
+          "name": "Kyoto",
+          "count": 293
+        },
+        {
+          "name": "Sapporo",
+          "count": 282
+        },
+        {
+          "name": "Fukuoka",
+          "count": 210
+        },
+        {
+          "name": "Kobe",
+          "count": 108
+        },
+        {
+          "name": "Naha",
+          "count": 102
+        },
+        {
+          "name": "Kawasaki",
+          "count": 102
+        },
+        {
+          "name": "Okayama",
+          "count": 99
+        },
+        {
+          "name": "Shizuoka",
+          "count": 91
+        },
+        {
+          "name": "Mito",
+          "count": 65
+        },
+        {
+          "name": "Kagoshima",
+          "count": 65
+        },
+        {
+          "name": "千代田区",
+          "count": 53
+        },
+        {
+          "name": "Funabashi",
+          "count": 49
+        },
+        {
+          "name": "Yamagata",
+          "count": 46
+        },
+        {
+          "name": "Kashiwa",
+          "count": 39
+        },
+        {
+          "name": "Sōka",
+          "count": 38
+        },
+        {
+          "name": "Morioka",
+          "count": 37
+        },
+        {
+          "name": "Yokkaichi",
+          "count": 33
+        },
+        {
+          "name": "Nishinomiya",
+          "count": 23
+        }
+      ]
+    },
+    "KE": {
+      "name": "Kenya",
+      "people": [],
+      "companies": [
+        {
+          "name": "Nairobi",
+          "count": 118
+        }
+      ]
+    },
+    "KR": {
+      "name": "South Korea",
+      "people": [],
+      "companies": [
+        {
+          "name": "Seoul",
+          "count": 215
+        },
+        {
+          "name": "Incheon",
+          "count": 46
+        }
+      ]
+    },
+    "KZ": {
+      "name": "Kazakhstan",
+      "people": [],
+      "companies": [
+        {
+          "name": "Алматы",
+          "count": 107
+        },
+        {
+          "name": "Астана",
+          "count": 49
+        }
+      ]
+    },
+    "LB": {
+      "name": "Lebanon",
+      "people": [],
+      "companies": [
+        {
+          "name": "Beirut",
+          "count": 25
+        }
+      ]
+    },
+    "LK": {
+      "name": "Sri Lanka",
+      "people": [],
+      "companies": [
+        {
+          "name": "Colombo",
+          "count": 178
+        }
+      ]
+    },
+    "LT": {
+      "name": "Lithuania",
+      "people": [],
+      "companies": [
+        {
+          "name": "Vilnius",
+          "count": 181
+        },
+        {
+          "name": "Kaunas",
+          "count": 57
+        }
+      ]
+    },
+    "LU": {
+      "name": "Luxembourg",
+      "people": [],
+      "companies": [
+        {
+          "name": "Luxembourg",
+          "count": 93
+        },
+        {
+          "name": "Luxembourg City",
+          "count": 53
+        }
+      ]
+    },
+    "LV": {
+      "name": "Latvia",
+      "people": [],
+      "companies": [
+        {
+          "name": "Riga",
+          "count": 194
+        },
+        {
+          "name": "Rīga",
+          "count": 114
+        }
+      ]
+    },
+    "MA": {
+      "name": "Morocco",
+      "people": [],
+      "companies": [
+        {
+          "name": "Casablanca",
+          "count": 81
+        },
+        {
+          "name": "Marrakech",
+          "count": 41
+        },
+        {
+          "name": "Rabat",
+          "count": 26
+        }
+      ]
+    },
+    "MD": {
+      "name": "Moldova",
+      "people": [],
+      "companies": [
+        {
+          "name": "Chișinău",
+          "count": 65
+        }
+      ]
+    },
+    "MK": {
+      "name": "North Macedonia",
+      "people": [],
+      "companies": [
+        {
+          "name": "Skopje",
+          "count": 62
+        }
+      ]
+    },
+    "MX": {
+      "name": "Mexico",
+      "people": [],
+      "companies": [
+        {
+          "name": "Ciudad de México",
+          "count": 774
+        },
+        {
+          "name": "Monterrey",
+          "count": 207
+        },
+        {
+          "name": "Guadalajara",
+          "count": 148
+        },
+        {
+          "name": "Puebla",
+          "count": 72
+        },
+        {
+          "name": "Querétaro",
+          "count": 67
+        },
+        {
+          "name": "Chihuahua",
+          "count": 48
+        },
+        {
+          "name": "León",
+          "count": 29
+        },
+        {
+          "name": "San Luis Potosí",
+          "count": 25
+        }
+      ]
+    },
+    "MY": {
+      "name": "Malaysia",
+      "people": [
+        {
+          "name": "Kuala Lumpur",
+          "count": 33
+        }
+      ],
+      "companies": [
+        {
+          "name": "Kuala Lumpur",
+          "count": 647
+        },
+        {
+          "name": "Johor Bahru",
+          "count": 197
+        },
+        {
+          "name": "Selangor, KL, Malaysia",
+          "count": 180
+        },
+        {
+          "name": "KL, Selangor, Malaysia",
+          "count": 180
+        },
+        {
+          "name": "Malaysia, Selangor, KL",
+          "count": 148
+        },
+        {
+          "name": "Kuala Lumpur (KL), Selangor, Malaysia",
+          "count": 140
+        },
+        {
+          "name": "Johor Bahru (JB), Malaysia",
+          "count": 113
+        },
+        {
+          "name": "Penang, Malaysia",
+          "count": 71
+        },
+        {
+          "name": "Puchong",
+          "count": 66
+        },
+        {
+          "name": "Petaling Jaya",
+          "count": 53
+        },
+        {
+          "name": "Shah Alam",
+          "count": 48
+        },
+        {
+          "name": "Cheras",
+          "count": 41
+        },
+        {
+          "name": "Putrajaya",
+          "count": 37
+        },
+        {
+          "name": "Melaka",
+          "count": 37
+        },
+        {
+          "name": "Semenyih",
+          "count": 33
+        },
+        {
+          "name": "Ipoh",
+          "count": 31
+        },
+        {
+          "name": "Kota Kinabalu",
+          "count": 25
+        },
+        {
+          "name": "Melaka, Malaysia",
+          "count": 23
+        },
+        {
+          "name": "Selangor, Malaysia, Kuala Lumpur (KL), Puchong",
+          "count": 20
+        },
+        {
+          "name": "Subang Jaya",
+          "count": 20
+        }
+      ]
+    },
+    "NA": {
+      "name": "Namibia",
+      "people": [],
+      "companies": [
+        {
+          "name": "Windhoek",
+          "count": 26
+        }
+      ]
+    },
+    "NG": {
+      "name": "Nigeria",
+      "people": [],
+      "companies": [
+        {
+          "name": "Lagos",
+          "count": 48
+        }
+      ]
+    },
+    "NL": {
+      "name": "Netherlands",
+      "people": [
+        {
+          "name": "Amsterdam",
+          "count": 121
+        }
+      ],
+      "companies": [
+        {
+          "name": "Amsterdam",
+          "count": 1261
+        },
+        {
+          "name": "Rotterdam",
+          "count": 534
+        },
+        {
+          "name": "Utrecht",
+          "count": 512
+        },
+        {
+          "name": "Den Haag",
+          "count": 396
+        },
+        {
+          "name": "Eindhoven",
+          "count": 278
+        },
+        {
+          "name": "Groningen",
+          "count": 232
+        },
+        {
+          "name": "Haarlem",
+          "count": 188
+        },
+        {
+          "name": "Amersfoort",
+          "count": 184
+        },
+        {
+          "name": "Leiden",
+          "count": 175
+        },
+        {
+          "name": "'s-Hertogenbosch",
+          "count": 172
+        },
+        {
+          "name": "Hilversum",
+          "count": 168
+        },
+        {
+          "name": "Nijmegen",
+          "count": 161
+        },
+        {
+          "name": "Zwolle",
+          "count": 156
+        },
+        {
+          "name": "Arnhem",
+          "count": 151
+        },
+        {
+          "name": "Enschede",
+          "count": 143
+        },
+        {
+          "name": "Delft",
+          "count": 135
+        },
+        {
+          "name": "Breda",
+          "count": 134
+        },
+        {
+          "name": "Tilburg",
+          "count": 133
+        },
+        {
+          "name": "Alkmaar",
+          "count": 128
+        },
+        {
+          "name": "Nieuw-Vennep",
+          "count": 111
+        },
+        {
+          "name": "Almere",
+          "count": 105
+        },
+        {
+          "name": "Veenendaal",
+          "count": 103
+        },
+        {
+          "name": "Dordrecht",
+          "count": 101
+        },
+        {
+          "name": "Maastricht",
+          "count": 97
+        },
+        {
+          "name": "Hengelo",
+          "count": 95
+        },
+        {
+          "name": "Uden",
+          "count": 94
+        },
+        {
+          "name": "Apeldoorn",
+          "count": 87
+        },
+        {
+          "name": "Deventer",
+          "count": 83
+        },
+        {
+          "name": "Venlo",
+          "count": 76
+        },
+        {
+          "name": "Almelo",
+          "count": 67
+        },
+        {
+          "name": "Leeuwarden",
+          "count": 64
+        },
+        {
+          "name": "Woerden",
+          "count": 63
+        },
+        {
+          "name": "Helmond",
+          "count": 62
+        },
+        {
+          "name": "Alphen aan den Rijn",
+          "count": 62
+        },
+        {
+          "name": "Naaldwijk",
+          "count": 61
+        },
+        {
+          "name": "Heerlen",
+          "count": 60
+        },
+        {
+          "name": "Zaandam",
+          "count": 58
+        },
+        {
+          "name": "Zoetermeer",
+          "count": 57
+        },
+        {
+          "name": "Huizen",
+          "count": 57
+        },
+        {
+          "name": "Gorinchem",
+          "count": 56
+        },
+        {
+          "name": "Weert",
+          "count": 56
+        },
+        {
+          "name": "Goes",
+          "count": 55
+        },
+        {
+          "name": "Gouda",
+          "count": 54
+        },
+        {
+          "name": "Roermond",
+          "count": 54
+        },
+        {
+          "name": "Elburg",
+          "count": 54
+        },
+        {
+          "name": "Assen",
+          "count": 53
+        },
+        {
+          "name": "Beverwijk",
+          "count": 52
+        },
+        {
+          "name": "Doetinchem",
+          "count": 50
+        },
+        {
+          "name": "Lelystad",
+          "count": 50
+        },
+        {
+          "name": "Wageningen",
+          "count": 50
+        },
+        {
+          "name": "Emmen",
+          "count": 48
+        },
+        {
+          "name": "Harderwijk",
+          "count": 48
+        },
+        {
+          "name": "Waalwijk",
+          "count": 47
+        },
+        {
+          "name": "Purmerend",
+          "count": 45
+        },
+        {
+          "name": "Nederland",
+          "count": 45
+        },
+        {
+          "name": "Middelburg",
+          "count": 44
+        },
+        {
+          "name": "Barendrecht",
+          "count": 44
+        },
+        {
+          "name": "Sliedrecht",
+          "count": 42
+        },
+        {
+          "name": "Drachten",
+          "count": 41
+        },
+        {
+          "name": "Barneveld",
+          "count": 39
+        },
+        {
+          "name": "Heerenveen",
+          "count": 39
+        },
+        {
+          "name": "Sittard",
+          "count": 39
+        },
+        {
+          "name": "Oldenzaal",
+          "count": 38
+        },
+        {
+          "name": "Sneek",
+          "count": 36
+        },
+        {
+          "name": "Emmeloord",
+          "count": 35
+        },
+        {
+          "name": "Best",
+          "count": 34
+        },
+        {
+          "name": "Culemborg",
+          "count": 34
+        },
+        {
+          "name": "Weesp",
+          "count": 34
+        },
+        {
+          "name": "Driebergen-Rijsenburg",
+          "count": 34
+        },
+        {
+          "name": "Aalsmeer",
+          "count": 33
+        },
+        {
+          "name": "Zutphen",
+          "count": 33
+        },
+        {
+          "name": "Deurne",
+          "count": 33
+        },
+        {
+          "name": "Meppel",
+          "count": 32
+        },
+        {
+          "name": "Spijkenisse",
+          "count": 32
+        },
+        {
+          "name": "Maarssen",
+          "count": 32
+        },
+        {
+          "name": "Roosendaal",
+          "count": 31
+        },
+        {
+          "name": "Hoorn",
+          "count": 31
+        },
+        {
+          "name": "Zevenaar",
+          "count": 30
+        },
+        {
+          "name": "Oosterhout",
+          "count": 29
+        },
+        {
+          "name": "Enkhuizen",
+          "count": 29
+        },
+        {
+          "name": "Rijssen",
+          "count": 28
+        },
+        {
+          "name": "Hoogeveen",
+          "count": 28
+        },
+        {
+          "name": "Veendam",
+          "count": 27
+        },
+        {
+          "name": "Tiel",
+          "count": 27
+        },
+        {
+          "name": "Stadskanaal",
+          "count": 26
+        },
+        {
+          "name": "Dronten",
+          "count": 26
+        },
+        {
+          "name": "Eersel",
+          "count": 25
+        },
+        {
+          "name": "Zaltbommel",
+          "count": 25
+        },
+        {
+          "name": "Nieuwegein",
+          "count": 22
+        },
+        {
+          "name": "Oud-Beijerland",
+          "count": 22
+        },
+        {
+          "name": "Den Burg",
+          "count": 22
+        },
+        {
+          "name": "Harlingen",
+          "count": 22
+        },
+        {
+          "name": "Heerhugowaard",
+          "count": 21
+        }
+      ]
+    },
+    "NO": {
+      "name": "Norway",
+      "people": [],
+      "companies": [
+        {
+          "name": "Oslo",
+          "count": 590
+        },
+        {
+          "name": "Tromsø",
+          "count": 60
+        },
+        {
+          "name": "Bergen",
+          "count": 38
+        },
+        {
+          "name": "Trondheim",
+          "count": 33
+        },
+        {
+          "name": "Kristiansand",
+          "count": 22
+        },
+        {
+          "name": "Stavanger",
+          "count": 21
+        }
+      ]
+    },
+    "NP": {
+      "name": "Nepal",
+      "people": [],
+      "companies": [
+        {
+          "name": "Kathmandu",
+          "count": 67
+        }
+      ]
+    },
+    "NZ": {
+      "name": "New Zealand",
+      "people": [],
+      "companies": [
+        {
+          "name": "Auckland",
+          "count": 438
+        },
+        {
+          "name": "Wellington",
+          "count": 115
+        },
+        {
+          "name": "Christchurch",
+          "count": 102
+        },
+        {
+          "name": "Hamilton",
+          "count": 61
+        },
+        {
+          "name": "Tauranga",
+          "count": 38
+        },
+        {
+          "name": "Dunedin",
+          "count": 32
+        },
+        {
+          "name": "Queenstown",
+          "count": 22
+        },
+        {
+          "name": "Nelson",
+          "count": 21
+        }
+      ]
+    },
+    "OM": {
+      "name": "Oman",
+      "people": [],
+      "companies": [
+        {
+          "name": "Muscat",
+          "count": 48
+        }
+      ]
+    },
+    "PA": {
+      "name": "Panama",
+      "people": [],
+      "companies": [
+        {
+          "name": "Panamá",
+          "count": 26
+        }
+      ]
+    },
+    "PE": {
+      "name": "Peru",
+      "people": [],
+      "companies": [
+        {
+          "name": "Lima",
+          "count": 52
+        }
+      ]
+    },
+    "PH": {
+      "name": "Philippines",
+      "people": [],
+      "companies": [
+        {
+          "name": "Cebu",
+          "count": 29
+        },
+        {
+          "name": "Makati",
+          "count": 24
+        }
+      ]
+    },
+    "PK": {
+      "name": "Pakistan",
+      "people": [],
+      "companies": [
+        {
+          "name": "Lahore",
+          "count": 147
+        },
+        {
+          "name": "Karachi",
+          "count": 138
+        },
+        {
+          "name": "Islamabad",
+          "count": 32
+        },
+        {
+          "name": "Faisalabad",
+          "count": 22
+        },
+        {
+          "name": "Sialkot",
+          "count": 21
+        }
+      ]
+    },
+    "PL": {
+      "name": "Poland",
+      "people": [],
+      "companies": [
+        {
+          "name": "Warszawa",
+          "count": 928
+        },
+        {
+          "name": "Kraków",
+          "count": 296
+        },
+        {
+          "name": "Poznań",
+          "count": 210
+        },
+        {
+          "name": "Katowice",
+          "count": 200
+        },
+        {
+          "name": "Wrocław",
+          "count": 177
+        },
+        {
+          "name": "Gdansk",
+          "count": 120
+        },
+        {
+          "name": "Szczecin",
+          "count": 91
+        },
+        {
+          "name": "Łódź",
+          "count": 85
+        },
+        {
+          "name": "Bielsko-Biała",
+          "count": 78
+        },
+        {
+          "name": "Gdańsk",
+          "count": 78
+        },
+        {
+          "name": "Rzeszów",
+          "count": 69
+        },
+        {
+          "name": "Lublin",
+          "count": 65
+        },
+        {
+          "name": "Białystok",
+          "count": 55
+        },
+        {
+          "name": "Częstochowa",
+          "count": 55
+        },
+        {
+          "name": "Bydgoszcz",
+          "count": 50
+        },
+        {
+          "name": "Opole",
+          "count": 49
+        },
+        {
+          "name": "Zielona Góra",
+          "count": 44
+        },
+        {
+          "name": "Nowy Sącz",
+          "count": 43
+        },
+        {
+          "name": "Gdynia",
+          "count": 41
+        },
+        {
+          "name": "Kielce",
+          "count": 40
+        },
+        {
+          "name": "Olsztyn",
+          "count": 39
+        },
+        {
+          "name": "Tarnów",
+          "count": 36
+        },
+        {
+          "name": "Radom",
+          "count": 35
+        },
+        {
+          "name": "Koszalin",
+          "count": 33
+        },
+        {
+          "name": "Toruń",
+          "count": 30
+        },
+        {
+          "name": "Gorzów Wielkopolski",
+          "count": 29
+        },
+        {
+          "name": "Piła",
+          "count": 24
+        },
+        {
+          "name": "Kalisz",
+          "count": 23
+        },
+        {
+          "name": "Skierniewice",
+          "count": 22
+        },
+        {
+          "name": "Warsaw",
+          "count": 21
         }
       ]
     },
     "PR": {
       "name": "Puerto Rico",
-      "companies": [
-        {
-          "name": "San Juan",
-          "count": 205
-        },
-        {
-          "name": "Guaynabo",
-          "count": 29
-        },
-        {
-          "name": "Caguas",
-          "count": 20
-        }
-      ],
       "people": [
         {
           "name": "San Juan",
@@ -1450,348 +6406,585 @@
           "name": "Ponce",
           "count": 27
         }
-      ]
-    },
-    "CH": {
-      "name": "Switzerland",
+      ],
       "companies": [
         {
-          "name": "Zürich",
-          "count": 110
+          "name": "San Juan",
+          "count": 237
         },
         {
-          "name": "Geneva",
-          "count": 68
+          "name": "Guaynabo",
+          "count": 34
         },
         {
-          "name": "Bern",
-          "count": 49
+          "name": "Caguas",
+          "count": 26
         },
         {
-          "name": "Lausanne",
+          "name": "Mayaguez",
+          "count": 21
+        }
+      ]
+    },
+    "PT": {
+      "name": "Portugal",
+      "people": [],
+      "companies": [
+        {
+          "name": "Lisboa",
+          "count": 444
+        },
+        {
+          "name": "Porto",
+          "count": 138
+        },
+        {
+          "name": "Braga",
+          "count": 55
+        },
+        {
+          "name": "Aveiro",
+          "count": 32
+        },
+        {
+          "name": "Faro",
+          "count": 31
+        },
+        {
+          "name": "Funchal",
+          "count": 28
+        },
+        {
+          "name": "Coimbra",
+          "count": 25
+        },
+        {
+          "name": "Viseu",
+          "count": 21
+        }
+      ]
+    },
+    "PY": {
+      "name": "Paraguay",
+      "people": [],
+      "companies": [
+        {
+          "name": "Fernando de la Mora",
+          "count": 20
+        }
+      ]
+    },
+    "QA": {
+      "name": "Qatar",
+      "people": [],
+      "companies": [
+        {
+          "name": "Doha",
+          "count": 43
+        }
+      ]
+    },
+    "RO": {
+      "name": "Romania",
+      "people": [],
+      "companies": [
+        {
+          "name": "București",
+          "count": 98
+        },
+        {
+          "name": "Bucuresti",
+          "count": 56
+        },
+        {
+          "name": "Brașov",
+          "count": 39
+        },
+        {
+          "name": "Sibiu",
           "count": 37
         },
         {
-          "name": "Basel",
-          "count": 35
+          "name": "Cluj-Napoca",
+          "count": 37
         },
         {
-          "name": "Luzern",
-          "count": 27
+          "name": "Bucharest",
+          "count": 34
         },
         {
-          "name": "Bellinzona",
+          "name": "Iași",
+          "count": 25
+        },
+        {
+          "name": "Constanta",
           "count": 23
         }
-      ],
-      "people": []
-    },
-    "NL": {
-      "name": "Netherlands",
-      "companies": [
-        {
-          "name": "Amsterdam",
-          "count": 144
-        },
-        {
-          "name": "Utrecht",
-          "count": 64
-        },
-        {
-          "name": "Rotterdam",
-          "count": 47
-        },
-        {
-          "name": "Den Haag",
-          "count": 43
-        },
-        {
-          "name": "Leiden",
-          "count": 24
-        },
-        {
-          "name": "Amersfoort",
-          "count": 21
-        }
-      ],
-      "people": [
-        {
-          "name": "Amsterdam",
-          "count": 31
-        }
       ]
     },
-    "AU": {
-      "name": "Australia",
+    "RS": {
+      "name": "Serbia",
+      "people": [],
       "companies": [
         {
-          "name": "Sydney",
-          "count": 144
+          "name": "Belgrade",
+          "count": 241
         },
         {
-          "name": "Melbourne",
-          "count": 80
+          "name": "Novi Sad",
+          "count": 59
         },
         {
-          "name": "Brisbane",
-          "count": 22
-        },
-        {
-          "name": "Adelaide",
-          "count": 21
-        }
-      ],
-      "people": [
-        {
-          "name": "Sydney",
-          "count": 25
-        }
-      ]
-    },
-    "ES": {
-      "name": "Spain",
-      "companies": [
-        {
-          "name": "Madrid",
-          "count": 234
-        },
-        {
-          "name": "Barcelona",
-          "count": 146
-        },
-        {
-          "name": "València",
-          "count": 25
-        },
-        {
-          "name": "Alicante",
-          "count": 24
-        },
-        {
-          "name": "A Coruña",
-          "count": 20
-        }
-      ],
-      "people": []
-    },
-    "IT": {
-      "name": "Italy",
-      "companies": [
-        {
-          "name": "Roma",
-          "count": 137
-        },
-        {
-          "name": "Milano",
-          "count": 108
-        },
-        {
-          "name": "Torino",
-          "count": 35
-        },
-        {
-          "name": "Firenze",
-          "count": 30
-        },
-        {
-          "name": "Bologna",
-          "count": 27
-        }
-      ],
-      "people": []
-    },
-    "BR": {
-      "name": "Brazil",
-      "companies": [
-        {
-          "name": "São Paulo",
-          "count": 283
-        },
-        {
-          "name": "Rio de Janeiro",
-          "count": 58
-        },
-        {
-          "name": "Brasília",
-          "count": 20
-        }
-      ],
-      "people": [
-        {
-          "name": "São Paulo",
-          "count": 22
+          "name": "Beograd",
+          "count": 59
         }
       ]
     },
     "RU": {
       "name": "Russia",
+      "people": [],
       "companies": [
         {
           "name": "Москва",
-          "count": 567
+          "count": 5061
         },
         {
           "name": "г. Москва",
-          "count": 477
+          "count": 4267
         },
         {
           "name": "Санкт-Петербург",
-          "count": 82
+          "count": 826
         },
         {
           "name": "г. Санкт-Петербург",
-          "count": 64
-        }
-      ],
-      "people": []
-    },
-    "BE": {
-      "name": "Belgium",
-      "companies": [
-        {
-          "name": "Bruxelles",
-          "count": 130
+          "count": 596
         },
         {
-          "name": "Antwerp",
-          "count": 30
-        }
-      ],
-      "people": [
+          "name": "Краснодар",
+          "count": 105
+        },
         {
-          "name": "Leuven",
-          "count": 28
+          "name": "Краснодарский край",
+          "count": 70
+        },
+        {
+          "name": "Екатеринбург",
+          "count": 59
+        },
+        {
+          "name": "Perm",
+          "count": 56
+        },
+        {
+          "name": "Москва, Россия",
+          "count": 49
+        },
+        {
+          "name": "Новосибирск",
+          "count": 46
+        },
+        {
+          "name": "Челябинск",
+          "count": 34
+        },
+        {
+          "name": "Казань",
+          "count": 27
+        },
+        {
+          "name": "Нижний Новгород",
+          "count": 26
+        },
+        {
+          "name": "Пермь",
+          "count": 24
+        },
+        {
+          "name": "Красноярск",
+          "count": 23
+        },
+        {
+          "name": "Ростов-на-Дону",
+          "count": 22
+        },
+        {
+          "name": "Россия, Москва",
+          "count": 20
+        }
+      ]
+    },
+    "SA": {
+      "name": "Saudi Arabia",
+      "people": [],
+      "companies": [
+        {
+          "name": "Riyadh",
+          "count": 56
+        },
+        {
+          "name": "الرياض",
+          "count": 29
+        },
+        {
+          "name": "Jeddah",
+          "count": 24
         }
       ]
     },
     "SE": {
       "name": "Sweden",
+      "people": [
+        {
+          "name": "Stockholm",
+          "count": 49
+        },
+        {
+          "name": "Norrköping",
+          "count": 29
+        }
+      ],
       "companies": [
         {
           "name": "Stockholm",
-          "count": 143
+          "count": 962
         },
         {
           "name": "Gothenburg",
-          "count": 23
-        }
-      ],
-      "people": [
-        {
-          "name": "Stockholm",
-          "count": 40
-        }
-      ]
-    },
-    "VN": {
-      "name": "Vietnam",
-      "companies": [
-        {
-          "name": "Ho Chi Minh City",
-          "count": 134
+          "count": 218
         },
         {
-          "name": "Hà Nội",
+          "name": "Malmö",
+          "count": 130
+        },
+        {
+          "name": "Uppsala",
+          "count": 82
+        },
+        {
+          "name": "Lund",
+          "count": 79
+        },
+        {
+          "name": "Västerås",
+          "count": 64
+        },
+        {
+          "name": "Göteborg",
+          "count": 62
+        },
+        {
+          "name": "Borås",
+          "count": 49
+        },
+        {
+          "name": "Linköping",
+          "count": 41
+        },
+        {
+          "name": "Umeå",
           "count": 36
         },
         {
-          "name": "Tân Bình",
-          "count": 24
-        }
-      ],
-      "people": []
-    },
-    "AE": {
-      "name": "United Arab Emirates",
-      "companies": [
-        {
-          "name": "Dubai",
-          "count": 108
-        }
-      ],
-      "people": [
-        {
-          "name": "Dubai",
-          "count": 53
-        }
-      ]
-    },
-    "AT": {
-      "name": "Austria",
-      "companies": [
-        {
-          "name": "Wien",
-          "count": 119
-        }
-      ],
-      "people": [
-        {
-          "name": "Wien",
-          "count": 181
-        }
-      ]
-    },
-    "FR": {
-      "name": "France",
-      "companies": [
-        {
-          "name": "Paris",
-          "count": 287
-        }
-      ],
-      "people": [
-        {
-          "name": "Paris",
-          "count": 23
-        }
-      ]
-    },
-    "MY": {
-      "name": "Malaysia",
-      "companies": [
-        {
-          "name": "Kuala Lumpur",
-          "count": 56
-        }
-      ],
-      "people": [
-        {
-          "name": "Kuala Lumpur",
+          "name": "Växjö",
           "count": 33
-        }
-      ]
-    },
-    "NZ": {
-      "name": "New Zealand",
-      "companies": [
+        },
         {
-          "name": "Auckland",
+          "name": "Norrköping",
+          "count": 31
+        },
+        {
+          "name": "Karlstad",
           "count": 30
         },
         {
-          "name": "Wellington",
+          "name": "Halmstad",
+          "count": 29
+        },
+        {
+          "name": "Kristianstad",
+          "count": 29
+        },
+        {
+          "name": "Varberg",
+          "count": 29
+        },
+        {
+          "name": "Luleå",
+          "count": 25
+        },
+        {
+          "name": "Helsingborg",
+          "count": 23
+        },
+        {
+          "name": "Kalmar",
+          "count": 23
+        },
+        {
+          "name": "Kungsbacka",
           "count": 22
+        },
+        {
+          "name": "Värnamo",
+          "count": 22
+        },
+        {
+          "name": "Karlskrona",
+          "count": 22
+        },
+        {
+          "name": "Skellefteå",
+          "count": 20
+        },
+        {
+          "name": "Skövde",
+          "count": 20
         }
-      ],
-      "people": []
+      ]
+    },
+    "SG": {
+      "name": "Singapore",
+      "people": [],
+      "companies": [
+        {
+          "name": "Singapore",
+          "count": 410
+        }
+      ]
+    },
+    "SI": {
+      "name": "Slovenia",
+      "people": [],
+      "companies": [
+        {
+          "name": "Ljubljana",
+          "count": 206
+        },
+        {
+          "name": "Kranj",
+          "count": 25
+        }
+      ]
+    },
+    "SK": {
+      "name": "Slovakia",
+      "people": [],
+      "companies": [
+        {
+          "name": "Bratislava",
+          "count": 259
+        },
+        {
+          "name": "Žilina",
+          "count": 39
+        },
+        {
+          "name": "Košice",
+          "count": 34
+        }
+      ]
+    },
+    "SN": {
+      "name": "Senegal",
+      "people": [],
+      "companies": [
+        {
+          "name": "Dakar",
+          "count": 35
+        }
+      ]
+    },
+    "TH": {
+      "name": "Thailand",
+      "people": [],
+      "companies": [
+        {
+          "name": "Bangkok",
+          "count": 71
+        },
+        {
+          "name": "Aranyaprathet",
+          "count": 42
+        }
+      ]
     },
     "TR": {
       "name": "Türkiye",
+      "people": [],
       "companies": [
         {
           "name": "İstanbul",
-          "count": 107
+          "count": 990
+        },
+        {
+          "name": "Istanbul",
+          "count": 990
         },
         {
           "name": "Ankara",
+          "count": 304
+        },
+        {
+          "name": "İzmir",
+          "count": 141
+        },
+        {
+          "name": "Antalya",
+          "count": 77
+        },
+        {
+          "name": "Bursa",
+          "count": 75
+        },
+        {
+          "name": "Çankaya",
+          "count": 68
+        },
+        {
+          "name": "Şişli",
+          "count": 55
+        },
+        {
+          "name": "Konya",
+          "count": 47
+        },
+        {
+          "name": "Kadıköy",
+          "count": 38
+        },
+        {
+          "name": "Merkez",
           "count": 34
+        },
+        {
+          "name": "Başakşehir",
+          "count": 29
+        },
+        {
+          "name": "Adana",
+          "count": 27
+        },
+        {
+          "name": "Yenimahalle",
+          "count": 26
+        },
+        {
+          "name": "Beşiktaş",
+          "count": 23
+        },
+        {
+          "name": "Ümraniye",
+          "count": 23
+        },
+        {
+          "name": "Pendik",
+          "count": 22
+        },
+        {
+          "name": "Muğla",
+          "count": 20
+        },
+        {
+          "name": "Maltepe",
+          "count": 20
+        },
+        {
+          "name": "Muratpaşa",
+          "count": 20
+        },
+        {
+          "name": "Ataşehir",
+          "count": 20
         }
-      ],
-      "people": []
+      ]
+    },
+    "TW": {
+      "name": "Taiwan",
+      "people": [],
+      "companies": [
+        {
+          "name": "Taipei",
+          "count": 1074
+        }
+      ]
+    },
+    "UA": {
+      "name": "Ukraine",
+      "people": [],
+      "companies": [
+        {
+          "name": "Київ",
+          "count": 260
+        },
+        {
+          "name": "Киев",
+          "count": 91
+        },
+        {
+          "name": "Львів",
+          "count": 51
+        },
+        {
+          "name": "Дніпро",
+          "count": 43
+        },
+        {
+          "name": "Харків",
+          "count": 41
+        },
+        {
+          "name": "Kyiv",
+          "count": 40
+        },
+        {
+          "name": "Odesa",
+          "count": 31
+        },
+        {
+          "name": "Харьков",
+          "count": 30
+        },
+        {
+          "name": "м. Київ",
+          "count": 25
+        },
+        {
+          "name": "Одеса",
+          "count": 24
+        },
+        {
+          "name": "Одесса",
+          "count": 23
+        },
+        {
+          "name": "Kharkiv",
+          "count": 21
+        }
+      ]
+    },
+    "UG": {
+      "name": "Uganda",
+      "people": [],
+      "companies": [
+        {
+          "name": "Kampala",
+          "count": 41
+        }
+      ]
+    },
+    "UY": {
+      "name": "Uruguay",
+      "people": [],
+      "companies": [
+        {
+          "name": "Montevideo",
+          "count": 130
+        }
+      ]
     },
     "VI": {
       "name": "U.S. Virgin Islands",
-      "companies": [],
       "people": [
         {
           "name": "St Thomas",
@@ -1801,277 +6994,187 @@
           "name": "Christiansted",
           "count": 74
         }
+      ],
+      "companies": [
+        {
+          "name": "St Thomas",
+          "count": 20
+        }
       ]
     },
-    "AR": {
-      "name": "Argentina",
+    "VN": {
+      "name": "Vietnam",
+      "people": [],
       "companies": [
         {
-          "name": "Buenos Aires",
+          "name": "Ho Chi Minh City",
+          "count": 873
+        },
+        {
+          "name": "Hanoi",
+          "count": 351
+        },
+        {
+          "name": "Hanoi City",
+          "count": 316
+        },
+        {
+          "name": "Hà Nội",
+          "count": 230
+        },
+        {
+          "name": "Quận 1",
+          "count": 128
+        },
+        {
+          "name": "Tp Hồ Chí Minh",
+          "count": 115
+        },
+        {
+          "name": "Tân Bình",
+          "count": 99
+        },
+        {
+          "name": "Bình Tân",
+          "count": 99
+        },
+        {
+          "name": "TP. Hồ Chí Minh",
           "count": 90
-        }
-      ],
-      "people": []
-    },
-    "BD": {
-      "name": "Bangladesh",
-      "companies": [
+        },
         {
-          "name": "Dhaka",
-          "count": 24
-        }
-      ],
-      "people": []
-    },
-    "BG": {
-      "name": "Bulgaria",
-      "companies": [
+          "name": "Tân Phú",
+          "count": 66
+        },
         {
-          "name": "Sofia",
-          "count": 22
-        }
-      ],
-      "people": []
-    },
-    "CL": {
-      "name": "Chile",
-      "companies": [
+          "name": "Thủ Đức",
+          "count": 64
+        },
         {
-          "name": "Santiago",
+          "name": "Đống Đa",
+          "count": 63
+        },
+        {
+          "name": "Từ Liêm",
+          "count": 51
+        },
+        {
+          "name": "Gò Vấp",
           "count": 48
-        }
-      ],
-      "people": []
-    },
-    "CN": {
-      "name": "China",
-      "companies": [
+        },
         {
-          "name": "Shenzhen",
-          "count": 42
-        }
-      ],
-      "people": []
-    },
-    "CZ": {
-      "name": "Czechia",
-      "companies": [
+          "name": "Cầu Giấy",
+          "count": 46
+        },
         {
-          "name": "Prague",
-          "count": 70
-        }
-      ],
-      "people": []
-    },
-    "FI": {
-      "name": "Finland",
-      "companies": [
+          "name": "Bình Thạnh",
+          "count": 38
+        },
         {
-          "name": "Helsinki",
-          "count": 44
-        }
-      ],
-      "people": []
-    },
-    "GR": {
-      "name": "Greece",
-      "companies": [
+          "name": "Đà Nẵng",
+          "count": 32
+        },
         {
-          "name": "Θεσσαλονίκη",
-          "count": 25
-        }
-      ],
-      "people": []
-    },
-    "HR": {
-      "name": "Croatia",
-      "companies": [
+          "name": "Phú Nhuận",
+          "count": 30
+        },
         {
-          "name": "Zagreb",
-          "count": 39
-        }
-      ],
-      "people": []
-    },
-    "HU": {
-      "name": "Hungary",
-      "companies": [
+          "name": "Quận 10",
+          "count": 29
+        },
         {
-          "name": "Budapest",
-          "count": 74
-        }
-      ],
-      "people": []
-    },
-    "IE": {
-      "name": "Ireland",
-      "companies": [
-        {
-          "name": "Dublin",
-          "count": 105
-        }
-      ],
-      "people": []
-    },
-    "IS": {
-      "name": "Iceland",
-      "companies": [
-        {
-          "name": "Reykjavík",
-          "count": 35
-        }
-      ],
-      "people": []
-    },
-    "KE": {
-      "name": "Kenya",
-      "companies": [
-        {
-          "name": "Nairobi",
-          "count": 20
-        }
-      ],
-      "people": []
-    },
-    "KR": {
-      "name": "South Korea",
-      "companies": [
-        {
-          "name": "Seoul",
-          "count": 92
-        }
-      ],
-      "people": []
-    },
-    "LV": {
-      "name": "Latvia",
-      "companies": [
-        {
-          "name": "Riga",
-          "count": 21
-        }
-      ],
-      "people": []
-    },
-    "MX": {
-      "name": "Mexico",
-      "companies": [
-        {
-          "name": "Ciudad de México",
-          "count": 82
-        }
-      ],
-      "people": []
-    },
-    "NO": {
-      "name": "Norway",
-      "companies": [
-        {
-          "name": "Oslo",
-          "count": 87
-        }
-      ],
-      "people": []
-    },
-    "PL": {
-      "name": "Poland",
-      "companies": [
-        {
-          "name": "Warszawa",
-          "count": 114
-        }
-      ],
-      "people": []
-    },
-    "PT": {
-      "name": "Portugal",
-      "companies": [
-        {
-          "name": "Lisboa",
-          "count": 72
-        }
-      ],
-      "people": []
-    },
-    "RS": {
-      "name": "Serbia",
-      "companies": [
-        {
-          "name": "Belgrade",
-          "count": 41
-        }
-      ],
-      "people": []
-    },
-    "SG": {
-      "name": "Singapore",
-      "companies": [
-        {
-          "name": "Singapore",
-          "count": 25
-        }
-      ],
-      "people": []
-    },
-    "SI": {
-      "name": "Slovenia",
-      "companies": [
-        {
-          "name": "Ljubljana",
-          "count": 20
-        }
-      ],
-      "people": []
-    },
-    "SK": {
-      "name": "Slovakia",
-      "companies": [
-        {
-          "name": "Bratislava",
-          "count": 35
-        }
-      ],
-      "people": []
-    },
-    "TW": {
-      "name": "Taiwan",
-      "companies": [
-        {
-          "name": "Taipei",
-          "count": 142
-        }
-      ],
-      "people": []
-    },
-    "UA": {
-      "name": "Ukraine",
-      "companies": [
-        {
-          "name": "Київ",
+          "name": "Quận 5",
           "count": 28
+        },
+        {
+          "name": "Quận 12",
+          "count": 28
+        },
+        {
+          "name": "Quận 3",
+          "count": 26
+        },
+        {
+          "name": "Lê Chân",
+          "count": 25
+        },
+        {
+          "name": "Thanh Xuân",
+          "count": 25
+        },
+        {
+          "name": "Da Nang",
+          "count": 24
+        },
+        {
+          "name": "Hà Đông",
+          "count": 24
+        },
+        {
+          "name": "Ba Đình",
+          "count": 20
+        },
+        {
+          "name": "Hoàn Kiếm",
+          "count": 20
+        },
+        {
+          "name": "Hai Bà Trưng",
+          "count": 20
+        },
+        {
+          "name": "Quận Bình Tân",
+          "count": 20
         }
-      ],
-      "people": []
+      ]
+    },
+    "XK": {
+      "name": "Kosovo",
+      "people": [],
+      "companies": [
+        {
+          "name": "Prishtina",
+          "count": 20
+        }
+      ]
     },
     "ZA": {
       "name": "South Africa",
+      "people": [
+        {
+          "name": "Johannesburg",
+          "count": 21
+        }
+      ],
       "companies": [
         {
           "name": "Johannesburg",
-          "count": 35
-        }
-      ],
-      "people": []
-    },
-    "ID": {
-      "name": "Indonesia",
-      "companies": [],
-      "people": [
+          "count": 236
+        },
         {
-          "name": "Denpasar",
-          "count": 23
+          "name": "Cape Town",
+          "count": 54
+        },
+        {
+          "name": "Pretoria",
+          "count": 26
+        },
+        {
+          "name": "Durban",
+          "count": 24
+        }
+      ]
+    },
+    "ZW": {
+      "name": "Zimbabwe",
+      "people": [],
+      "companies": [
+        {
+          "name": "Harare",
+          "count": 20
         }
       ]
     }
-  }
+  },
+  "generatedAt": "2026-12-25T20:50:55.431Z"
 }

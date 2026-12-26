@@ -31,7 +31,8 @@ test("category matching finds real Doott categories and ignores weak matches", (
   assert.equal(k.matchCategories("companies", ["wedding caterers", "caterer"], "India")[0].name, "Caterers- Wedding & Events");
   assert.equal(k.matchCategories("companies", ["schools", "school"], "India")[0].name, "Schools- Academic- Elementary & Secondary");
   assert.equal(k.matchCategories("companies", ["dentist"], "USA")[0].name, "Dentists");
-  assert.deepEqual(k.matchCategories("companies", ["gym", "fitness centre"], "India"), []);
+  assert.deepEqual(k.matchCategories("companies", ["spaceship hangar", "rocket launchpad"], "India"), [], "no real category, no match");
+  assert.equal(k.matchCategories("companies", ["gym", "fitness centre"], "India")[0]?.name, "Gym", "India has a Gym category since the 2026-12 counts");
   assert.equal(k.matchCity("companies", "Bangalore", "India").name, "Bengaluru");
   assert.equal(k.countryKey("United States"), "usa");
   assert.match(k.liveNumbers(), /people and .* companies/);

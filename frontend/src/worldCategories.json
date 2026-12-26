@@ -1,270 +1,938 @@
 {
-  "generatedAt": "2026-11-17T10:55:35.948Z",
   "countries": {
-    "CA": {
-      "name": "Canada",
+    "AD": {
+      "name": "Andorra",
+      "people": [],
       "companies": [
         {
-          "name": "Business Services",
-          "count": 3069
-        },
+          "name": "ecommerce",
+          "count": 7
+        }
+      ]
+    },
+    "AE": {
+      "name": "United Arab Emirates",
+      "people": [
         {
-          "name": "Manufacturing",
-          "count": 1273
-        },
+          "name": "Training Solutions Specialist",
+          "count": 6
+        }
+      ],
+      "companies": [
         {
-          "name": "Software & Internet",
-          "count": 729
-        },
-        {
-          "name": "Financial Services",
-          "count": 688
-        },
-        {
-          "name": "Computers & Electronics",
-          "count": 661
-        },
-        {
-          "name": "Real Estate & Construction",
-          "count": 594
-        },
-        {
-          "name": "Consumer Services",
-          "count": 529
-        },
-        {
-          "name": "Healthcare",
-          "count": 522
-        },
-        {
-          "name": "Retail",
-          "count": 520
-        },
-        {
-          "name": "Media & Entertainment",
-          "count": 476
-        },
-        {
-          "name": "Energy & Utilities",
-          "count": 467
-        },
-        {
-          "name": "Travel, Recreation, and Leisure",
-          "count": 460
-        },
-        {
-          "name": "Education",
-          "count": 403
-        },
-        {
-          "name": "Non-Profit",
-          "count": 329
-        },
-        {
-          "name": "Agriculture & Mining",
-          "count": 281
-        },
-        {
-          "name": "Telecommunications",
-          "count": 275
-        },
-        {
-          "name": "Government",
-          "count": 239
+          "name": "ecommerce",
+          "count": 635
         },
         {
           "name": "technology",
-          "count": 225
+          "count": 489
+        },
+        {
+          "name": "agency",
+          "count": 187
+        },
+        {
+          "name": "finance",
+          "count": 154
+        },
+        {
+          "name": "education",
+          "count": 121
+        },
+        {
+          "name": "healthcare",
+          "count": 119
+        },
+        {
+          "name": "real_estate",
+          "count": 116
+        },
+        {
+          "name": "legal",
+          "count": 58
+        }
+      ]
+    },
+    "AF": {
+      "name": "Afghanistan",
+      "people": [],
+      "companies": [
+        {
+          "name": "technology",
+          "count": 10
         },
         {
           "name": "ecommerce",
-          "count": 219
+          "count": 6
         },
         {
-          "name": "Transportation & Storage",
-          "count": 202
+          "name": "education",
+          "count": 5
+        }
+      ]
+    },
+    "AG": {
+      "name": "Antigua & Barbuda",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 5
+        }
+      ]
+    },
+    "AL": {
+      "name": "Albania",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 33
+        },
+        {
+          "name": "technology",
+          "count": 18
+        },
+        {
+          "name": "agency",
+          "count": 12
+        },
+        {
+          "name": "healthcare",
+          "count": 7
+        },
+        {
+          "name": "education",
+          "count": 6
+        }
+      ]
+    },
+    "AM": {
+      "name": "Armenia",
+      "people": [],
+      "companies": [
+        {
+          "name": "technology",
+          "count": 21
+        },
+        {
+          "name": "ecommerce",
+          "count": 19
+        },
+        {
+          "name": "agency",
+          "count": 9
+        },
+        {
+          "name": "education",
+          "count": 7
+        }
+      ]
+    },
+    "AO": {
+      "name": "Angola",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 8
+        }
+      ]
+    },
+    "AR": {
+      "name": "Argentina",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 173
+        },
+        {
+          "name": "technology",
+          "count": 92
+        },
+        {
+          "name": "agency",
+          "count": 16
+        },
+        {
+          "name": "education",
+          "count": 12
+        },
+        {
+          "name": "real_estate",
+          "count": 6
+        },
+        {
+          "name": "healthcare",
+          "count": 6
+        },
+        {
+          "name": "finance",
+          "count": 5
+        },
+        {
+          "name": "legal",
+          "count": 5
+        }
+      ]
+    },
+    "AT": {
+      "name": "Austria",
+      "people": [
+        {
+          "name": "Geschäftsführer",
+          "count": 33
+        },
+        {
+          "name": "Junior Researcher",
+          "count": 11
+        },
+        {
+          "name": "Art Director",
+          "count": 10
+        },
+        {
+          "name": "Managing Director",
+          "count": 10
+        },
+        {
+          "name": "Researcher",
+          "count": 10
+        },
+        {
+          "name": "Project Manager",
+          "count": 9
+        },
+        {
+          "name": "Ad Operations Manager",
+          "count": 6
+        },
+        {
+          "name": "Data Scientist",
+          "count": 6
+        },
+        {
+          "name": "Department Head",
+          "count": 6
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 811
+        },
+        {
+          "name": "technology",
+          "count": 465
+        },
+        {
+          "name": "agency",
+          "count": 166
+        },
+        {
+          "name": "education",
+          "count": 122
+        },
+        {
+          "name": "finance",
+          "count": 33
+        },
+        {
+          "name": "healthcare",
+          "count": 28
+        },
+        {
+          "name": "legal",
+          "count": 16
+        },
+        {
+          "name": "real_estate",
+          "count": 11
+        }
+      ]
+    },
+    "AU": {
+      "name": "Australia",
+      "people": [
+        {
+          "name": "Casualty Manager",
+          "count": 40
+        },
+        {
+          "name": "Director",
+          "count": 35
+        },
+        {
+          "name": "Mortgage Broker",
+          "count": 33
+        },
+        {
+          "name": "Business Development Manager",
+          "count": 31
+        },
+        {
+          "name": "Financial Lines Manager",
+          "count": 30
+        },
+        {
+          "name": "Owner",
+          "count": 28
+        },
+        {
+          "name": "President",
+          "count": 28
+        },
+        {
+          "name": "Managing Director",
+          "count": 25
+        },
+        {
+          "name": "Property Manager",
+          "count": 25
+        },
+        {
+          "name": "Global Client Executive, Major Accounts Division, A&NZ",
+          "count": 20
+        },
+        {
+          "name": "Secretary",
+          "count": 17
+        },
+        {
+          "name": "Business Development Consultant",
+          "count": 14
+        },
+        {
+          "name": "Licensed Real Estate Agent",
+          "count": 13
+        },
+        {
+          "name": "Sales Associate",
+          "count": 12
+        },
+        {
+          "name": "Treasurer",
+          "count": 12
+        },
+        {
+          "name": "Vice President",
+          "count": 11
+        },
+        {
+          "name": "Aviation Practice Leader",
+          "count": 10
+        },
+        {
+          "name": "Business Pack Team Leader",
+          "count": 10
+        },
+        {
+          "name": "Cyber & Tech Practice Leader",
+          "count": 10
+        },
+        {
+          "name": "Cyber & Tech, Practice Leader",
+          "count": 10
+        },
+        {
+          "name": "Deputy Cyber & Tech Segment Leader, Major Accounts",
+          "count": 10
+        },
+        {
+          "name": "Deputy Property Manager",
+          "count": 10
+        },
+        {
+          "name": "Deputy Segment Leader Casualty",
+          "count": 10
+        },
+        {
+          "name": "Deputy Segment Leader, Financial Lines MAD",
+          "count": 10
+        },
+        {
+          "name": "Dickson Yeung, Fine Art & Specie Manager, A&NZ",
+          "count": 10
+        },
+        {
+          "name": "Financial Lines Manager, Southern Region",
+          "count": 10
+        },
+        {
+          "name": "Financial Lines Team Leader, Small Commercial",
+          "count": 10
+        },
+        {
+          "name": "Global Client Executive/Business Development Leader, Major Accounts Division",
+          "count": 10
+        },
+        {
+          "name": "Global Services Manager, A&NZ",
+          "count": 10
+        },
+        {
+          "name": "Head of Major Accounts A&NZ",
+          "count": 10
+        },
+        {
+          "name": "Major Accounts Property Segment Leader",
+          "count": 10
+        },
+        {
+          "name": "Marine Manager, A&NZ",
+          "count": 10
+        },
+        {
+          "name": "Marine Manager, NSW & ACT",
+          "count": 10
+        },
+        {
+          "name": "National Cargo Programs Manager",
+          "count": 10
+        },
+        {
+          "name": "PI Practice Leader, Southern Region",
+          "count": 10
+        },
+        {
+          "name": "Chief Executive Officer",
+          "count": 9
+        },
+        {
+          "name": "General Manager",
+          "count": 9
+        },
+        {
+          "name": "Sales Executive",
+          "count": 8
+        },
+        {
+          "name": "Chief Executive Officer & Managing Director of the Company at",
+          "count": 8
+        },
+        {
+          "name": "Executive Coach",
+          "count": 8
+        },
+        {
+          "name": "Partner",
+          "count": 8
+        },
+        {
+          "name": "Business Owner",
+          "count": 7
+        },
+        {
+          "name": "Senior Portfolio Manager",
+          "count": 7
+        },
+        {
+          "name": "Operations Manager",
+          "count": 6
+        },
+        {
+          "name": "Editor",
+          "count": 6
+        },
+        {
+          "name": "Executive Assistant",
+          "count": 6
+        },
+        {
+          "name": "Principal",
+          "count": 6
+        },
+        {
+          "name": "Regional Manager",
+          "count": 6
+        },
+        {
+          "name": "Manager",
+          "count": 5
+        },
+        {
+          "name": "Finance Specialist",
+          "count": 5
+        },
+        {
+          "name": "Member Services Officer",
+          "count": 5
+        },
+        {
+          "name": "Partner | Sydney",
+          "count": 5
+        },
+        {
+          "name": "Project Manager",
+          "count": 5
+        },
+        {
+          "name": "Regional Development Officer",
+          "count": 5
+        },
+        {
+          "name": "Senior Mortgage Broker",
+          "count": 5
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 1996
+        },
+        {
+          "name": "technology",
+          "count": 866
+        },
+        {
+          "name": "education",
+          "count": 692
+        },
+        {
+          "name": "agency",
+          "count": 602
+        },
+        {
+          "name": "healthcare",
+          "count": 370
+        },
+        {
+          "name": "real_estate",
+          "count": 348
+        },
+        {
+          "name": "finance",
+          "count": 169
+        },
+        {
+          "name": "legal",
+          "count": 146
+        },
+        {
+          "name": "Financial Services",
+          "count": 109
+        },
+        {
+          "name": "Renewables & Environment",
+          "count": 24
+        },
+        {
+          "name": "Marketing And Advertising",
+          "count": 21
+        },
+        {
+          "name": "Professional Training & Coaching",
+          "count": 21
+        },
+        {
+          "name": "Banking",
+          "count": 12
+        },
+        {
+          "name": "Hospitality",
+          "count": 11
+        },
+        {
+          "name": "Health, Wellness And Fitness",
+          "count": 8
+        },
+        {
+          "name": "Internet",
+          "count": 6
+        },
+        {
+          "name": "Law Practice",
+          "count": 6
         },
         {
           "name": "Restaurants",
-          "count": 190
+          "count": 5
         },
         {
-          "name": "Wholesale & Distribution",
-          "count": 156
+          "name": "Information Technology And Services",
+          "count": 5
+        }
+      ]
+    },
+    "AW": {
+      "name": "Aruba",
+      "people": [
+        {
+          "name": "Real Estate Agent",
+          "count": 12
         },
         {
-          "name": "Real Estate",
+          "name": "Sales Associate",
+          "count": 9
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 9
+        }
+      ]
+    },
+    "AZ": {
+      "name": "Azerbaijan",
+      "people": [],
+      "companies": [
+        {
+          "name": "technology",
+          "count": 20
+        },
+        {
+          "name": "ecommerce",
+          "count": 12
+        }
+      ]
+    },
+    "BA": {
+      "name": "Bosnia & Herzegovina",
+      "people": [
+        {
+          "name": "Office Manager",
+          "count": 5
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 51
+        },
+        {
+          "name": "technology",
+          "count": 22
+        },
+        {
+          "name": "agency",
+          "count": 15
+        }
+      ]
+    },
+    "BB": {
+      "name": "Barbados",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 13
+        },
+        {
+          "name": "education",
+          "count": 6
+        }
+      ]
+    },
+    "BD": {
+      "name": "Bangladesh",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 215
+        },
+        {
+          "name": "technology",
+          "count": 202
+        },
+        {
+          "name": "education",
+          "count": 69
+        },
+        {
+          "name": "agency",
+          "count": 34
+        },
+        {
+          "name": "healthcare",
+          "count": 23
+        },
+        {
+          "name": "finance",
+          "count": 14
+        },
+        {
+          "name": "real_estate",
+          "count": 11
+        },
+        {
+          "name": "legal",
+          "count": 5
+        }
+      ]
+    },
+    "BE": {
+      "name": "Belgium",
+      "people": [
+        {
+          "name": "Researcher",
+          "count": 27
+        },
+        {
+          "name": "Area Sales Manager",
+          "count": 11
+        },
+        {
+          "name": "CEO",
+          "count": 10
+        },
+        {
+          "name": "Sales engineer",
+          "count": 7
+        },
+        {
+          "name": "Partner",
+          "count": 5
+        },
+        {
+          "name": "Travel Designer",
+          "count": 5
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 673
+        },
+        {
+          "name": "technology",
+          "count": 364
+        },
+        {
+          "name": "agency",
+          "count": 169
+        },
+        {
+          "name": "education",
+          "count": 90
+        },
+        {
+          "name": "healthcare",
+          "count": 54
+        },
+        {
+          "name": "legal",
+          "count": 22
+        },
+        {
+          "name": "real_estate",
+          "count": 17
+        },
+        {
+          "name": "finance",
+          "count": 17
+        }
+      ]
+    },
+    "BG": {
+      "name": "Bulgaria",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
           "count": 129
         },
         {
-          "name": "Construction",
-          "count": 91
+          "name": "technology",
+          "count": 82
+        },
+        {
+          "name": "agency",
+          "count": 22
+        },
+        {
+          "name": "education",
+          "count": 8
+        },
+        {
+          "name": "healthcare",
+          "count": 5
+        },
+        {
+          "name": "finance",
+          "count": 5
+        },
+        {
+          "name": "real_estate",
+          "count": 5
+        }
+      ]
+    },
+    "BH": {
+      "name": "Bahrain",
+      "people": [
+        {
+          "name": "Assistant Broker",
+          "count": 11
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 22
+        },
+        {
+          "name": "technology",
+          "count": 13
+        },
+        {
+          "name": "education",
+          "count": 7
+        }
+      ]
+    },
+    "BM": {
+      "name": "Bermuda",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 12
+        },
+        {
+          "name": "legal",
+          "count": 5
+        },
+        {
+          "name": "education",
+          "count": 5
+        }
+      ]
+    },
+    "BO": {
+      "name": "Bolivia",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 16
+        },
+        {
+          "name": "technology",
+          "count": 13
+        }
+      ]
+    },
+    "BR": {
+      "name": "Brazil",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 366
+        },
+        {
+          "name": "technology",
+          "count": 336
         },
         {
           "name": "agency",
           "count": 52
         },
         {
-          "name": "Food & Beverage",
-          "count": 46
+          "name": "healthcare",
+          "count": 36
         },
         {
-          "name": "Services (Miscellaneous)",
-          "count": 41
+          "name": "legal",
+          "count": 20
         },
         {
-          "name": "Health, Wellness And Fitness",
-          "count": 41
-        },
-        {
-          "name": "Marketing And Advertising",
-          "count": 37
-        },
-        {
-          "name": "Travel & Accommodation",
-          "count": 35
-        },
-        {
-          "name": "Banking",
-          "count": 28
-        },
-        {
-          "name": "Law Practice",
-          "count": 27
-        },
-        {
-          "name": "Computer Software",
-          "count": 22
-        },
-        {
-          "name": "Flower shops",
+          "name": "education",
           "count": 17
-        },
-        {
-          "name": "Staffing And Recruiting",
-          "count": 15
-        },
-        {
-          "name": "Information Technology And Services",
-          "count": 13
         },
         {
           "name": "finance",
           "count": 13
-        },
+        }
+      ]
+    },
+    "BS": {
+      "name": "Bahamas",
+      "people": [],
+      "companies": [
         {
-          "name": "legal",
-          "count": 13
-        },
-        {
-          "name": "Insurance",
-          "count": 12
-        },
-        {
-          "name": "Retail & Wholesale",
-          "count": 11
-        },
-        {
-          "name": "Internet",
-          "count": 10
+          "name": "ecommerce",
+          "count": 20
         },
         {
           "name": "real_estate",
-          "count": 10
+          "count": 11
         },
         {
-          "name": "Design",
-          "count": 9
-        },
-        {
-          "name": "Property management",
-          "count": 9
-        },
-        {
-          "name": "Food Production",
-          "count": 8
-        },
-        {
-          "name": "Cafes",
-          "count": 8
-        },
-        {
-          "name": "Automotive",
+          "name": "agency",
           "count": 7
         },
         {
-          "name": "Chiropractors",
-          "count": 7
-        },
-        {
-          "name": "Professional Training & Coaching",
-          "count": 7
-        },
-        {
-          "name": "Consumer Goods",
-          "count": 6
-        },
-        {
-          "name": "Education Management",
-          "count": 6
-        },
-        {
-          "name": "Entertainment",
-          "count": 6
-        },
-        {
-          "name": "Hardware stores",
-          "count": 6
-        },
-        {
-          "name": "Transportation/Trucking/Railroad",
-          "count": 6
-        },
-        {
-          "name": "Martial arts schools",
-          "count": 5
-        },
-        {
-          "name": "Oil & Energy",
-          "count": 5
-        },
-        {
-          "name": "Event Planners",
-          "count": 5
-        },
-        {
-          "name": "Facilities Services",
-          "count": 5
-        },
-        {
-          "name": "Government Administration",
-          "count": 5
-        },
-        {
-          "name": "Hospitality",
-          "count": 5
-        },
-        {
-          "name": "Photography",
-          "count": 5
-        },
-        {
-          "name": "Plumbers",
+          "name": "healthcare",
           "count": 5
         }
-      ],
+      ]
+    },
+    "BT": {
+      "name": "Bhutan",
+      "people": [],
+      "companies": [
+        {
+          "name": "technology",
+          "count": 5
+        }
+      ]
+    },
+    "BW": {
+      "name": "Botswana",
+      "people": [],
+      "companies": [
+        {
+          "name": "technology",
+          "count": 5
+        },
+        {
+          "name": "ecommerce",
+          "count": 5
+        }
+      ]
+    },
+    "BY": {
+      "name": "Belarus",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 43
+        },
+        {
+          "name": "technology",
+          "count": 7
+        }
+      ]
+    },
+    "BZ": {
+      "name": "Belize",
+      "people": [],
+      "companies": [
+        {
+          "name": "real_estate",
+          "count": 7
+        }
+      ]
+    },
+    "CA": {
+      "name": "Canada",
       "people": [
         {
           "name": "Owner",
-          "count": 21088
+          "count": 21089
         },
         {
           "name": "President",
-          "count": 19959
+          "count": 19972
         },
         {
           "name": "Marketing Manager",
-          "count": 6897
+          "count": 6901
         },
         {
           "name": "Chief Executive Officer",
@@ -272,11 +940,11 @@
         },
         {
           "name": "Marketing Director",
-          "count": 3191
+          "count": 3192
         },
         {
           "name": "Chief Operating Officer",
-          "count": 3119
+          "count": 3120
         },
         {
           "name": "Marketing Executive",
@@ -292,7 +960,7 @@
         },
         {
           "name": "Operations Manager",
-          "count": 1565
+          "count": 1568
         },
         {
           "name": "Marketing Coordinator",
@@ -332,7 +1000,7 @@
         },
         {
           "name": "Director - Marketing",
-          "count": 737
+          "count": 738
         },
         {
           "name": "Vice President Operations",
@@ -352,7 +1020,7 @@
         },
         {
           "name": "President & Chief Executive Officer",
-          "count": 520
+          "count": 521
         },
         {
           "name": "Vice President of Sales and Marketing",
@@ -364,7 +1032,7 @@
         },
         {
           "name": "Marketing Specialist",
-          "count": 449
+          "count": 450
         },
         {
           "name": "Marketing Assistant",
@@ -591,11 +1259,11 @@
           "count": 100
         },
         {
-          "name": "Senior Vice President of Marketing",
-          "count": 95
+          "name": "Sales and Marketing Coordinator",
+          "count": 98
         },
         {
-          "name": "Sales and Marketing Coordinator",
+          "name": "Senior Vice President of Marketing",
           "count": 95
         },
         {
@@ -687,7 +1355,15 @@
           "count": 73
         },
         {
+          "name": "COO",
+          "count": 71
+        },
+        {
           "name": "Regional Marketing Manager",
+          "count": 71
+        },
+        {
+          "name": "President & CEO",
           "count": 71
         },
         {
@@ -695,16 +1371,8 @@
           "count": 70
         },
         {
-          "name": "President & CEO",
-          "count": 70
-        },
-        {
           "name": "Vice President Sales, Marketing",
           "count": 70
-        },
-        {
-          "name": "COO",
-          "count": 69
         },
         {
           "name": "Marketing Services Manager",
@@ -734,46 +1402,2025 @@
           "name": "Vice President Marketing and Business Development",
           "count": 63
         }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 3182
+        },
+        {
+          "name": "Business Services",
+          "count": 3069
+        },
+        {
+          "name": "technology",
+          "count": 1520
+        },
+        {
+          "name": "healthcare",
+          "count": 1458
+        },
+        {
+          "name": "education",
+          "count": 1365
+        },
+        {
+          "name": "Manufacturing",
+          "count": 1273
+        },
+        {
+          "name": "agency",
+          "count": 1062
+        },
+        {
+          "name": "real_estate",
+          "count": 751
+        },
+        {
+          "name": "Software & Internet",
+          "count": 729
+        },
+        {
+          "name": "Financial Services",
+          "count": 688
+        },
+        {
+          "name": "Computers & Electronics",
+          "count": 661
+        },
+        {
+          "name": "Real Estate & Construction",
+          "count": 594
+        },
+        {
+          "name": "Consumer Services",
+          "count": 529
+        },
+        {
+          "name": "Retail",
+          "count": 520
+        },
+        {
+          "name": "Media & Entertainment",
+          "count": 476
+        },
+        {
+          "name": "Energy & Utilities",
+          "count": 467
+        },
+        {
+          "name": "Travel, Recreation, and Leisure",
+          "count": 460
+        },
+        {
+          "name": "Non-Profit",
+          "count": 329
+        },
+        {
+          "name": "Agriculture & Mining",
+          "count": 281
+        },
+        {
+          "name": "Telecommunications",
+          "count": 275
+        },
+        {
+          "name": "Government",
+          "count": 239
+        },
+        {
+          "name": "finance",
+          "count": 224
+        },
+        {
+          "name": "legal",
+          "count": 210
+        },
+        {
+          "name": "Transportation & Storage",
+          "count": 202
+        },
+        {
+          "name": "Restaurants",
+          "count": 190
+        },
+        {
+          "name": "Wholesale & Distribution",
+          "count": 156
+        },
+        {
+          "name": "Real Estate",
+          "count": 129
+        },
+        {
+          "name": "Construction",
+          "count": 91
+        },
+        {
+          "name": "Food & Beverage",
+          "count": 46
+        },
+        {
+          "name": "Services (Miscellaneous)",
+          "count": 41
+        },
+        {
+          "name": "Health, Wellness And Fitness",
+          "count": 41
+        },
+        {
+          "name": "Marketing And Advertising",
+          "count": 37
+        },
+        {
+          "name": "Travel & Accommodation",
+          "count": 35
+        },
+        {
+          "name": "Banking",
+          "count": 28
+        },
+        {
+          "name": "Law Practice",
+          "count": 27
+        },
+        {
+          "name": "Computer Software",
+          "count": 22
+        },
+        {
+          "name": "Flower shops",
+          "count": 17
+        },
+        {
+          "name": "Staffing And Recruiting",
+          "count": 15
+        },
+        {
+          "name": "Information Technology And Services",
+          "count": 13
+        },
+        {
+          "name": "Insurance",
+          "count": 12
+        },
+        {
+          "name": "Retail & Wholesale",
+          "count": 11
+        },
+        {
+          "name": "Internet",
+          "count": 10
+        },
+        {
+          "name": "Design",
+          "count": 9
+        },
+        {
+          "name": "Property management",
+          "count": 9
+        },
+        {
+          "name": "Food Production",
+          "count": 8
+        },
+        {
+          "name": "Cafes",
+          "count": 8
+        },
+        {
+          "name": "Automotive",
+          "count": 7
+        },
+        {
+          "name": "Professional Training & Coaching",
+          "count": 7
+        },
+        {
+          "name": "Chiropractors",
+          "count": 7
+        },
+        {
+          "name": "Education Management",
+          "count": 6
+        },
+        {
+          "name": "Consumer Goods",
+          "count": 6
+        },
+        {
+          "name": "Entertainment",
+          "count": 6
+        },
+        {
+          "name": "Transportation/Trucking/Railroad",
+          "count": 6
+        },
+        {
+          "name": "Hardware stores",
+          "count": 6
+        },
+        {
+          "name": "Oil & Energy",
+          "count": 5
+        },
+        {
+          "name": "Martial arts schools",
+          "count": 5
+        },
+        {
+          "name": "Hospitality",
+          "count": 5
+        },
+        {
+          "name": "Government Administration",
+          "count": 5
+        },
+        {
+          "name": "Photography",
+          "count": 5
+        },
+        {
+          "name": "Facilities Services",
+          "count": 5
+        },
+        {
+          "name": "Event Planners",
+          "count": 5
+        },
+        {
+          "name": "Plumbers",
+          "count": 5
+        }
+      ]
+    },
+    "CD": {
+      "name": "Congo - Kinshasa",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 11
+        },
+        {
+          "name": "technology",
+          "count": 5
+        }
+      ]
+    },
+    "CH": {
+      "name": "Switzerland",
+      "people": [
+        {
+          "name": "Senior researcher",
+          "count": 32
+        },
+        {
+          "name": "CEO",
+          "count": 23
+        },
+        {
+          "name": "Geschäftsführer",
+          "count": 20
+        },
+        {
+          "name": "Partner",
+          "count": 19
+        },
+        {
+          "name": "Project Manager",
+          "count": 14
+        },
+        {
+          "name": "Area Sales Manager",
+          "count": 12
+        },
+        {
+          "name": "System Engineer",
+          "count": 12
+        },
+        {
+          "name": "Directeur",
+          "count": 10
+        },
+        {
+          "name": "Software Developer",
+          "count": 10
+        },
+        {
+          "name": "Sales Service Manager (Lifecycle Manager)",
+          "count": 9
+        },
+        {
+          "name": "Trainer",
+          "count": 9
+        },
+        {
+          "name": "Agent Pastoral",
+          "count": 7
+        },
+        {
+          "name": "Job­coach",
+          "count": 6
+        },
+        {
+          "name": "Junior System Engineer",
+          "count": 6
+        },
+        {
+          "name": "Managing Director",
+          "count": 6
+        },
+        {
+          "name": "Service & Operations Engineer",
+          "count": 6
+        },
+        {
+          "name": "Key Account Manager",
+          "count": 5
+        },
+        {
+          "name": "Team Leader",
+          "count": 5
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 1090
+        },
+        {
+          "name": "technology",
+          "count": 725
+        },
+        {
+          "name": "agency",
+          "count": 308
+        },
+        {
+          "name": "education",
+          "count": 194
+        },
+        {
+          "name": "healthcare",
+          "count": 84
+        },
+        {
+          "name": "finance",
+          "count": 49
+        },
+        {
+          "name": "real_estate",
+          "count": 37
+        },
+        {
+          "name": "legal",
+          "count": 27
+        }
+      ]
+    },
+    "CI": {
+      "name": "Côte d’Ivoire",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 12
+        },
+        {
+          "name": "agency",
+          "count": 5
+        }
+      ]
+    },
+    "CL": {
+      "name": "Chile",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 314
+        },
+        {
+          "name": "technology",
+          "count": 101
+        },
+        {
+          "name": "legal",
+          "count": 16
+        },
+        {
+          "name": "agency",
+          "count": 12
+        },
+        {
+          "name": "real_estate",
+          "count": 5
+        }
+      ]
+    },
+    "CM": {
+      "name": "Cameroon",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 18
+        },
+        {
+          "name": "technology",
+          "count": 15
+        },
+        {
+          "name": "education",
+          "count": 9
+        }
+      ]
+    },
+    "CN": {
+      "name": "China",
+      "people": [
+        {
+          "name": "Sales Manager",
+          "count": 19
+        },
+        {
+          "name": "Associate Product Manager",
+          "count": 13
+        },
+        {
+          "name": "General Manager",
+          "count": 11
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 542
+        },
+        {
+          "name": "Motor scooter dealer",
+          "count": 349
+        },
+        {
+          "name": "technology",
+          "count": 303
+        },
+        {
+          "name": "Electric vehicle charging station",
+          "count": 248
+        },
+        {
+          "name": "healthcare",
+          "count": 111
+        },
+        {
+          "name": "finance",
+          "count": 65
+        },
+        {
+          "name": "Manufacturer",
+          "count": 41
+        },
+        {
+          "name": "education",
+          "count": 39
+        },
+        {
+          "name": "agency",
+          "count": 37
+        },
+        {
+          "name": "Corporate office",
+          "count": 33
+        },
+        {
+          "name": "Company",
+          "count": 33
+        },
+        {
+          "name": "Bicycle Shop",
+          "count": 31
+        },
+        {
+          "name": "Machining manufacturer",
+          "count": 16
+        },
+        {
+          "name": "Auto Accessories Store",
+          "count": 15
+        },
+        {
+          "name": "Car dealer",
+          "count": 12
+        },
+        {
+          "name": "Auto parts store",
+          "count": 12
+        },
+        {
+          "name": "Store",
+          "count": 10
+        },
+        {
+          "name": "Car Dealers",
+          "count": 10
+        },
+        {
+          "name": "legal",
+          "count": 10
+        },
+        {
+          "name": "Vehicle dealers",
+          "count": 9
+        },
+        {
+          "name": "Two Wheeler Dealer",
+          "count": 8
+        },
+        {
+          "name": "real_estate",
+          "count": 5
+        },
+        {
+          "name": "Car repair and maintenance service",
+          "count": 5
+        },
+        {
+          "name": "Lighting store",
+          "count": 5
+        }
+      ]
+    },
+    "CO": {
+      "name": "Colombia",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 278
+        },
+        {
+          "name": "technology",
+          "count": 103
+        },
+        {
+          "name": "agency",
+          "count": 21
+        },
+        {
+          "name": "legal",
+          "count": 12
+        },
+        {
+          "name": "healthcare",
+          "count": 8
+        },
+        {
+          "name": "finance",
+          "count": 6
+        }
+      ]
+    },
+    "CR": {
+      "name": "Costa Rica",
+      "people": [
+        {
+          "name": "REAL ESTATE CONSULTANT",
+          "count": 5
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 64
+        },
+        {
+          "name": "technology",
+          "count": 24
+        },
+        {
+          "name": "agency",
+          "count": 13
+        },
+        {
+          "name": "real_estate",
+          "count": 12
+        },
+        {
+          "name": "education",
+          "count": 5
+        }
+      ]
+    },
+    "CW": {
+      "name": "Curaçao",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 8
+        }
+      ]
+    },
+    "CY": {
+      "name": "Cyprus",
+      "people": [
+        {
+          "name": "Global PR Lead",
+          "count": 7
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 72
+        },
+        {
+          "name": "technology",
+          "count": 61
+        },
+        {
+          "name": "finance",
+          "count": 40
+        },
+        {
+          "name": "agency",
+          "count": 38
+        },
+        {
+          "name": "education",
+          "count": 20
+        },
+        {
+          "name": "real_estate",
+          "count": 18
+        },
+        {
+          "name": "legal",
+          "count": 10
+        },
+        {
+          "name": "healthcare",
+          "count": 6
+        }
+      ]
+    },
+    "CZ": {
+      "name": "Czechia",
+      "people": [
+        {
+          "name": "Project Manager",
+          "count": 21
+        },
+        {
+          "name": "Managing Director",
+          "count": 15
+        },
+        {
+          "name": "CEO",
+          "count": 13
+        },
+        {
+          "name": "Sales Manager",
+          "count": 10
+        },
+        {
+          "name": "Lead Designer",
+          "count": 6
+        },
+        {
+          "name": "Logistics Coordinator",
+          "count": 6
+        },
+        {
+          "name": "Sales Assistant",
+          "count": 6
+        },
+        {
+          "name": "Sales Director",
+          "count": 5
+        }
+      ],
+      "companies": [
+        {
+          "name": "technology",
+          "count": 337
+        },
+        {
+          "name": "ecommerce",
+          "count": 332
+        },
+        {
+          "name": "agency",
+          "count": 135
+        },
+        {
+          "name": "education",
+          "count": 31
+        },
+        {
+          "name": "finance",
+          "count": 22
+        },
+        {
+          "name": "healthcare",
+          "count": 22
+        },
+        {
+          "name": "real_estate",
+          "count": 10
+        },
+        {
+          "name": "legal",
+          "count": 9
+        }
+      ]
+    },
+    "DE": {
+      "name": "Germany",
+      "people": [
+        {
+          "name": "Geschäftsführer",
+          "count": 104
+        },
+        {
+          "name": "Key Account Manager",
+          "count": 50
+        },
+        {
+          "name": "Sales Manager",
+          "count": 39
+        },
+        {
+          "name": "Project Manager",
+          "count": 33
+        },
+        {
+          "name": "Trainer",
+          "count": 32
+        },
+        {
+          "name": "Managing Director",
+          "count": 29
+        },
+        {
+          "name": "Geschäftsführerin",
+          "count": 26
+        },
+        {
+          "name": "Head of Sales",
+          "count": 13
+        },
+        {
+          "name": "Area Sales Manager",
+          "count": 12
+        },
+        {
+          "name": "Business Development Manager",
+          "count": 12
+        },
+        {
+          "name": "Director Brand & Communications",
+          "count": 12
+        },
+        {
+          "name": "Regional Sales Manager",
+          "count": 11
+        },
+        {
+          "name": "Senior Sales Manager",
+          "count": 11
+        },
+        {
+          "name": "Account Manager",
+          "count": 10
+        },
+        {
+          "name": "Team lead",
+          "count": 10
+        },
+        {
+          "name": "Sales Service Manager (Lifecycle Manager)",
+          "count": 9
+        },
+        {
+          "name": "CEO",
+          "count": 8
+        },
+        {
+          "name": "International Sales Manager",
+          "count": 8
+        },
+        {
+          "name": "Sales Coordinator Renewable Energies",
+          "count": 8
+        },
+        {
+          "name": "Senior Project Manager",
+          "count": 8
+        },
+        {
+          "name": "General Manager",
+          "count": 7
+        },
+        {
+          "name": "IT Administrator",
+          "count": 7
+        },
+        {
+          "name": "Director",
+          "count": 6
+        },
+        {
+          "name": "Director, Arizona Trade and Investment Office - Europe (Frankfurt",
+          "count": 6
+        },
+        {
+          "name": "Dispatch Manager",
+          "count": 6
+        },
+        {
+          "name": "Head of Department",
+          "count": 6
+        },
+        {
+          "name": "Head of Recruiting",
+          "count": 6
+        },
+        {
+          "name": "Project Consultant",
+          "count": 6
+        },
+        {
+          "name": "Quality Control Manager",
+          "count": 6
+        },
+        {
+          "name": "Senior Manager Pharma Service",
+          "count": 6
+        },
+        {
+          "name": "Senior Project Consultant",
+          "count": 6
+        },
+        {
+          "name": "Vice President PR & Communication",
+          "count": 6
+        },
+        {
+          "name": "Chief Executive Officer",
+          "count": 5
+        },
+        {
+          "name": "Marketing Manager",
+          "count": 5
+        },
+        {
+          "name": "Account Manager | New Business",
+          "count": 5
+        },
+        {
+          "name": "Co-Trainer",
+          "count": 5
+        },
+        {
+          "name": "Convention Sales Agent",
+          "count": 5
+        },
+        {
+          "name": "Executive Partner",
+          "count": 5
+        },
+        {
+          "name": "Industrial Designer",
+          "count": 5
+        },
+        {
+          "name": "Partner",
+          "count": 5
+        },
+        {
+          "name": "Project Manager / Sales",
+          "count": 5
+        },
+        {
+          "name": "Project Manager CCD",
+          "count": 5
+        },
+        {
+          "name": "Sales Director",
+          "count": 5
+        },
+        {
+          "name": "Team Assistant",
+          "count": 5
+        }
+      ],
+      "companies": [
+        {
+          "name": "technology",
+          "count": 4225
+        },
+        {
+          "name": "ecommerce",
+          "count": 4209
+        },
+        {
+          "name": "agency",
+          "count": 1060
+        },
+        {
+          "name": "education",
+          "count": 652
+        },
+        {
+          "name": "healthcare",
+          "count": 290
+        },
+        {
+          "name": "finance",
+          "count": 259
+        },
+        {
+          "name": "legal",
+          "count": 120
+        },
+        {
+          "name": "real_estate",
+          "count": 69
+        },
+        {
+          "name": "Information Technology And Services",
+          "count": 6
+        }
+      ]
+    },
+    "DK": {
+      "name": "Denmark",
+      "people": [
+        {
+          "name": "Senior Project Manager",
+          "count": 13
+        },
+        {
+          "name": "Project Manager",
+          "count": 11
+        },
+        {
+          "name": "Senior Consultant",
+          "count": 7
+        },
+        {
+          "name": "Client Director",
+          "count": 6
+        },
+        {
+          "name": "Partner",
+          "count": 5
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 669
+        },
+        {
+          "name": "technology",
+          "count": 340
+        },
+        {
+          "name": "agency",
+          "count": 82
+        },
+        {
+          "name": "healthcare",
+          "count": 51
+        },
+        {
+          "name": "education",
+          "count": 29
+        },
+        {
+          "name": "finance",
+          "count": 15
+        },
+        {
+          "name": "legal",
+          "count": 8
+        },
+        {
+          "name": "real_estate",
+          "count": 5
+        }
+      ]
+    },
+    "DO": {
+      "name": "Dominican Republic",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 49
+        },
+        {
+          "name": "technology",
+          "count": 33
+        },
+        {
+          "name": "real_estate",
+          "count": 11
+        },
+        {
+          "name": "legal",
+          "count": 11
+        },
+        {
+          "name": "agency",
+          "count": 6
+        },
+        {
+          "name": "healthcare",
+          "count": 6
+        },
+        {
+          "name": "finance",
+          "count": 5
+        }
+      ]
+    },
+    "DZ": {
+      "name": "Algeria",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 10
+        },
+        {
+          "name": "technology",
+          "count": 8
+        },
+        {
+          "name": "education",
+          "count": 5
+        }
+      ]
+    },
+    "EC": {
+      "name": "Ecuador",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 45
+        },
+        {
+          "name": "technology",
+          "count": 30
+        },
+        {
+          "name": "agency",
+          "count": 10
+        },
+        {
+          "name": "legal",
+          "count": 5
+        }
+      ]
+    },
+    "EE": {
+      "name": "Estonia",
+      "people": [
+        {
+          "name": "Project Manager",
+          "count": 20
+        },
+        {
+          "name": "CEO",
+          "count": 16
+        },
+        {
+          "name": "Sales Manager",
+          "count": 13
+        },
+        {
+          "name": "Business Development Manager",
+          "count": 6
+        },
+        {
+          "name": "Coach",
+          "count": 6
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 337
+        },
+        {
+          "name": "technology",
+          "count": 67
+        },
+        {
+          "name": "agency",
+          "count": 28
+        },
+        {
+          "name": "education",
+          "count": 17
+        },
+        {
+          "name": "finance",
+          "count": 9
+        },
+        {
+          "name": "healthcare",
+          "count": 9
+        },
+        {
+          "name": "real_estate",
+          "count": 8
+        },
+        {
+          "name": "legal",
+          "count": 5
+        }
+      ]
+    },
+    "EG": {
+      "name": "Egypt",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 192
+        },
+        {
+          "name": "technology",
+          "count": 84
+        },
+        {
+          "name": "agency",
+          "count": 38
+        },
+        {
+          "name": "education",
+          "count": 30
+        },
+        {
+          "name": "healthcare",
+          "count": 26
+        },
+        {
+          "name": "finance",
+          "count": 25
+        },
+        {
+          "name": "real_estate",
+          "count": 13
+        },
+        {
+          "name": "legal",
+          "count": 8
+        }
+      ]
+    },
+    "ES": {
+      "name": "Spain",
+      "people": [
+        {
+          "name": "External Communications Manager, Iberia",
+          "count": 18
+        },
+        {
+          "name": "Global Licensing Manager",
+          "count": 13
+        },
+        {
+          "name": "Communications Consultant",
+          "count": 10
+        },
+        {
+          "name": "Account Manager",
+          "count": 6
+        },
+        {
+          "name": "CEO",
+          "count": 5
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 1950
+        },
+        {
+          "name": "technology",
+          "count": 714
+        },
+        {
+          "name": "agency",
+          "count": 221
+        },
+        {
+          "name": "education",
+          "count": 99
+        },
+        {
+          "name": "real_estate",
+          "count": 87
+        },
+        {
+          "name": "legal",
+          "count": 74
+        },
+        {
+          "name": "healthcare",
+          "count": 56
+        },
+        {
+          "name": "finance",
+          "count": 37
+        }
+      ]
+    },
+    "ET": {
+      "name": "Ethiopia",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 12
+        },
+        {
+          "name": "technology",
+          "count": 11
+        },
+        {
+          "name": "education",
+          "count": 5
+        },
+        {
+          "name": "finance",
+          "count": 5
+        }
+      ]
+    },
+    "FI": {
+      "name": "Finland",
+      "people": [
+        {
+          "name": "CEO",
+          "count": 89
+        },
+        {
+          "name": "senior Researcher",
+          "count": 82
+        },
+        {
+          "name": "Project Manager",
+          "count": 52
+        },
+        {
+          "name": "Communications Specialist",
+          "count": 40
+        },
+        {
+          "name": "Managing Director",
+          "count": 39
+        },
+        {
+          "name": "Sales Manager",
+          "count": 39
+        },
+        {
+          "name": "Key Account Manager",
+          "count": 36
+        },
+        {
+          "name": "Specialist",
+          "count": 22
+        },
+        {
+          "name": "Sales Director",
+          "count": 21
+        },
+        {
+          "name": "Senior Advisor",
+          "count": 21
+        },
+        {
+          "name": "Development Manager",
+          "count": 19
+        },
+        {
+          "name": "principal Researcher",
+          "count": 18
+        },
+        {
+          "name": "Area Sales Manager",
+          "count": 16
+        },
+        {
+          "name": "CFO",
+          "count": 16
+        },
+        {
+          "name": "Executive Director",
+          "count": 16
+        },
+        {
+          "name": "Marketing Manager",
+          "count": 16
+        },
+        {
+          "name": "Director",
+          "count": 15
+        },
+        {
+          "name": "Project Consultant",
+          "count": 15
+        },
+        {
+          "name": "Service Manager",
+          "count": 15
+        },
+        {
+          "name": "head of Section",
+          "count": 14
+        },
+        {
+          "name": "Account Manager",
+          "count": 14
+        },
+        {
+          "name": "Production Manager",
+          "count": 14
+        },
+        {
+          "name": "Communications Manager",
+          "count": 13
+        },
+        {
+          "name": "COO",
+          "count": 12
+        },
+        {
+          "name": "Project Coordinator",
+          "count": 11
+        },
+        {
+          "name": "Account Director",
+          "count": 10
+        },
+        {
+          "name": "Researcher",
+          "count": 10
+        },
+        {
+          "name": "Area Manager",
+          "count": 9
+        },
+        {
+          "name": "Financial Manager",
+          "count": 9
+        },
+        {
+          "name": "Application specialist",
+          "count": 8
+        },
+        {
+          "name": "Director of Unit",
+          "count": 8
+        },
+        {
+          "name": "Estate Manager",
+          "count": 8
+        },
+        {
+          "name": "Unit Manager",
+          "count": 8
+        },
+        {
+          "name": "Chairman of the Board",
+          "count": 7
+        },
+        {
+          "name": "Construction Manager",
+          "count": 7
+        },
+        {
+          "name": "Coordinator",
+          "count": 7
+        },
+        {
+          "name": "Executive Assistant",
+          "count": 7
+        },
+        {
+          "name": "Executive Director, Principal",
+          "count": 7
+        },
+        {
+          "name": "Advocacy Manager",
+          "count": 6
+        },
+        {
+          "name": "Architect, M.Sc.",
+          "count": 6
+        },
+        {
+          "name": "Business Manager",
+          "count": 6
+        },
+        {
+          "name": "CTO",
+          "count": 6
+        },
+        {
+          "name": "Communications Director",
+          "count": 6
+        },
+        {
+          "name": "Coordinator for Cultural Affairs",
+          "count": 6
+        },
+        {
+          "name": "Development manager, environment",
+          "count": 6
+        },
+        {
+          "name": "Education manager",
+          "count": 6
+        },
+        {
+          "name": "HR Director",
+          "count": 6
+        },
+        {
+          "name": "Head of Cultural Affairs",
+          "count": 6
+        },
+        {
+          "name": "Logistics Coordinator",
+          "count": 6
+        },
+        {
+          "name": "Marketing Specialist",
+          "count": 6
+        },
+        {
+          "name": "Organizational Advisor",
+          "count": 6
+        },
+        {
+          "name": "President",
+          "count": 6
+        },
+        {
+          "name": "Regional Director",
+          "count": 6
+        },
+        {
+          "name": "Senior Consultant",
+          "count": 6
+        },
+        {
+          "name": "Senior HR Consultant",
+          "count": 6
+        },
+        {
+          "name": "Senior Project Manager",
+          "count": 6
+        },
+        {
+          "name": "Technical Manager",
+          "count": 6
+        },
+        {
+          "name": "Business Development Manager",
+          "count": 5
+        },
+        {
+          "name": "Chief Financial Officer",
+          "count": 5
+        },
+        {
+          "name": "Delivery Lead",
+          "count": 5
+        },
+        {
+          "name": "Development Director",
+          "count": 5
+        },
+        {
+          "name": "Energy Efficiency Specialist",
+          "count": 5
+        },
+        {
+          "name": "Finance Manager",
+          "count": 5
+        },
+        {
+          "name": "HR Business Partner",
+          "count": 5
+        },
+        {
+          "name": "HR Manager",
+          "count": 5
+        },
+        {
+          "name": "Head of Communications",
+          "count": 5
+        },
+        {
+          "name": "Museum Assistant",
+          "count": 5
+        },
+        {
+          "name": "Operations Manager",
+          "count": 5
+        },
+        {
+          "name": "Production Supervisor",
+          "count": 5
+        },
+        {
+          "name": "Project Manager, Regenerative Agriculture",
+          "count": 5
+        },
+        {
+          "name": "Property Manager",
+          "count": 5
+        },
+        {
+          "name": "Sales Engineer",
+          "count": 5
+        },
+        {
+          "name": "Secretary General",
+          "count": 5
+        },
+        {
+          "name": "Senior Account Executive",
+          "count": 5
+        },
+        {
+          "name": "Technical Director",
+          "count": 5
+        },
+        {
+          "name": "Warehouse Manager",
+          "count": 5
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 521
+        },
+        {
+          "name": "technology",
+          "count": 240
+        },
+        {
+          "name": "agency",
+          "count": 61
+        },
+        {
+          "name": "education",
+          "count": 46
+        },
+        {
+          "name": "healthcare",
+          "count": 12
+        },
+        {
+          "name": "finance",
+          "count": 11
+        }
+      ]
+    },
+    "FJ": {
+      "name": "Fiji",
+      "people": [
+        {
+          "name": "Chief Manager",
+          "count": 7
+        }
+      ],
+      "companies": []
+    },
+    "FO": {
+      "name": "Faroe Islands",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 7
+        }
+      ]
+    },
+    "FR": {
+      "name": "France",
+      "people": [
+        {
+          "name": "Christelle Lenoir, External Communications Manager, Southern Europe",
+          "count": 18
+        },
+        {
+          "name": "Pely Correa, External Communications Manager, Südeuropa",
+          "count": 17
+        },
+        {
+          "name": "Agent commercial",
+          "count": 7
+        },
+        {
+          "name": "Directeur",
+          "count": 7
+        },
+        {
+          "name": "Gérant",
+          "count": 7
+        },
+        {
+          "name": "Managing Director",
+          "count": 7
+        },
+        {
+          "name": "Key Account Manager",
+          "count": 6
+        },
+        {
+          "name": "Sales Engineer",
+          "count": 6
+        },
+        {
+          "name": "Senior Partnership Manager, Paris",
+          "count": 6
+        },
+        {
+          "name": "Senior Project Manager",
+          "count": 6
+        },
+        {
+          "name": "VP Brand & Communications, RTL AdAlliance",
+          "count": 6
+        },
+        {
+          "name": "Project Manager",
+          "count": 5
+        },
+        {
+          "name": "Real estate agent",
+          "count": 5
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 2362
+        },
+        {
+          "name": "technology",
+          "count": 839
+        },
+        {
+          "name": "agency",
+          "count": 477
+        },
+        {
+          "name": "education",
+          "count": 177
+        },
+        {
+          "name": "healthcare",
+          "count": 51
+        },
+        {
+          "name": "real_estate",
+          "count": 35
+        },
+        {
+          "name": "finance",
+          "count": 29
+        },
+        {
+          "name": "legal",
+          "count": 25
+        }
       ]
     },
     "GB": {
       "name": "United Kingdom",
+      "people": [
+        {
+          "name": "Owner",
+          "count": 104
+        },
+        {
+          "name": "Director",
+          "count": 72
+        },
+        {
+          "name": "Managing Director",
+          "count": 61
+        },
+        {
+          "name": "Partner",
+          "count": 47
+        },
+        {
+          "name": "Chief Executive Officer",
+          "count": 46
+        },
+        {
+          "name": "Founder And Chief Executive Officer",
+          "count": 34
+        },
+        {
+          "name": "Founder",
+          "count": 30
+        },
+        {
+          "name": "Secretary",
+          "count": 23
+        },
+        {
+          "name": "Associate",
+          "count": 19
+        },
+        {
+          "name": "Chairman",
+          "count": 19
+        },
+        {
+          "name": "Corporate Communications Director",
+          "count": 18
+        },
+        {
+          "name": "Head of PR, Vereinigtes Königreich und Irland",
+          "count": 17
+        },
+        {
+          "name": "Recruitment Consultant",
+          "count": 17
+        },
+        {
+          "name": "Project Officer, Literacy Champions",
+          "count": 16
+        },
+        {
+          "name": "Business Development Manager",
+          "count": 15
+        },
+        {
+          "name": "General Manager",
+          "count": 15
+        },
+        {
+          "name": "Account Manager",
+          "count": 15
+        },
+        {
+          "name": "Consultant",
+          "count": 14
+        },
+        {
+          "name": "Senior Associate",
+          "count": 14
+        },
+        {
+          "name": "Client Manager",
+          "count": 12
+        },
+        {
+          "name": "Co-Founder",
+          "count": 12
+        },
+        {
+          "name": "Hub Manager",
+          "count": 12
+        },
+        {
+          "name": "Marketing Manager",
+          "count": 12
+        },
+        {
+          "name": "Associate Director",
+          "count": 11
+        },
+        {
+          "name": "Communications Manager",
+          "count": 11
+        },
+        {
+          "name": "Partner Agent",
+          "count": 11
+        },
+        {
+          "name": "Sales Manager",
+          "count": 11
+        },
+        {
+          "name": "Chair",
+          "count": 10
+        },
+        {
+          "name": "Co-Founder And Chief Executive Officer",
+          "count": 10
+        },
+        {
+          "name": "Founder & Ceo",
+          "count": 10
+        },
+        {
+          "name": "Project Manager",
+          "count": 9
+        },
+        {
+          "name": "Area Sales Manager",
+          "count": 9
+        },
+        {
+          "name": "Chief Operating Officer (UK, EU, APAC)",
+          "count": 9
+        },
+        {
+          "name": "Commercial Director",
+          "count": 9
+        },
+        {
+          "name": "Director, MRICS",
+          "count": 9
+        },
+        {
+          "name": "Head of Retail (UK, EU, APAC)",
+          "count": 9
+        },
+        {
+          "name": "Manager",
+          "count": 9
+        },
+        {
+          "name": "Trainee Patent Attorney",
+          "count": 9
+        },
+        {
+          "name": "Vice Chairman - Senior Advisor",
+          "count": 9
+        },
+        {
+          "name": "CEO",
+          "count": 8
+        },
+        {
+          "name": "Marketing Director",
+          "count": 8
+        },
+        {
+          "name": "PCC | Coach Advancement by Tracy Sinclair",
+          "count": 8
+        },
+        {
+          "name": "SIPP Accounts Executive",
+          "count": 8
+        },
+        {
+          "name": "Patent Attorney",
+          "count": 7
+        },
+        {
+          "name": "Sales Director",
+          "count": 6
+        },
+        {
+          "name": "Creative Director",
+          "count": 6
+        },
+        {
+          "name": "Treasurer",
+          "count": 6
+        },
+        {
+          "name": "Account Director",
+          "count": 6
+        },
+        {
+          "name": "Chiropractor",
+          "count": 6
+        },
+        {
+          "name": "SSAS Accounts Executive",
+          "count": 6
+        },
+        {
+          "name": "Head Of Marketing",
+          "count": 5
+        },
+        {
+          "name": "Business Development Executive",
+          "count": 5
+        },
+        {
+          "name": "Chief Commercial Officer",
+          "count": 5
+        },
+        {
+          "name": "Corporate Communications Manager",
+          "count": 5
+        },
+        {
+          "name": "Digital Marketing Specialist",
+          "count": 5
+        },
+        {
+          "name": "Executive Director",
+          "count": 5
+        },
+        {
+          "name": "Fixture Secretary",
+          "count": 5
+        },
+        {
+          "name": "Head of Sales",
+          "count": 5
+        },
+        {
+          "name": "Management Accountant",
+          "count": 5
+        },
+        {
+          "name": "Marketing Consultant",
+          "count": 5
+        },
+        {
+          "name": "PR lead Europe & Americas",
+          "count": 5
+        },
+        {
+          "name": "Quantity Surveyor",
+          "count": 5
+        },
+        {
+          "name": "Regional Director – Global Sales, EMEA",
+          "count": 5
+        },
+        {
+          "name": "Senior Consultant",
+          "count": 5
+        },
+        {
+          "name": "Vice Chair",
+          "count": 5
+        }
+      ],
       "companies": [
         {
           "name": "ecommerce",
-          "count": 502
+          "count": 4210
         },
         {
           "name": "technology",
-          "count": 433
+          "count": 2845
         },
         {
           "name": "education",
-          "count": 267
+          "count": 1756
+        },
+        {
+          "name": "agency",
+          "count": 1374
+        },
+        {
+          "name": "healthcare",
+          "count": 975
+        },
+        {
+          "name": "real_estate",
+          "count": 472
+        },
+        {
+          "name": "finance",
+          "count": 471
+        },
+        {
+          "name": "legal",
+          "count": 271
         },
         {
           "name": "Marketing And Advertising",
           "count": 120
         },
         {
-          "name": "agency",
-          "count": 100
-        },
-        {
           "name": "Staffing And Recruiting",
           "count": 94
         },
         {
-          "name": "finance",
-          "count": 63
-        },
-        {
           "name": "Information Technology And Services",
           "count": 43
-        },
-        {
-          "name": "healthcare",
-          "count": 42
         },
         {
           "name": "Law Practice",
@@ -788,14 +3435,6 @@
           "count": 27
         },
         {
-          "name": "legal",
-          "count": 27
-        },
-        {
-          "name": "real_estate",
-          "count": 27
-        },
-        {
           "name": "Health, Wellness And Fitness",
           "count": 25
         },
@@ -806,6 +3445,10 @@
         {
           "name": "Construction",
           "count": 18
+        },
+        {
+          "name": "Barber shop",
+          "count": 16
         },
         {
           "name": "Financial Services",
@@ -828,31 +3471,23 @@
           "count": 11
         },
         {
-          "name": "Hospital & Health Care",
-          "count": 8
-        },
-        {
           "name": "Retail",
           "count": 8
         },
         {
           "name": "Legal Services",
-          "count": 7
+          "count": 8
+        },
+        {
+          "name": "Hospital & Health Care",
+          "count": 8
         },
         {
           "name": "Venture Capital & Private Equity",
           "count": 7
         },
         {
-          "name": "Food Production",
-          "count": 6
-        },
-        {
-          "name": "Higher Education",
-          "count": 6
-        },
-        {
-          "name": "Online Media",
+          "name": "Luggage storage facility",
           "count": 6
         },
         {
@@ -860,11 +3495,27 @@
           "count": 6
         },
         {
-          "name": "Leisure, Travel, & Tourism",
-          "count": 5
+          "name": "Online Media",
+          "count": 6
+        },
+        {
+          "name": "Marketing agency",
+          "count": 6
+        },
+        {
+          "name": "Higher Education",
+          "count": 6
+        },
+        {
+          "name": "Food Production",
+          "count": 6
         },
         {
           "name": "Professional Training & Coaching",
+          "count": 5
+        },
+        {
+          "name": "Leisure, Travel, & Tourism",
           "count": 5
         },
         {
@@ -872,181 +3523,2555 @@
           "count": 5
         },
         {
+          "name": "Sofa store",
+          "count": 5
+        },
+        {
           "name": "Sports",
           "count": 5
         }
-      ],
-      "people": [
+      ]
+    },
+    "GE": {
+      "name": "Georgia",
+      "people": [],
+      "companies": [
         {
-          "name": "Owner",
-          "count": 103
-        },
-        {
-          "name": "Chief Executive Officer",
-          "count": 41
-        },
-        {
-          "name": "Founder And Chief Executive Officer",
-          "count": 34
-        },
-        {
-          "name": "Managing Director",
-          "count": 34
-        },
-        {
-          "name": "Partner",
-          "count": 32
-        },
-        {
-          "name": "Director",
-          "count": 31
-        },
-        {
-          "name": "Founder",
+          "name": "ecommerce",
           "count": 29
         },
         {
-          "name": "Recruitment Consultant",
+          "name": "agency",
           "count": 14
         },
         {
-          "name": "Senior Associate",
-          "count": 11
-        },
-        {
-          "name": "Co-Founder And Chief Executive Officer",
+          "name": "technology",
           "count": 10
+        }
+      ]
+    },
+    "GH": {
+      "name": "Ghana",
+      "people": [],
+      "companies": [
+        {
+          "name": "technology",
+          "count": 63
         },
         {
-          "name": "Founder & Ceo",
-          "count": 10
+          "name": "ecommerce",
+          "count": 53
         },
         {
-          "name": "Marketing Manager",
-          "count": 10
+          "name": "education",
+          "count": 36
         },
         {
-          "name": "Co-Founder",
+          "name": "agency",
+          "count": 18
+        },
+        {
+          "name": "finance",
           "count": 9
         },
         {
-          "name": "Consultant",
-          "count": 9
-        },
-        {
-          "name": "Trainee Patent Attorney",
-          "count": 9
-        },
-        {
-          "name": "Business Development Manager",
-          "count": 8
-        },
-        {
-          "name": "Associate",
-          "count": 8
-        },
-        {
-          "name": "Patent Attorney",
+          "name": "real_estate",
           "count": 7
         },
         {
-          "name": "Chiropractor",
+          "name": "healthcare",
+          "count": 7
+        }
+      ]
+    },
+    "GP": {
+      "name": "Guadeloupe",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 6
+        }
+      ]
+    },
+    "GR": {
+      "name": "Greece",
+      "people": [
+        {
+          "name": "Partner",
+          "count": 6
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 487
+        },
+        {
+          "name": "technology",
+          "count": 153
+        },
+        {
+          "name": "agency",
+          "count": 107
+        },
+        {
+          "name": "education",
+          "count": 48
+        },
+        {
+          "name": "real_estate",
+          "count": 28
+        },
+        {
+          "name": "healthcare",
+          "count": 20
+        },
+        {
+          "name": "finance",
+          "count": 17
+        },
+        {
+          "name": "legal",
+          "count": 8
+        }
+      ]
+    },
+    "GT": {
+      "name": "Guatemala",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 46
+        },
+        {
+          "name": "technology",
+          "count": 11
+        }
+      ]
+    },
+    "HK": {
+      "name": "Hong Kong SAR China",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 286
+        },
+        {
+          "name": "technology",
+          "count": 148
+        },
+        {
+          "name": "education",
+          "count": 73
+        },
+        {
+          "name": "agency",
+          "count": 45
+        },
+        {
+          "name": "finance",
+          "count": 27
+        },
+        {
+          "name": "healthcare",
+          "count": 26
+        },
+        {
+          "name": "legal",
+          "count": 17
+        },
+        {
+          "name": "real_estate",
+          "count": 10
+        }
+      ]
+    },
+    "HN": {
+      "name": "Honduras",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 7
+        },
+        {
+          "name": "technology",
+          "count": 6
+        }
+      ]
+    },
+    "HR": {
+      "name": "Croatia",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 158
+        },
+        {
+          "name": "technology",
+          "count": 66
+        },
+        {
+          "name": "agency",
+          "count": 54
+        },
+        {
+          "name": "education",
+          "count": 14
+        },
+        {
+          "name": "real_estate",
+          "count": 8
+        },
+        {
+          "name": "legal",
+          "count": 5
+        }
+      ]
+    },
+    "HU": {
+      "name": "Hungary",
+      "people": [
+        {
+          "name": "Project manager",
+          "count": 5
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 367
+        },
+        {
+          "name": "technology",
+          "count": 120
+        },
+        {
+          "name": "agency",
+          "count": 33
+        },
+        {
+          "name": "education",
+          "count": 16
+        },
+        {
+          "name": "finance",
+          "count": 9
+        },
+        {
+          "name": "healthcare",
+          "count": 8
+        },
+        {
+          "name": "legal",
+          "count": 7
+        }
+      ]
+    },
+    "ID": {
+      "name": "Indonesia",
+      "people": [],
+      "companies": [
+        {
+          "name": "technology",
+          "count": 654
+        },
+        {
+          "name": "ecommerce",
+          "count": 622
+        },
+        {
+          "name": "agency",
+          "count": 95
+        },
+        {
+          "name": "education",
+          "count": 93
+        },
+        {
+          "name": "real_estate",
+          "count": 30
+        },
+        {
+          "name": "healthcare",
+          "count": 23
+        },
+        {
+          "name": "finance",
+          "count": 23
+        },
+        {
+          "name": "legal",
+          "count": 19
+        }
+      ]
+    },
+    "IE": {
+      "name": "Ireland",
+      "people": [
+        {
+          "name": "Ellen Lynch, Regional Communications, Press and PR Executive",
+          "count": 8
+        },
+        {
+          "name": "IDA Regional Communications, Press and PR Executive",
+          "count": 8
+        },
+        {
+          "name": "Account Director, 150 Bond",
+          "count": 7
+        }
+      ],
+      "companies": [
+        {
+          "name": "Pharmacy",
+          "count": 696
+        },
+        {
+          "name": "Real Estate Builders & Construction Company",
+          "count": 680
+        },
+        {
+          "name": "Barber shop",
+          "count": 656
+        },
+        {
+          "name": "Beauty Parlour",
+          "count": 549
+        },
+        {
+          "name": "Accountant",
+          "count": 477
+        },
+        {
+          "name": "Electrician",
+          "count": 456
+        },
+        {
+          "name": "ecommerce",
+          "count": 446
+        },
+        {
+          "name": "Plumber",
+          "count": 429
+        },
+        {
+          "name": "Hair salon",
+          "count": 427
+        },
+        {
+          "name": "Roofing contractor",
+          "count": 417
+        },
+        {
+          "name": "Cafe",
+          "count": 391
+        },
+        {
+          "name": "Restaurant",
+          "count": 390
+        },
+        {
+          "name": "Car dealer",
+          "count": 375
+        },
+        {
+          "name": "Hotel",
+          "count": 338
+        },
+        {
+          "name": "Architect",
+          "count": 302
+        },
+        {
+          "name": "Bar",
+          "count": 297
+        },
+        {
+          "name": "Marketing agency",
+          "count": 295
+        },
+        {
+          "name": "Pub",
+          "count": 295
+        },
+        {
+          "name": "Taxi service",
+          "count": 290
+        },
+        {
+          "name": "Gym",
+          "count": 280
+        },
+        {
+          "name": "Car repair and maintenance service",
+          "count": 278
+        },
+        {
+          "name": "Law firm",
+          "count": 278
+        },
+        {
+          "name": "Clothing store",
+          "count": 276
+        },
+        {
+          "name": "Legal services",
+          "count": 275
+        },
+        {
+          "name": "Bed & breakfast",
+          "count": 272
+        },
+        {
+          "name": "Physiotherapist",
+          "count": 268
+        },
+        {
+          "name": "Hairdresser",
+          "count": 266
+        },
+        {
+          "name": "Convenience store",
+          "count": 259
+        },
+        {
+          "name": "Furniture store",
+          "count": 258
+        },
+        {
+          "name": "Grocery store",
+          "count": 254
+        },
+        {
+          "name": "Doctor",
+          "count": 248
+        },
+        {
+          "name": "Carpenter",
+          "count": 229
+        },
+        {
+          "name": "Dental clinic",
+          "count": 228
+        },
+        {
+          "name": "Software company",
+          "count": 225
+        },
+        {
+          "name": "Supermarket",
+          "count": 224
+        },
+        {
+          "name": "Florist",
+          "count": 223
+        },
+        {
+          "name": "Landscaper",
+          "count": 222
+        },
+        {
+          "name": "Website designer",
+          "count": 217
+        },
+        {
+          "name": "Tire shop",
+          "count": 214
+        },
+        {
+          "name": "Dentist",
+          "count": 212
+        },
+        {
+          "name": "Engineering consultant",
+          "count": 207
+        },
+        {
+          "name": "Auto repair shop",
+          "count": 207
+        },
+        {
+          "name": "Lawyer",
+          "count": 203
+        },
+        {
+          "name": "technology",
+          "count": 198
+        },
+        {
+          "name": "Coffee shop",
+          "count": 197
+        },
+        {
+          "name": "Mechanic",
+          "count": 193
+        },
+        {
+          "name": "Hardware store",
+          "count": 182
+        },
+        {
+          "name": "Veterinarian",
+          "count": 178
+        },
+        {
+          "name": "Chicken & Mutton Shop",
+          "count": 178
+        },
+        {
+          "name": "Nail salon",
+          "count": 175
+        },
+        {
+          "name": "Real estate agent",
+          "count": 173
+        },
+        {
+          "name": "Manufacturer",
+          "count": 172
+        },
+        {
+          "name": "Financial planner",
+          "count": 166
+        },
+        {
+          "name": "Driving school",
+          "count": 163
+        },
+        {
+          "name": "Accounting firm",
+          "count": 163
+        },
+        {
+          "name": "Medical Center",
+          "count": 161
+        },
+        {
+          "name": "Painter",
+          "count": 159
+        },
+        {
+          "name": "General practitioner",
+          "count": 159
+        },
+        {
+          "name": "Physiotherapy Center",
+          "count": 156
+        },
+        {
+          "name": "Irish pub",
+          "count": 155
+        },
+        {
+          "name": "Bakery and Cake Shop",
+          "count": 155
+        },
+        {
+          "name": "Real estate agency",
+          "count": 151
+        },
+        {
+          "name": "Transportation service",
+          "count": 149
+        },
+        {
+          "name": "Financial consultant",
+          "count": 146
+        },
+        {
+          "name": "Takeout restaurant",
+          "count": 143
+        },
+        {
+          "name": "Courier service",
+          "count": 143
+        },
+        {
+          "name": "Optician",
+          "count": 142
+        },
+        {
+          "name": "education",
+          "count": 138
+        },
+        {
+          "name": "Used car dealer",
+          "count": 137
+        },
+        {
+          "name": "Medical clinic",
+          "count": 136
+        },
+        {
+          "name": "Day care center",
+          "count": 118
+        },
+        {
+          "name": "House cleaning service",
+          "count": 117
+        },
+        {
+          "name": "Chinese takeaway",
+          "count": 115
+        },
+        {
+          "name": "Nursing home",
+          "count": 114
+        },
+        {
+          "name": "Recruiter",
+          "count": 111
+        },
+        {
+          "name": "Corporate office",
+          "count": 108
+        },
+        {
+          "name": "Wholesaler",
+          "count": 107
+        },
+        {
+          "name": "Primary school",
+          "count": 105
+        },
+        {
+          "name": "Fast food restaurant",
+          "count": 104
+        },
+        {
+          "name": "Laundry service",
+          "count": 102
+        },
+        {
+          "name": "Women's clothing store",
+          "count": 101
+        },
+        {
+          "name": "Insurance agency",
+          "count": 101
+        },
+        {
+          "name": "Jewelry store",
+          "count": 100
+        },
+        {
+          "name": "Garden center",
+          "count": 99
+        },
+        {
+          "name": "Italian restaurant",
+          "count": 98
+        },
+        {
+          "name": "Shoe store",
+          "count": 96
+        },
+        {
+          "name": "Store",
+          "count": 95
+        },
+        {
+          "name": "agency",
+          "count": 95
+        },
+        {
+          "name": "Electronics store",
+          "count": 90
+        },
+        {
+          "name": "Gastropub",
+          "count": 90
+        },
+        {
+          "name": "Cleaning Services",
+          "count": 90
+        },
+        {
+          "name": "Indian restaurant",
+          "count": 88
+        },
+        {
+          "name": "Gift shop",
+          "count": 86
+        },
+        {
+          "name": "Travel agency",
+          "count": 86
+        },
+        {
+          "name": "Insurance broker",
+          "count": 86
+        },
+        {
+          "name": "Irish restaurant",
+          "count": 85
+        },
+        {
+          "name": "Photographer",
+          "count": 85
+        },
+        {
+          "name": "Print shop",
+          "count": 85
+        },
+        {
+          "name": "Chinese restaurant",
+          "count": 83
+        },
+        {
+          "name": "Guest house",
+          "count": 83
+        },
+        {
+          "name": "Cleaning service",
+          "count": 82
+        },
+        {
+          "name": "Men's clothing store",
+          "count": 82
+        },
+        {
+          "name": "Window cleaning service",
+          "count": 81
+        },
+        {
+          "name": "Architecture firm",
+          "count": 80
+        },
+        {
+          "name": "Dry cleaner",
+          "count": 80
+        },
+        {
+          "name": "Pizza delivery",
+          "count": 77
+        },
+        {
+          "name": "Department store",
+          "count": 77
+        },
+        {
+          "name": "Caterer",
+          "count": 76
+        },
+        {
+          "name": "Fitness center",
+          "count": 75
+        },
+        {
+          "name": "Home goods store",
+          "count": 74
+        },
+        {
+          "name": "Skin care clinic",
+          "count": 73
+        },
+        {
+          "name": "Funeral home",
+          "count": 73
+        },
+        {
+          "name": "Gardener",
+          "count": 72
+        },
+        {
+          "name": "Funeral director",
+          "count": 72
+        },
+        {
+          "name": "Warehouse",
+          "count": 71
+        },
+        {
+          "name": "Petrol Pump",
+          "count": 71
+        },
+        {
+          "name": "Business management consultant",
+          "count": 70
+        },
+        {
+          "name": "Chartered accountant",
+          "count": 69
+        },
+        {
+          "name": "Motor vehicle dealer",
+          "count": 67
+        },
+        {
+          "name": "Asian grocery store",
+          "count": 67
+        }
+      ]
+    },
+    "IL": {
+      "name": "Israel",
+      "people": [
+        {
+          "name": "Director, Arizona Trade and Investment Office - Israel",
           "count": 6
         },
         {
-          "name": "Marketing Director",
+          "name": "Owner",
+          "count": 5
+        },
+        {
+          "name": "CEO",
+          "count": 5
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 328
+        },
+        {
+          "name": "technology",
+          "count": 156
+        },
+        {
+          "name": "agency",
+          "count": 68
+        },
+        {
+          "name": "healthcare",
+          "count": 24
+        },
+        {
+          "name": "education",
+          "count": 18
+        },
+        {
+          "name": "legal",
+          "count": 10
+        },
+        {
+          "name": "real_estate",
+          "count": 10
+        },
+        {
+          "name": "Law Practice",
+          "count": 5
+        },
+        {
+          "name": "finance",
+          "count": 5
+        }
+      ]
+    },
+    "IM": {
+      "name": "Isle of Man",
+      "people": [],
+      "companies": [
+        {
+          "name": "technology",
+          "count": 6
+        }
+      ]
+    },
+    "IQ": {
+      "name": "Iraq",
+      "people": [],
+      "companies": [
+        {
+          "name": "technology",
+          "count": 18
+        },
+        {
+          "name": "ecommerce",
+          "count": 18
+        },
+        {
+          "name": "finance",
+          "count": 9
+        },
+        {
+          "name": "education",
           "count": 6
         },
         {
-          "name": "Head Of Marketing",
+          "name": "agency",
+          "count": 5
+        }
+      ]
+    },
+    "IR": {
+      "name": "Iran",
+      "people": [
+        {
+          "name": "Technical Manager",
+          "count": 6
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 310
+        },
+        {
+          "name": "technology",
+          "count": 34
+        },
+        {
+          "name": "agency",
+          "count": 15
+        },
+        {
+          "name": "healthcare",
+          "count": 6
+        }
+      ]
+    },
+    "IS": {
+      "name": "Iceland",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 51
+        },
+        {
+          "name": "technology",
+          "count": 21
+        },
+        {
+          "name": "agency",
+          "count": 7
+        }
+      ]
+    },
+    "IT": {
+      "name": "Italy",
+      "people": [
+        {
+          "name": "Managing Director",
+          "count": 8
+        },
+        {
+          "name": "Sales Engineer",
+          "count": 8
+        },
+        {
+          "name": "Sales Manager",
+          "count": 6
+        },
+        {
+          "name": "General Manager",
+          "count": 5
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 2396
+        },
+        {
+          "name": "technology",
+          "count": 1323
+        },
+        {
+          "name": "agency",
+          "count": 1072
+        },
+        {
+          "name": "education",
+          "count": 154
+        },
+        {
+          "name": "healthcare",
+          "count": 59
+        },
+        {
+          "name": "finance",
+          "count": 52
+        },
+        {
+          "name": "real_estate",
+          "count": 48
+        },
+        {
+          "name": "legal",
+          "count": 30
+        }
+      ]
+    },
+    "JE": {
+      "name": "Jersey",
+      "people": [],
+      "companies": [
+        {
+          "name": "technology",
+          "count": 6
+        },
+        {
+          "name": "real_estate",
+          "count": 6
+        },
+        {
+          "name": "ecommerce",
+          "count": 6
+        }
+      ]
+    },
+    "JM": {
+      "name": "Jamaica",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 31
+        },
+        {
+          "name": "technology",
+          "count": 11
+        },
+        {
+          "name": "education",
+          "count": 10
+        },
+        {
+          "name": "agency",
+          "count": 9
+        }
+      ]
+    },
+    "JO": {
+      "name": "Jordan",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 47
+        },
+        {
+          "name": "technology",
+          "count": 43
+        },
+        {
+          "name": "education",
+          "count": 15
+        },
+        {
+          "name": "agency",
+          "count": 10
+        },
+        {
+          "name": "finance",
+          "count": 6
+        }
+      ]
+    },
+    "JP": {
+      "name": "Japan",
+      "people": [
+        {
+          "name": "Sales Manager",
+          "count": 5
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 306
+        },
+        {
+          "name": "technology",
+          "count": 181
+        },
+        {
+          "name": "agency",
+          "count": 66
+        },
+        {
+          "name": "education",
+          "count": 38
+        },
+        {
+          "name": "healthcare",
+          "count": 31
+        },
+        {
+          "name": "finance",
+          "count": 18
+        }
+      ]
+    },
+    "KE": {
+      "name": "Kenya",
+      "people": [
+        {
+          "name": "Sales Executive",
+          "count": 6
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 87
+        },
+        {
+          "name": "technology",
+          "count": 76
+        },
+        {
+          "name": "education",
+          "count": 41
+        },
+        {
+          "name": "agency",
+          "count": 26
+        },
+        {
+          "name": "healthcare",
+          "count": 22
+        },
+        {
+          "name": "finance",
+          "count": 16
+        },
+        {
+          "name": "legal",
+          "count": 7
+        }
+      ]
+    },
+    "KG": {
+      "name": "Kyrgyzstan",
+      "people": [],
+      "companies": [
+        {
+          "name": "education",
+          "count": 5
+        }
+      ]
+    },
+    "KH": {
+      "name": "Cambodia",
+      "people": [],
+      "companies": [
+        {
+          "name": "technology",
+          "count": 33
+        },
+        {
+          "name": "education",
+          "count": 20
+        },
+        {
+          "name": "finance",
+          "count": 20
+        },
+        {
+          "name": "ecommerce",
+          "count": 20
+        },
+        {
+          "name": "agency",
+          "count": 9
+        },
+        {
+          "name": "real_estate",
+          "count": 7
+        }
+      ]
+    },
+    "KR": {
+      "name": "South Korea",
+      "people": [
+        {
+          "name": "Sales Manager South Korea",
+          "count": 5
+        }
+      ],
+      "companies": [
+        {
+          "name": "technology",
+          "count": 170
+        },
+        {
+          "name": "healthcare",
+          "count": 67
+        },
+        {
+          "name": "education",
+          "count": 27
+        },
+        {
+          "name": "ecommerce",
+          "count": 26
+        },
+        {
+          "name": "agency",
+          "count": 25
+        },
+        {
+          "name": "finance",
+          "count": 7
+        }
+      ]
+    },
+    "KW": {
+      "name": "Kuwait",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 45
+        },
+        {
+          "name": "technology",
+          "count": 17
+        },
+        {
+          "name": "finance",
+          "count": 11
+        },
+        {
+          "name": "agency",
+          "count": 9
+        },
+        {
+          "name": "education",
+          "count": 7
+        }
+      ]
+    },
+    "KY": {
+      "name": "Cayman Islands",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 10
+        },
+        {
+          "name": "agency",
+          "count": 8
+        },
+        {
+          "name": "technology",
+          "count": 5
+        }
+      ]
+    },
+    "KZ": {
+      "name": "Kazakhstan",
+      "people": [],
+      "companies": [
+        {
+          "name": "technology",
+          "count": 25
+        },
+        {
+          "name": "education",
+          "count": 11
+        },
+        {
+          "name": "ecommerce",
+          "count": 9
+        }
+      ]
+    },
+    "LB": {
+      "name": "Lebanon",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 99
+        },
+        {
+          "name": "agency",
+          "count": 27
+        },
+        {
+          "name": "technology",
+          "count": 22
+        },
+        {
+          "name": "education",
+          "count": 12
+        },
+        {
+          "name": "finance",
+          "count": 10
+        },
+        {
+          "name": "real_estate",
+          "count": 8
+        },
+        {
+          "name": "healthcare",
+          "count": 7
+        }
+      ]
+    },
+    "LI": {
+      "name": "Liechtenstein",
+      "people": [
+        {
+          "name": "Project Manager",
+          "count": 6
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 10
+        }
+      ]
+    },
+    "LK": {
+      "name": "Sri Lanka",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 79
+        },
+        {
+          "name": "technology",
+          "count": 75
+        },
+        {
+          "name": "education",
+          "count": 37
+        },
+        {
+          "name": "agency",
+          "count": 22
+        },
+        {
+          "name": "real_estate",
+          "count": 13
+        },
+        {
+          "name": "healthcare",
+          "count": 9
+        }
+      ]
+    },
+    "LT": {
+      "name": "Lithuania",
+      "people": [
+        {
+          "name": "Project Manager",
+          "count": 8
+        },
+        {
+          "name": "Tourism and Marketing Division Project Manager",
+          "count": 6
+        },
+        {
+          "name": "Business Division Project Manager",
+          "count": 5
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 214
+        },
+        {
+          "name": "technology",
+          "count": 61
+        },
+        {
+          "name": "education",
+          "count": 13
+        },
+        {
+          "name": "agency",
+          "count": 13
+        },
+        {
+          "name": "finance",
+          "count": 6
+        }
+      ]
+    },
+    "LU": {
+      "name": "Luxembourg",
+      "people": [
+        {
+          "name": "Technical and sales advisor",
+          "count": 9
+        }
+      ],
+      "companies": [
+        {
+          "name": "technology",
+          "count": 47
+        },
+        {
+          "name": "ecommerce",
+          "count": 45
+        },
+        {
+          "name": "finance",
+          "count": 16
+        },
+        {
+          "name": "agency",
+          "count": 13
+        },
+        {
+          "name": "education",
+          "count": 13
+        },
+        {
+          "name": "legal",
+          "count": 5
+        }
+      ]
+    },
+    "LV": {
+      "name": "Latvia",
+      "people": [
+        {
+          "name": "Project Manager",
+          "count": 35
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 156
+        },
+        {
+          "name": "technology",
+          "count": 45
+        },
+        {
+          "name": "education",
+          "count": 10
+        },
+        {
+          "name": "finance",
+          "count": 9
+        },
+        {
+          "name": "agency",
+          "count": 7
+        }
+      ]
+    },
+    "MA": {
+      "name": "Morocco",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 95
+        },
+        {
+          "name": "technology",
+          "count": 46
+        },
+        {
+          "name": "agency",
+          "count": 26
+        },
+        {
+          "name": "education",
+          "count": 9
+        }
+      ]
+    },
+    "MC": {
+      "name": "Monaco",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 6
+        },
+        {
+          "name": "agency",
+          "count": 5
+        }
+      ]
+    },
+    "MD": {
+      "name": "Moldova",
+      "people": [],
+      "companies": [
+        {
+          "name": "technology",
+          "count": 22
+        },
+        {
+          "name": "ecommerce",
+          "count": 20
+        }
+      ]
+    },
+    "ME": {
+      "name": "Montenegro",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 13
+        },
+        {
+          "name": "technology",
+          "count": 5
+        }
+      ]
+    },
+    "MG": {
+      "name": "Madagascar",
+      "people": [],
+      "companies": [
+        {
+          "name": "technology",
+          "count": 5
+        }
+      ]
+    },
+    "MK": {
+      "name": "North Macedonia",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 25
+        },
+        {
+          "name": "technology",
+          "count": 14
+        },
+        {
+          "name": "education",
+          "count": 8
+        },
+        {
+          "name": "agency",
+          "count": 6
+        }
+      ]
+    },
+    "MM": {
+      "name": "Myanmar (Burma)",
+      "people": [],
+      "companies": [
+        {
+          "name": "education",
+          "count": 13
+        },
+        {
+          "name": "technology",
+          "count": 9
+        },
+        {
+          "name": "ecommerce",
+          "count": 8
+        },
+        {
+          "name": "agency",
+          "count": 5
+        }
+      ]
+    },
+    "MN": {
+      "name": "Mongolia",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 9
+        }
+      ]
+    },
+    "MO": {
+      "name": "Macao SAR China",
+      "people": [],
+      "companies": [
+        {
+          "name": "technology",
+          "count": 5
+        }
+      ]
+    },
+    "MQ": {
+      "name": "Martinique",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 10
+        }
+      ]
+    },
+    "MT": {
+      "name": "Malta",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 55
+        },
+        {
+          "name": "education",
+          "count": 23
+        },
+        {
+          "name": "technology",
+          "count": 23
+        },
+        {
+          "name": "real_estate",
+          "count": 12
+        },
+        {
+          "name": "agency",
+          "count": 11
+        },
+        {
+          "name": "finance",
+          "count": 7
+        },
+        {
+          "name": "legal",
+          "count": 7
+        }
+      ]
+    },
+    "MU": {
+      "name": "Mauritius",
+      "people": [],
+      "companies": [
+        {
+          "name": "finance",
+          "count": 13
+        },
+        {
+          "name": "ecommerce",
+          "count": 13
+        },
+        {
+          "name": "technology",
+          "count": 11
+        },
+        {
+          "name": "education",
+          "count": 6
+        }
+      ]
+    },
+    "MV": {
+      "name": "Maldives",
+      "people": [],
+      "companies": [
+        {
+          "name": "technology",
+          "count": 8
+        },
+        {
+          "name": "ecommerce",
+          "count": 6
+        }
+      ]
+    },
+    "MX": {
+      "name": "Mexico",
+      "people": [
+        {
+          "name": "Real Estate Advisor",
+          "count": 105
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 317
+        },
+        {
+          "name": "technology",
+          "count": 159
+        },
+        {
+          "name": "agency",
+          "count": 51
+        },
+        {
+          "name": "real_estate",
+          "count": 30
+        },
+        {
+          "name": "healthcare",
+          "count": 20
+        },
+        {
+          "name": "education",
+          "count": 20
+        },
+        {
+          "name": "legal",
+          "count": 17
+        },
+        {
+          "name": "finance",
+          "count": 10
+        }
+      ]
+    },
+    "MY": {
+      "name": "Malaysia",
+      "people": [
+        {
+          "name": "Licensing Officer",
+          "count": 21
+        },
+        {
+          "name": "Executive",
+          "count": 7
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 291
+        },
+        {
+          "name": "technology",
+          "count": 242
+        },
+        {
+          "name": "finance",
+          "count": 130
+        },
+        {
+          "name": "education",
+          "count": 125
+        },
+        {
+          "name": "agency",
+          "count": 109
+        },
+        {
+          "name": "healthcare",
+          "count": 76
+        },
+        {
+          "name": "real_estate",
+          "count": 41
+        },
+        {
+          "name": "legal",
+          "count": 32
+        }
+      ]
+    },
+    "MZ": {
+      "name": "Mozambique",
+      "people": [],
+      "companies": [
+        {
+          "name": "technology",
+          "count": 7
+        }
+      ]
+    },
+    "NG": {
+      "name": "Nigeria",
+      "people": [],
+      "companies": [
+        {
+          "name": "technology",
+          "count": 185
+        },
+        {
+          "name": "ecommerce",
+          "count": 158
+        },
+        {
+          "name": "education",
+          "count": 79
+        },
+        {
+          "name": "agency",
+          "count": 57
+        },
+        {
+          "name": "finance",
+          "count": 30
+        },
+        {
+          "name": "healthcare",
+          "count": 28
+        },
+        {
+          "name": "real_estate",
+          "count": 19
+        },
+        {
+          "name": "legal",
+          "count": 12
+        }
+      ]
+    },
+    "NI": {
+      "name": "Nicaragua",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 5
+        }
+      ]
+    },
+    "NL": {
+      "name": "Netherlands",
+      "people": [
+        {
+          "name": "Account Manager",
+          "count": 24
+        },
+        {
+          "name": "Project Manager",
+          "count": 20
+        },
+        {
+          "name": "Directeur",
+          "count": 18
+        },
+        {
+          "name": "Managing Director",
+          "count": 10
+        },
+        {
+          "name": "Partner",
+          "count": 10
+        },
+        {
+          "name": "Managing Partner",
+          "count": 8
+        },
+        {
+          "name": "press officer",
+          "count": 7
+        },
+        {
+          "name": "Owner",
+          "count": 6
+        },
+        {
+          "name": "Business Development Manager",
+          "count": 6
+        },
+        {
+          "name": "Advocaat - partner",
+          "count": 6
+        },
+        {
+          "name": "Architect",
+          "count": 6
+        },
+        {
+          "name": "Sales Manager",
+          "count": 6
+        },
+        {
+          "name": "Area Sales Manager",
           "count": 5
         },
         {
-          "name": "Digital Marketing Specialist",
+          "name": "Commercieel directeur",
           "count": 5
+        },
+        {
+          "name": "Executive Assistant",
+          "count": 5
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 2693
+        },
+        {
+          "name": "technology",
+          "count": 1225
+        },
+        {
+          "name": "agency",
+          "count": 318
+        },
+        {
+          "name": "education",
+          "count": 304
+        },
+        {
+          "name": "healthcare",
+          "count": 60
+        },
+        {
+          "name": "finance",
+          "count": 48
+        },
+        {
+          "name": "legal",
+          "count": 38
+        },
+        {
+          "name": "real_estate",
+          "count": 23
+        },
+        {
+          "name": "Marketing And Advertising",
+          "count": 6
+        }
+      ]
+    },
+    "NO": {
+      "name": "Norway",
+      "people": [
+        {
+          "name": "CEO",
+          "count": 36
+        },
+        {
+          "name": "Project Manager",
+          "count": 26
+        },
+        {
+          "name": "Senior Project Manager",
+          "count": 26
+        },
+        {
+          "name": "Department Manager",
+          "count": 21
+        },
+        {
+          "name": "Project Consultants Manager",
+          "count": 21
+        },
+        {
+          "name": "Sales Manager",
+          "count": 19
+        },
+        {
+          "name": "Managing Director",
+          "count": 17
+        },
+        {
+          "name": "Partner",
+          "count": 17
+        },
+        {
+          "name": "Research Professor",
+          "count": 17
+        },
+        {
+          "name": "General Manager",
+          "count": 15
+        },
+        {
+          "name": "Senior Architect",
+          "count": 15
+        },
+        {
+          "name": "Project Architect",
+          "count": 11
+        },
+        {
+          "name": "Architect",
+          "count": 10
+        },
+        {
+          "name": "Area Sales Manager",
+          "count": 10
+        },
+        {
+          "name": "CFO",
+          "count": 10
+        },
+        {
+          "name": "Key Account Manager",
+          "count": 9
+        },
+        {
+          "name": "PROJECT MANAGER WARRANTY",
+          "count": 9
+        },
+        {
+          "name": "Team leader and Senior Project Manager",
+          "count": 9
+        },
+        {
+          "name": "ADVISOR",
+          "count": 7
+        },
+        {
+          "name": "Chief Executive Officer",
+          "count": 7
+        },
+        {
+          "name": "Chief Financial Officer",
+          "count": 7
+        },
+        {
+          "name": "Director",
+          "count": 7
+        },
+        {
+          "name": "Operations Manager",
+          "count": 7
+        },
+        {
+          "name": "Production Manager",
+          "count": 7
+        },
+        {
+          "name": "Area Sales Manager Norway",
+          "count": 6
+        },
+        {
+          "name": "CTO",
+          "count": 6
+        },
+        {
+          "name": "Procurement Manager",
+          "count": 6
+        },
+        {
+          "name": "Producer",
+          "count": 6
+        },
+        {
+          "name": "Project leader",
+          "count": 6
+        },
+        {
+          "name": "SERVICE MANAGER COOLING & ENERGY",
+          "count": 6
+        },
+        {
+          "name": "Sales Engineer",
+          "count": 6
+        },
+        {
+          "name": "Senior Portfolio Manager",
+          "count": 6
+        },
+        {
+          "name": "Finance Manager",
+          "count": 5
+        },
+        {
+          "name": "HR Manager",
+          "count": 5
+        },
+        {
+          "name": "Head of Administration",
+          "count": 5
+        },
+        {
+          "name": "Manager Assembly and Test",
+          "count": 5
+        },
+        {
+          "name": "Manager Field Service and Commissioning",
+          "count": 5
+        },
+        {
+          "name": "Manager Modifications and upgrades",
+          "count": 5
+        },
+        {
+          "name": "Manager Service Center Tananger",
+          "count": 5
+        },
+        {
+          "name": "Project Engineer",
+          "count": 5
+        },
+        {
+          "name": "Sales Director APAC",
+          "count": 5
+        },
+        {
+          "name": "Sales Director Americas",
+          "count": 5
+        },
+        {
+          "name": "Sales Director Europe & Middle East",
+          "count": 5
+        },
+        {
+          "name": "Sales Director Wind",
+          "count": 5
+        },
+        {
+          "name": "Sales Manager Spares",
+          "count": 5
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 463
+        },
+        {
+          "name": "technology",
+          "count": 275
+        },
+        {
+          "name": "agency",
+          "count": 53
+        },
+        {
+          "name": "education",
+          "count": 30
+        },
+        {
+          "name": "healthcare",
+          "count": 18
+        },
+        {
+          "name": "finance",
+          "count": 17
+        },
+        {
+          "name": "legal",
+          "count": 8
+        }
+      ]
+    },
+    "NP": {
+      "name": "Nepal",
+      "people": [],
+      "companies": [
+        {
+          "name": "technology",
+          "count": 92
+        },
+        {
+          "name": "education",
+          "count": 48
+        },
+        {
+          "name": "ecommerce",
+          "count": 47
+        },
+        {
+          "name": "agency",
+          "count": 36
+        },
+        {
+          "name": "healthcare",
+          "count": 18
+        },
+        {
+          "name": "finance",
+          "count": 11
+        },
+        {
+          "name": "legal",
+          "count": 7
+        }
+      ]
+    },
+    "NZ": {
+      "name": "New Zealand",
+      "people": [
+        {
+          "name": "Partner",
+          "count": 16
+        },
+        {
+          "name": "General Manager",
+          "count": 8
+        },
+        {
+          "name": "President",
+          "count": 8
+        },
+        {
+          "name": "Director",
+          "count": 7
+        },
+        {
+          "name": "Managing Director",
+          "count": 6
+        },
+        {
+          "name": "Property Manager",
+          "count": 6
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 381
+        },
+        {
+          "name": "technology",
+          "count": 147
+        },
+        {
+          "name": "agency",
+          "count": 126
+        },
+        {
+          "name": "education",
+          "count": 113
+        },
+        {
+          "name": "healthcare",
+          "count": 67
+        },
+        {
+          "name": "real_estate",
+          "count": 43
+        },
+        {
+          "name": "finance",
+          "count": 31
+        },
+        {
+          "name": "legal",
+          "count": 27
+        }
+      ]
+    },
+    "OM": {
+      "name": "Oman",
+      "people": [],
+      "companies": [
+        {
+          "name": "technology",
+          "count": 21
+        },
+        {
+          "name": "ecommerce",
+          "count": 18
+        },
+        {
+          "name": "finance",
+          "count": 10
+        },
+        {
+          "name": "education",
+          "count": 7
+        },
+        {
+          "name": "healthcare",
+          "count": 7
+        },
+        {
+          "name": "real_estate",
+          "count": 5
+        }
+      ]
+    },
+    "PA": {
+      "name": "Panama",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 56
+        },
+        {
+          "name": "technology",
+          "count": 15
+        },
+        {
+          "name": "agency",
+          "count": 12
+        },
+        {
+          "name": "real_estate",
+          "count": 8
+        }
+      ]
+    },
+    "PE": {
+      "name": "Peru",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 135
+        },
+        {
+          "name": "technology",
+          "count": 51
+        },
+        {
+          "name": "agency",
+          "count": 19
+        },
+        {
+          "name": "education",
+          "count": 9
+        },
+        {
+          "name": "legal",
+          "count": 6
+        }
+      ]
+    },
+    "PF": {
+      "name": "French Polynesia",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 11
+        },
+        {
+          "name": "agency",
+          "count": 5
+        }
+      ]
+    },
+    "PH": {
+      "name": "Philippines",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 126
+        },
+        {
+          "name": "technology",
+          "count": 103
+        },
+        {
+          "name": "education",
+          "count": 77
+        },
+        {
+          "name": "agency",
+          "count": 37
+        },
+        {
+          "name": "real_estate",
+          "count": 26
+        },
+        {
+          "name": "healthcare",
+          "count": 17
+        },
+        {
+          "name": "finance",
+          "count": 13
+        },
+        {
+          "name": "legal",
+          "count": 11
+        }
+      ]
+    },
+    "PK": {
+      "name": "Pakistan",
+      "people": [
+        {
+          "name": "Manager",
+          "count": 17
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 514
+        },
+        {
+          "name": "technology",
+          "count": 306
+        },
+        {
+          "name": "education",
+          "count": 127
+        },
+        {
+          "name": "agency",
+          "count": 68
+        },
+        {
+          "name": "healthcare",
+          "count": 42
+        },
+        {
+          "name": "finance",
+          "count": 23
+        },
+        {
+          "name": "real_estate",
+          "count": 22
+        },
+        {
+          "name": "legal",
+          "count": 15
+        }
+      ]
+    },
+    "PL": {
+      "name": "Poland",
+      "people": [
+        {
+          "name": "Team Manager",
+          "count": 74
+        },
+        {
+          "name": "Team Leader",
+          "count": 34
+        },
+        {
+          "name": "Content Marketing Specialist",
+          "count": 24
+        },
+        {
+          "name": "Project Manager",
+          "count": 22
+        },
+        {
+          "name": "Business Development Manager",
+          "count": 15
+        },
+        {
+          "name": "Key Account Manager",
+          "count": 14
+        },
+        {
+          "name": "Influencer Marketing Specialist",
+          "count": 12
+        },
+        {
+          "name": "Sales Manager",
+          "count": 10
+        },
+        {
+          "name": "Junior Content Marketing Specialist",
+          "count": 8
+        },
+        {
+          "name": "Area Sales Manager",
+          "count": 7
+        },
+        {
+          "name": "Sales Specialist",
+          "count": 7
+        },
+        {
+          "name": "HR Manager",
+          "count": 6
+        },
+        {
+          "name": "Key Account Manager Poland (segment prefabrykacji, przemysłu",
+          "count": 6
+        },
+        {
+          "name": "Managing Director",
+          "count": 6
         },
         {
           "name": "Manager",
+          "count": 6
+        },
+        {
+          "name": "New Business Manager",
+          "count": 6
+        },
+        {
+          "name": "New Business Specialist",
+          "count": 6
+        },
+        {
+          "name": "Senior Content Marketing Specialist",
+          "count": 6
+        },
+        {
+          "name": "Senior Key Account Engineer",
+          "count": 6
+        },
+        {
+          "name": "Travel Specialist",
+          "count": 6
+        },
+        {
+          "name": "Account Manager",
           "count": 5
         },
         {
-          "name": "Marketing Consultant",
+          "name": "CEO",
           "count": 5
         },
         {
-          "name": "Quantity Surveyor",
+          "name": "Chief Accountant",
           "count": 5
+        },
+        {
+          "name": "Director",
+          "count": 5
+        },
+        {
+          "name": "HR Business Partner",
+          "count": 5
+        },
+        {
+          "name": "Marketing Manager",
+          "count": 5
+        },
+        {
+          "name": "Product Manager",
+          "count": 5
+        },
+        {
+          "name": "Technical Manager",
+          "count": 5
+        },
+        {
+          "name": "Vice President",
+          "count": 5
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 1102
+        },
+        {
+          "name": "technology",
+          "count": 378
+        },
+        {
+          "name": "agency",
+          "count": 227
+        },
+        {
+          "name": "healthcare",
+          "count": 38
+        },
+        {
+          "name": "education",
+          "count": 34
+        },
+        {
+          "name": "real_estate",
+          "count": 22
+        },
+        {
+          "name": "finance",
+          "count": 20
+        },
+        {
+          "name": "legal",
+          "count": 19
         }
       ]
     },
     "PR": {
       "name": "Puerto Rico",
-      "companies": [
-        {
-          "name": "Business Services",
-          "count": 104
-        },
-        {
-          "name": "Real Estate & Construction",
-          "count": 29
-        },
-        {
-          "name": "Retail",
-          "count": 28
-        },
-        {
-          "name": "Manufacturing",
-          "count": 27
-        },
-        {
-          "name": "Financial Services",
-          "count": 20
-        },
-        {
-          "name": "Healthcare",
-          "count": 19
-        },
-        {
-          "name": "Computers & Electronics",
-          "count": 17
-        },
-        {
-          "name": "Travel, Recreation, and Leisure",
-          "count": 17
-        },
-        {
-          "name": "Education",
-          "count": 16
-        },
-        {
-          "name": "Media & Entertainment",
-          "count": 16
-        },
-        {
-          "name": "Consumer Services",
-          "count": 12
-        },
-        {
-          "name": "Telecommunications",
-          "count": 10
-        },
-        {
-          "name": "Software & Internet",
-          "count": 6
-        },
-        {
-          "name": "Transportation & Storage",
-          "count": 6
-        },
-        {
-          "name": "Wholesale & Distribution",
-          "count": 5
-        },
-        {
-          "name": "ecommerce",
-          "count": 5
-        }
-      ],
       "people": [
         {
           "name": "Owner",
@@ -1180,572 +6205,176 @@
           "name": "Vice President-marketing",
           "count": 5
         }
-      ]
-    },
-    "DE": {
-      "name": "Germany",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 440
-        },
-        {
-          "name": "ecommerce",
-          "count": 240
-        },
-        {
-          "name": "education",
-          "count": 48
-        },
-        {
-          "name": "agency",
-          "count": 36
-        },
-        {
-          "name": "finance",
-          "count": 16
-        },
-        {
-          "name": "healthcare",
-          "count": 8
-        },
-        {
-          "name": "legal",
-          "count": 7
-        },
-        {
-          "name": "Information Technology And Services",
-          "count": 6
-        }
       ],
-      "people": [
-        {
-          "name": "Project Manager",
-          "count": 6
-        }
-      ]
-    },
-    "AU": {
-      "name": "Australia",
       "companies": [
         {
-          "name": "ecommerce",
-          "count": 135
-        },
-        {
-          "name": "technology",
-          "count": 130
-        },
-        {
-          "name": "Financial Services",
-          "count": 109
-        },
-        {
-          "name": "education",
-          "count": 70
-        },
-        {
-          "name": "agency",
-          "count": 38
-        },
-        {
-          "name": "finance",
-          "count": 25
-        },
-        {
-          "name": "Renewables & Environment",
-          "count": 24
-        },
-        {
-          "name": "Marketing And Advertising",
-          "count": 21
-        },
-        {
-          "name": "Professional Training & Coaching",
-          "count": 21
-        },
-        {
-          "name": "real_estate",
-          "count": 14
-        },
-        {
-          "name": "healthcare",
-          "count": 13
-        },
-        {
-          "name": "Banking",
-          "count": 12
-        },
-        {
-          "name": "Hospitality",
-          "count": 11
-        },
-        {
-          "name": "legal",
-          "count": 11
-        },
-        {
-          "name": "Health, Wellness And Fitness",
-          "count": 8
-        },
-        {
-          "name": "Internet",
-          "count": 6
-        },
-        {
-          "name": "Law Practice",
-          "count": 6
-        },
-        {
-          "name": "Information Technology And Services",
-          "count": 5
-        },
-        {
-          "name": "Restaurants",
-          "count": 5
-        }
-      ],
-      "people": [
-        {
-          "name": "Mortgage Broker",
-          "count": 33
-        },
-        {
-          "name": "Owner",
-          "count": 28
-        },
-        {
-          "name": "Director",
-          "count": 15
-        },
-        {
-          "name": "Managing Director",
-          "count": 15
-        },
-        {
-          "name": "Business Owner",
-          "count": 7
-        },
-        {
-          "name": "Business Development Manager",
-          "count": 6
-        },
-        {
-          "name": "Vice President",
-          "count": 5
-        },
-        {
-          "name": "Senior Mortgage Broker",
-          "count": 5
-        }
-      ]
-    },
-    "NL": {
-      "name": "Netherlands",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 146
+          "name": "Business Services",
+          "count": 104
         },
         {
           "name": "ecommerce",
-          "count": 136
+          "count": 83
         },
         {
-          "name": "education",
-          "count": 40
-        },
-        {
-          "name": "agency",
-          "count": 15
-        },
-        {
-          "name": "Marketing And Advertising",
-          "count": 6
-        }
-      ],
-      "people": [
-        {
-          "name": "Project Manager",
-          "count": 7
-        },
-        {
-          "name": "Owner",
-          "count": 6
-        }
-      ]
-    },
-    "FR": {
-      "name": "France",
-      "companies": [
-        {
-          "name": "ecommerce",
-          "count": 147
-        },
-        {
-          "name": "technology",
-          "count": 116
-        },
-        {
-          "name": "agency",
-          "count": 24
-        },
-        {
-          "name": "education",
-          "count": 13
-        }
-      ],
-      "people": []
-    },
-    "IT": {
-      "name": "Italy",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 141
-        },
-        {
-          "name": "ecommerce",
-          "count": 106
-        },
-        {
-          "name": "agency",
-          "count": 33
-        },
-        {
-          "name": "education",
-          "count": 18
-        }
-      ],
-      "people": []
-    },
-    "ES": {
-      "name": "Spain",
-      "companies": [
-        {
-          "name": "ecommerce",
-          "count": 123
-        },
-        {
-          "name": "technology",
-          "count": 112
-        },
-        {
-          "name": "education",
-          "count": 10
-        },
-        {
-          "name": "agency",
-          "count": 9
-        }
-      ],
-      "people": []
-    },
-    "FI": {
-      "name": "Finland",
-      "companies": [
-        {
-          "name": "ecommerce",
-          "count": 63
+          "name": "Healthcare",
+          "count": 32
         },
         {
           "name": "technology",
           "count": 32
         },
         {
-          "name": "education",
-          "count": 9
-        }
-      ],
-      "people": [
-        {
-          "name": "senior Researcher",
-          "count": 41
+          "name": "Real Estate & Construction",
+          "count": 29
         },
         {
-          "name": "Specialist",
-          "count": 15
+          "name": "Retail",
+          "count": 28
         },
         {
-          "name": "Communications Specialist",
-          "count": 13
+          "name": "Manufacturing",
+          "count": 27
         },
         {
-          "name": "principal Researcher",
-          "count": 9
+          "name": "Education",
+          "count": 26
         },
         {
-          "name": "Application specialist",
-          "count": 8
+          "name": "Financial Services",
+          "count": 20
         },
         {
-          "name": "Director",
-          "count": 8
+          "name": "Computers & Electronics",
+          "count": 17
         },
         {
-          "name": "head of Section",
-          "count": 7
+          "name": "Travel, Recreation, and Leisure",
+          "count": 17
         },
         {
-          "name": "CEO",
-          "count": 6
-        },
-        {
-          "name": "Project Manager",
-          "count": 6
-        },
-        {
-          "name": "Project Consultant",
-          "count": 5
-        },
-        {
-          "name": "Project Manager, Regenerative Agriculture",
-          "count": 5
-        },
-        {
-          "name": "Researcher",
-          "count": 5
-        }
-      ]
-    },
-    "SE": {
-      "name": "Sweden",
-      "companies": [
-        {
-          "name": "ecommerce",
-          "count": 81
-        },
-        {
-          "name": "technology",
-          "count": 57
-        },
-        {
-          "name": "education",
-          "count": 12
-        },
-        {
-          "name": "agency",
-          "count": 10
-        }
-      ],
-      "people": [
-        {
-          "name": "Project Manager",
-          "count": 18
-        },
-        {
-          "name": "Associate Consultant",
-          "count": 11
-        },
-        {
-          "name": "CEO",
-          "count": 5
-        }
-      ]
-    },
-    "CH": {
-      "name": "Switzerland",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 92
-        },
-        {
-          "name": "ecommerce",
-          "count": 49
-        },
-        {
-          "name": "education",
+          "name": "Media & Entertainment",
           "count": 16
         },
         {
-          "name": "finance",
-          "count": 7
-        },
-        {
           "name": "agency",
-          "count": 5
-        }
-      ],
-      "people": []
-    },
-    "VN": {
-      "name": "Vietnam",
-      "companies": [
-        {
-          "name": "ecommerce",
-          "count": 82
+          "count": 14
         },
         {
-          "name": "technology",
-          "count": 48
-        },
-        {
-          "name": "agency",
+          "name": "Consumer Services",
           "count": 12
         },
         {
-          "name": "education",
-          "count": 6
-        }
-      ],
-      "people": []
-    },
-    "AE": {
-      "name": "United Arab Emirates",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 66
-        },
-        {
-          "name": "ecommerce",
-          "count": 23
-        },
-        {
-          "name": "agency",
-          "count": 13
-        },
-        {
-          "name": "education",
-          "count": 11
+          "name": "Telecommunications",
+          "count": 10
         },
         {
           "name": "real_estate",
-          "count": 10
-        },
-        {
-          "name": "finance",
-          "count": 8
-        },
-        {
-          "name": "healthcare",
-          "count": 7
-        }
-      ],
-      "people": []
-    },
-    "ID": {
-      "name": "Indonesia",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 70
-        },
-        {
-          "name": "ecommerce",
-          "count": 45
-        },
-        {
-          "name": "education",
-          "count": 10
-        },
-        {
-          "name": "agency",
-          "count": 7
-        },
-        {
-          "name": "finance",
-          "count": 6
-        }
-      ],
-      "people": []
-    },
-    "DK": {
-      "name": "Denmark",
-      "companies": [
-        {
-          "name": "ecommerce",
-          "count": 75
-        },
-        {
-          "name": "technology",
-          "count": 46
-        },
-        {
-          "name": "agency",
-          "count": 7
-        }
-      ],
-      "people": []
-    },
-    "AT": {
-      "name": "Austria",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 58
-        },
-        {
-          "name": "ecommerce",
-          "count": 54
-        },
-        {
-          "name": "agency",
-          "count": 7
-        },
-        {
-          "name": "education",
-          "count": 7
-        }
-      ],
-      "people": []
-    },
-    "BE": {
-      "name": "Belgium",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 53
-        },
-        {
-          "name": "ecommerce",
-          "count": 25
-        },
-        {
-          "name": "education",
-          "count": 11
-        },
-        {
-          "name": "agency",
           "count": 9
-        }
-      ],
-      "people": [
+        },
         {
-          "name": "Researcher",
-          "count": 27
+          "name": "Transportation & Storage",
+          "count": 6
+        },
+        {
+          "name": "Software & Internet",
+          "count": 6
+        },
+        {
+          "name": "legal",
+          "count": 6
+        },
+        {
+          "name": "Wholesale & Distribution",
+          "count": 5
         }
       ]
     },
-    "BR": {
-      "name": "Brazil",
+    "PS": {
+      "name": "Palestinian Territories",
+      "people": [],
       "companies": [
         {
-          "name": "technology",
-          "count": 73
+          "name": "education",
+          "count": 5
+        }
+      ]
+    },
+    "PT": {
+      "name": "Portugal",
+      "people": [
+        {
+          "name": "Senior Content & Programme Manager",
+          "count": 8
         },
         {
-          "name": "ecommerce",
-          "count": 40
-        },
-        {
-          "name": "agency",
+          "name": "Marketing Manager",
           "count": 5
         }
       ],
-      "people": []
-    },
-    "SG": {
-      "name": "Singapore",
       "companies": [
         {
-          "name": "technology",
-          "count": 48
+          "name": "ecommerce",
+          "count": 293
         },
         {
+          "name": "technology",
+          "count": 134
+        },
+        {
+          "name": "agency",
+          "count": 61
+        },
+        {
+          "name": "real_estate",
+          "count": 28
+        },
+        {
+          "name": "education",
+          "count": 26
+        },
+        {
+          "name": "healthcare",
+          "count": 20
+        },
+        {
+          "name": "finance",
+          "count": 9
+        },
+        {
+          "name": "legal",
+          "count": 7
+        }
+      ]
+    },
+    "PY": {
+      "name": "Paraguay",
+      "people": [],
+      "companies": [
+        {
           "name": "ecommerce",
-          "count": 27
+          "count": 13
+        },
+        {
+          "name": "technology",
+          "count": 9
+        }
+      ]
+    },
+    "QA": {
+      "name": "Qatar",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 52
+        },
+        {
+          "name": "finance",
+          "count": 24
+        },
+        {
+          "name": "technology",
+          "count": 23
         },
         {
           "name": "education",
@@ -1753,316 +6382,888 @@
         },
         {
           "name": "agency",
-          "count": 9
-        },
-        {
-          "name": "finance",
-          "count": 8
+          "count": 10
         },
         {
           "name": "healthcare",
-          "count": 5
-        }
-      ],
-      "people": []
-    },
-    "RU": {
-      "name": "Russia",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 60
-        },
-        {
-          "name": "ecommerce",
-          "count": 35
-        },
-        {
-          "name": "education",
           "count": 8
-        },
-        {
-          "name": "agency",
-          "count": 5
-        }
-      ],
-      "people": []
-    },
-    "NO": {
-      "name": "Norway",
-      "companies": [
-        {
-          "name": "ecommerce",
-          "count": 34
-        },
-        {
-          "name": "technology",
-          "count": 34
-        }
-      ],
-      "people": [
-        {
-          "name": "Project Architect",
-          "count": 11
-        },
-        {
-          "name": "Senior Architect",
-          "count": 8
-        },
-        {
-          "name": "Senior Project Manager",
-          "count": 8
-        },
-        {
-          "name": "Project Manager",
-          "count": 6
         }
       ]
     },
-    "IE": {
-      "name": "Ireland",
+    "RE": {
+      "name": "Réunion",
+      "people": [],
       "companies": [
         {
           "name": "ecommerce",
+          "count": 10
+        }
+      ]
+    },
+    "RO": {
+      "name": "Romania",
+      "people": [
+        {
+          "name": "Associate | SCA Artenie, Secrieru & Partners",
+          "count": 7
+        },
+        {
+          "name": "Senior Associate | SCA Artenie, Secrieru & Partners",
+          "count": 5
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 451
+        },
+        {
+          "name": "technology",
+          "count": 238
+        },
+        {
+          "name": "agency",
+          "count": 79
+        },
+        {
+          "name": "healthcare",
+          "count": 40
+        },
+        {
+          "name": "education",
           "count": 32
         },
         {
-          "name": "technology",
-          "count": 28
+          "name": "finance",
+          "count": 13
         },
         {
-          "name": "education",
-          "count": 24
+          "name": "real_estate",
+          "count": 8
+        },
+        {
+          "name": "legal",
+          "count": 7
+        }
+      ]
+    },
+    "RS": {
+      "name": "Serbia",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 185
+        },
+        {
+          "name": "technology",
+          "count": 39
         },
         {
           "name": "agency",
-          "count": 5
-        },
-        {
-          "name": "finance",
-          "count": 5
-        },
-        {
-          "name": "healthcare",
-          "count": 5
-        }
-      ],
-      "people": []
-    },
-    "PL": {
-      "name": "Poland",
-      "companies": [
-        {
-          "name": "ecommerce",
-          "count": 52
-        },
-        {
-          "name": "technology",
-          "count": 40
-        }
-      ],
-      "people": []
-    },
-    "ZA": {
-      "name": "South Africa",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 33
-        },
-        {
-          "name": "ecommerce",
-          "count": 22
+          "count": 25
         },
         {
           "name": "education",
-          "count": 11
+          "count": 9
+        }
+      ]
+    },
+    "RU": {
+      "name": "Russia",
+      "people": [
+        {
+          "name": "Sales Manager",
+          "count": 5
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 602
+        },
+        {
+          "name": "technology",
+          "count": 248
+        },
+        {
+          "name": "agency",
+          "count": 74
+        },
+        {
+          "name": "education",
+          "count": 30
         },
         {
           "name": "healthcare",
-          "count": 11
+          "count": 25
+        },
+        {
+          "name": "finance",
+          "count": 7
         }
-      ],
+      ]
+    },
+    "RW": {
+      "name": "Rwanda",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 13
+        },
+        {
+          "name": "technology",
+          "count": 11
+        },
+        {
+          "name": "education",
+          "count": 7
+        },
+        {
+          "name": "legal",
+          "count": 5
+        }
+      ]
+    },
+    "SA": {
+      "name": "Saudi Arabia",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 106
+        },
+        {
+          "name": "technology",
+          "count": 106
+        },
+        {
+          "name": "finance",
+          "count": 33
+        },
+        {
+          "name": "agency",
+          "count": 23
+        },
+        {
+          "name": "education",
+          "count": 17
+        },
+        {
+          "name": "healthcare",
+          "count": 10
+        },
+        {
+          "name": "legal",
+          "count": 6
+        },
+        {
+          "name": "real_estate",
+          "count": 6
+        }
+      ]
+    },
+    "SC": {
+      "name": "Seychelles",
+      "people": [],
+      "companies": [
+        {
+          "name": "finance",
+          "count": 8
+        },
+        {
+          "name": "technology",
+          "count": 5
+        }
+      ]
+    },
+    "SE": {
+      "name": "Sweden",
       "people": [
         {
-          "name": "Director",
+          "name": "Project Manager",
+          "count": 95
+        },
+        {
+          "name": "CEO",
+          "count": 61
+        },
+        {
+          "name": "Environmental engineer",
+          "count": 18
+        },
+        {
+          "name": "CFO",
+          "count": 17
+        },
+        {
+          "name": "Sales Manager",
+          "count": 16
+        },
+        {
+          "name": "Managing Director",
+          "count": 12
+        },
+        {
+          "name": "Programmer",
+          "count": 12
+        },
+        {
+          "name": "Associate Consultant",
+          "count": 11
+        },
+        {
+          "name": "Design Engineer",
+          "count": 11
+        },
+        {
+          "name": "Marketing Manager",
+          "count": 11
+        },
+        {
+          "name": "Account Manager",
+          "count": 9
+        },
+        {
+          "name": "Area Sales Manager",
+          "count": 8
+        },
+        {
+          "name": "Area Sales Manager Sweden",
+          "count": 8
+        },
+        {
+          "name": "Business developer",
+          "count": 8
+        },
+        {
+          "name": "Senior Advisor",
+          "count": 8
+        },
+        {
+          "name": "Production Manager",
+          "count": 7
+        },
+        {
+          "name": "SENIOR CONSULTANT",
+          "count": 7
+        },
+        {
+          "name": "Sales Coordinator",
+          "count": 7
+        },
+        {
+          "name": "Assistant Project Manager",
+          "count": 6
+        },
+        {
+          "name": "COO",
+          "count": 6
+        },
+        {
+          "name": "Head of Sales",
+          "count": 6
+        },
+        {
+          "name": "Head of Communications",
+          "count": 6
+        },
+        {
+          "name": "Area Sales Manager - Stockholm & Sweden North",
+          "count": 5
+        },
+        {
+          "name": "Area Sales Manager - Sweden South",
+          "count": 5
+        },
+        {
+          "name": "CTO",
+          "count": 5
+        },
+        {
+          "name": "Communications Manager",
+          "count": 5
+        },
+        {
+          "name": "Customer Service Manager",
+          "count": 5
+        },
+        {
+          "name": "Head of Shareholder Relations",
+          "count": 5
+        },
+        {
+          "name": "Key Account Manager",
+          "count": 5
+        },
+        {
+          "name": "Marketing Director",
+          "count": 5
+        },
+        {
+          "name": "Office manager",
+          "count": 5
+        },
+        {
+          "name": "Producer",
+          "count": 5
+        },
+        {
+          "name": "Sales Director",
+          "count": 5
+        },
+        {
+          "name": "Senior automation engineer",
+          "count": 5
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 726
+        },
+        {
+          "name": "technology",
+          "count": 358
+        },
+        {
+          "name": "agency",
+          "count": 117
+        },
+        {
+          "name": "education",
+          "count": 48
+        },
+        {
+          "name": "healthcare",
+          "count": 30
+        },
+        {
+          "name": "real_estate",
+          "count": 16
+        },
+        {
+          "name": "finance",
+          "count": 15
+        },
+        {
+          "name": "Electric vehicle charging station",
+          "count": 8
+        },
+        {
+          "name": "legal",
           "count": 8
         }
       ]
     },
-    "JP": {
-      "name": "Japan",
+    "SG": {
+      "name": "Singapore",
+      "people": [
+        {
+          "name": "General Manager",
+          "count": 7
+        },
+        {
+          "name": "Managing Director",
+          "count": 5
+        },
+        {
+          "name": "Regional Sales Manager",
+          "count": 5
+        }
+      ],
       "companies": [
         {
-          "name": "technology",
-          "count": 35
-        },
-        {
           "name": "ecommerce",
-          "count": 28
+          "count": 540
         },
         {
-          "name": "agency",
-          "count": 14
+          "name": "technology",
+          "count": 267
         },
         {
           "name": "education",
+          "count": 133
+        },
+        {
+          "name": "agency",
+          "count": 116
+        },
+        {
+          "name": "healthcare",
+          "count": 62
+        },
+        {
+          "name": "finance",
+          "count": 44
+        },
+        {
+          "name": "real_estate",
+          "count": 44
+        },
+        {
+          "name": "legal",
+          "count": 18
+        }
+      ]
+    },
+    "SI": {
+      "name": "Slovenia",
+      "people": [
+        {
+          "name": "Head of Corporate Communications",
           "count": 6
         }
       ],
-      "people": []
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 143
+        },
+        {
+          "name": "technology",
+          "count": 44
+        },
+        {
+          "name": "agency",
+          "count": 19
+        },
+        {
+          "name": "education",
+          "count": 7
+        }
+      ]
     },
-    "PK": {
-      "name": "Pakistan",
+    "SK": {
+      "name": "Slovakia",
+      "people": [
+        {
+          "name": "Project Manager",
+          "count": 12
+        },
+        {
+          "name": "Senior Consultant",
+          "count": 5
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 226
+        },
+        {
+          "name": "technology",
+          "count": 73
+        },
+        {
+          "name": "agency",
+          "count": 31
+        },
+        {
+          "name": "education",
+          "count": 12
+        },
+        {
+          "name": "finance",
+          "count": 6
+        },
+        {
+          "name": "real_estate",
+          "count": 5
+        },
+        {
+          "name": "healthcare",
+          "count": 5
+        }
+      ]
+    },
+    "SN": {
+      "name": "Senegal",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 19
+        },
+        {
+          "name": "agency",
+          "count": 5
+        }
+      ]
+    },
+    "SO": {
+      "name": "Somalia",
+      "people": [],
       "companies": [
         {
           "name": "technology",
-          "count": 35
+          "count": 10
         },
+        {
+          "name": "education",
+          "count": 9
+        },
+        {
+          "name": "ecommerce",
+          "count": 5
+        }
+      ]
+    },
+    "SV": {
+      "name": "El Salvador",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 12
+        }
+      ]
+    },
+    "SY": {
+      "name": "Syria",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 8
+        }
+      ]
+    },
+    "TH": {
+      "name": "Thailand",
+      "people": [],
+      "companies": [
+        {
+          "name": "technology",
+          "count": 232
+        },
+        {
+          "name": "ecommerce",
+          "count": 213
+        },
+        {
+          "name": "healthcare",
+          "count": 57
+        },
+        {
+          "name": "agency",
+          "count": 57
+        },
+        {
+          "name": "education",
+          "count": 54
+        },
+        {
+          "name": "real_estate",
+          "count": 40
+        },
+        {
+          "name": "finance",
+          "count": 24
+        },
+        {
+          "name": "legal",
+          "count": 10
+        }
+      ]
+    },
+    "TN": {
+      "name": "Tunisia",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 39
+        },
+        {
+          "name": "technology",
+          "count": 23
+        },
+        {
+          "name": "agency",
+          "count": 8
+        },
+        {
+          "name": "education",
+          "count": 5
+        }
+      ]
+    },
+    "TR": {
+      "name": "Türkiye",
+      "people": [
+        {
+          "name": "Local Sales Agent",
+          "count": 6
+        },
+        {
+          "name": "Regional Manager",
+          "count": 6
+        },
+        {
+          "name": "Sales Manager",
+          "count": 5
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 477
+        },
+        {
+          "name": "technology",
+          "count": 323
+        },
+        {
+          "name": "agency",
+          "count": 72
+        },
+        {
+          "name": "healthcare",
+          "count": 66
+        },
+        {
+          "name": "education",
+          "count": 44
+        },
+        {
+          "name": "finance",
+          "count": 27
+        },
+        {
+          "name": "legal",
+          "count": 22
+        },
+        {
+          "name": "real_estate",
+          "count": 19
+        }
+      ]
+    },
+    "TT": {
+      "name": "Trinidad & Tobago",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 20
+        },
+        {
+          "name": "education",
+          "count": 7
+        },
+        {
+          "name": "technology",
+          "count": 7
+        }
+      ]
+    },
+    "TW": {
+      "name": "Taiwan",
+      "people": [
+        {
+          "name": "Deputy Director, Arizona Trade and Investment Office - Taiwan",
+          "count": 6
+        },
+        {
+          "name": "Executive Director, Arizona Trade and Investment Office - Taiwan",
+          "count": 6
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 137
+        },
+        {
+          "name": "technology",
+          "count": 134
+        },
+        {
+          "name": "healthcare",
+          "count": 25
+        },
+        {
+          "name": "education",
+          "count": 17
+        },
+        {
+          "name": "agency",
+          "count": 11
+        },
+        {
+          "name": "finance",
+          "count": 7
+        },
+        {
+          "name": "Store",
+          "count": 6
+        },
+        {
+          "name": "Electric vehicle charging station",
+          "count": 6
+        },
+        {
+          "name": "real_estate",
+          "count": 6
+        },
+        {
+          "name": "Two Wheeler Repair Shop",
+          "count": 6
+        },
+        {
+          "name": "Motor scooter dealer",
+          "count": 6
+        },
+        {
+          "name": "Manufacturer",
+          "count": 5
+        },
+        {
+          "name": "Bicycle Shop",
+          "count": 5
+        }
+      ]
+    },
+    "TZ": {
+      "name": "Tanzania",
+      "people": [],
+      "companies": [
+        {
+          "name": "technology",
+          "count": 27
+        },
+        {
+          "name": "ecommerce",
+          "count": 20
+        },
+        {
+          "name": "education",
+          "count": 15
+        },
+        {
+          "name": "healthcare",
+          "count": 6
+        },
+        {
+          "name": "agency",
+          "count": 5
+        }
+      ]
+    },
+    "UA": {
+      "name": "Ukraine",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 303
+        },
+        {
+          "name": "technology",
+          "count": 106
+        },
+        {
+          "name": "agency",
+          "count": 54
+        },
+        {
+          "name": "healthcare",
+          "count": 31
+        },
+        {
+          "name": "education",
+          "count": 29
+        },
+        {
+          "name": "legal",
+          "count": 9
+        },
+        {
+          "name": "real_estate",
+          "count": 6
+        },
+        {
+          "name": "finance",
+          "count": 5
+        }
+      ]
+    },
+    "UG": {
+      "name": "Uganda",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 44
+        },
+        {
+          "name": "technology",
+          "count": 36
+        },
+        {
+          "name": "education",
+          "count": 25
+        },
+        {
+          "name": "healthcare",
+          "count": 8
+        },
+        {
+          "name": "agency",
+          "count": 6
+        },
+        {
+          "name": "finance",
+          "count": 5
+        }
+      ]
+    },
+    "UY": {
+      "name": "Uruguay",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 37
+        },
+        {
+          "name": "technology",
+          "count": 8
+        }
+      ]
+    },
+    "UZ": {
+      "name": "Uzbekistan",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 11
+        },
+        {
+          "name": "technology",
+          "count": 6
+        }
+      ]
+    },
+    "VE": {
+      "name": "Venezuela",
+      "people": [],
+      "companies": [
         {
           "name": "ecommerce",
           "count": 27
         },
         {
-          "name": "education",
-          "count": 6
-        },
-        {
-          "name": "agency",
-          "count": 6
-        },
-        {
-          "name": "finance",
-          "count": 5
-        }
-      ],
-      "people": []
-    },
-    "TR": {
-      "name": "Türkiye",
-      "companies": [
-        {
           "name": "technology",
-          "count": 41
-        },
-        {
-          "name": "ecommerce",
-          "count": 29
-        },
-        {
-          "name": "education",
-          "count": 8
-        }
-      ],
-      "people": []
-    },
-    "CN": {
-      "name": "China",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 37
-        },
-        {
-          "name": "ecommerce",
-          "count": 32
-        },
-        {
-          "name": "agency",
-          "count": 5
-        }
-      ],
-      "people": []
-    },
-    "MY": {
-      "name": "Malaysia",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 33
-        },
-        {
-          "name": "education",
-          "count": 16
-        },
-        {
-          "name": "ecommerce",
-          "count": 15
-        },
-        {
-          "name": "finance",
           "count": 10
-        }
-      ],
-      "people": []
-    },
-    "NZ": {
-      "name": "New Zealand",
-      "companies": [
-        {
-          "name": "ecommerce",
-          "count": 28
-        },
-        {
-          "name": "technology",
-          "count": 20
-        },
-        {
-          "name": "education",
-          "count": 13
-        },
-        {
-          "name": "agency",
-          "count": 8
-        }
-      ],
-      "people": []
-    },
-    "RO": {
-      "name": "Romania",
-      "companies": [
-        {
-          "name": "ecommerce",
-          "count": 38
-        },
-        {
-          "name": "technology",
-          "count": 30
-        }
-      ],
-      "people": []
-    },
-    "IL": {
-      "name": "Israel",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 33
-        },
-        {
-          "name": "ecommerce",
-          "count": 21
-        },
-        {
-          "name": "Law Practice",
-          "count": 5
-        }
-      ],
-      "people": [
-        {
-          "name": "Owner",
-          "count": 5
         }
       ]
     },
     "VI": {
       "name": "U.S. Virgin Islands",
-      "companies": [
-        {
-          "name": "Real Estate & Construction",
-          "count": 6
-        }
-      ],
       "people": [
         {
           "name": "President",
@@ -2084,191 +7285,67 @@
           "name": "Director of Marketing",
           "count": 5
         }
-      ]
-    },
-    "GR": {
-      "name": "Greece",
+      ],
       "companies": [
         {
-          "name": "technology",
-          "count": 26
+          "name": "real_estate",
+          "count": 10
+        },
+        {
+          "name": "Real Estate & Construction",
+          "count": 6
         },
         {
           "name": "ecommerce",
-          "count": 22
+          "count": 6
         },
         {
-          "name": "education",
-          "count": 8
-        }
-      ],
-      "people": []
-    },
-    "HK": {
-      "name": "Hong Kong SAR China",
-      "companies": [
-        {
-          "name": "ecommerce",
-          "count": 22
-        },
-        {
-          "name": "technology",
-          "count": 16
-        },
-        {
-          "name": "education",
-          "count": 9
-        },
-        {
-          "name": "finance",
-          "count": 5
-        }
-      ],
-      "people": []
-    },
-    "CZ": {
-      "name": "Czechia",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 26
-        },
-        {
-          "name": "ecommerce",
-          "count": 20
-        }
-      ],
-      "people": [
-        {
-          "name": "Project Manager",
+          "name": "Healthcare",
           "count": 5
         }
       ]
     },
-    "NP": {
-      "name": "Nepal",
+    "VN": {
+      "name": "Vietnam",
+      "people": [],
       "companies": [
         {
+          "name": "ecommerce",
+          "count": 1426
+        },
+        {
           "name": "technology",
-          "count": 25
+          "count": 285
         },
         {
           "name": "agency",
-          "count": 10
-        },
-        {
-          "name": "ecommerce",
-          "count": 9
-        },
-        {
-          "name": "finance",
-          "count": 5
-        }
-      ],
-      "people": []
-    },
-    "PT": {
-      "name": "Portugal",
-      "companies": [
-        {
-          "name": "ecommerce",
-          "count": 29
-        },
-        {
-          "name": "technology",
-          "count": 19
-        }
-      ],
-      "people": []
-    },
-    "PH": {
-      "name": "Philippines",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 19
+          "count": 91
         },
         {
           "name": "education",
-          "count": 12
-        },
-        {
-          "name": "ecommerce",
-          "count": 11
+          "count": 54
         },
         {
           "name": "finance",
-          "count": 5
-        }
-      ],
-      "people": []
-    },
-    "BD": {
-      "name": "Bangladesh",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 32
+          "count": 33
         },
         {
-          "name": "ecommerce",
-          "count": 14
-        }
-      ],
-      "people": []
-    },
-    "NG": {
-      "name": "Nigeria",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 18
-        },
-        {
-          "name": "ecommerce",
-          "count": 10
-        },
-        {
-          "name": "education",
-          "count": 9
-        },
-        {
-          "name": "finance",
-          "count": 8
-        }
-      ],
-      "people": []
-    },
-    "MX": {
-      "name": "Mexico",
-      "companies": [
-        {
-          "name": "ecommerce",
-          "count": 23
-        },
-        {
-          "name": "technology",
-          "count": 16
-        }
-      ],
-      "people": []
-    },
-    "TW": {
-      "name": "Taiwan",
-      "companies": [
-        {
-          "name": "technology",
+          "name": "healthcare",
           "count": 24
         },
         {
-          "name": "ecommerce",
-          "count": 11
+          "name": "legal",
+          "count": 12
+        },
+        {
+          "name": "real_estate",
+          "count": 10
         }
-      ],
-      "people": []
+      ]
     },
-    "LT": {
-      "name": "Lithuania",
+    "XK": {
+      "name": "Kosovo",
+      "people": [],
       "companies": [
         {
           "name": "ecommerce",
@@ -2276,138 +7353,86 @@
         },
         {
           "name": "technology",
-          "count": 8
+          "count": 10
+        },
+        {
+          "name": "agency",
+          "count": 6
         }
-      ],
+      ]
+    },
+    "ZA": {
+      "name": "South Africa",
       "people": [
         {
-          "name": "Tourism and Marketing Division Project Manager",
+          "name": "Director",
+          "count": 9
+        },
+        {
+          "name": "Managing Director",
           "count": 6
         },
         {
-          "name": "Business Division Project Manager",
+          "name": "Manager",
+          "count": 5
+        }
+      ],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 286
+        },
+        {
+          "name": "technology",
+          "count": 195
+        },
+        {
+          "name": "education",
+          "count": 81
+        },
+        {
+          "name": "agency",
+          "count": 68
+        },
+        {
+          "name": "finance",
+          "count": 43
+        },
+        {
+          "name": "healthcare",
+          "count": 32
+        },
+        {
+          "name": "real_estate",
+          "count": 22
+        },
+        {
+          "name": "legal",
+          "count": 11
+        }
+      ]
+    },
+    "ZM": {
+      "name": "Zambia",
+      "people": [],
+      "companies": [
+        {
+          "name": "ecommerce",
+          "count": 11
+        },
+        {
+          "name": "technology",
+          "count": 5
+        },
+        {
+          "name": "agency",
           "count": 5
         }
       ]
     },
-    "TH": {
-      "name": "Thailand",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 18
-        },
-        {
-          "name": "ecommerce",
-          "count": 10
-        },
-        {
-          "name": "education",
-          "count": 5
-        }
-      ],
-      "people": []
-    },
-    "UA": {
-      "name": "Ukraine",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 22
-        },
-        {
-          "name": "ecommerce",
-          "count": 9
-        }
-      ],
-      "people": []
-    },
-    "HU": {
-      "name": "Hungary",
-      "companies": [
-        {
-          "name": "ecommerce",
-          "count": 18
-        },
-        {
-          "name": "technology",
-          "count": 12
-        }
-      ],
-      "people": []
-    },
-    "KR": {
-      "name": "South Korea",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 24
-        },
-        {
-          "name": "education",
-          "count": 5
-        }
-      ],
-      "people": []
-    },
-    "KE": {
-      "name": "Kenya",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 17
-        },
-        {
-          "name": "education",
-          "count": 11
-        }
-      ],
-      "people": []
-    },
-    "SA": {
-      "name": "Saudi Arabia",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 15
-        },
-        {
-          "name": "ecommerce",
-          "count": 12
-        }
-      ],
-      "people": []
-    },
-    "EG": {
-      "name": "Egypt",
-      "companies": [
-        {
-          "name": "ecommerce",
-          "count": 12
-        },
-        {
-          "name": "technology",
-          "count": 12
-        }
-      ],
-      "people": []
-    },
-    "AR": {
-      "name": "Argentina",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 14
-        },
-        {
-          "name": "ecommerce",
-          "count": 7
-        }
-      ],
-      "people": []
-    },
-    "EE": {
-      "name": "Estonia",
+    "ZW": {
+      "name": "Zimbabwe",
+      "people": [],
       "companies": [
         {
           "name": "technology",
@@ -2417,224 +7442,8 @@
           "name": "ecommerce",
           "count": 8
         }
-      ],
-      "people": []
-    },
-    "BG": {
-      "name": "Bulgaria",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 11
-        },
-        {
-          "name": "ecommerce",
-          "count": 7
-        }
-      ],
-      "people": []
-    },
-    "CL": {
-      "name": "Chile",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 13
-        },
-        {
-          "name": "ecommerce",
-          "count": 5
-        }
-      ],
-      "people": []
-    },
-    "RS": {
-      "name": "Serbia",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 11
-        },
-        {
-          "name": "ecommerce",
-          "count": 7
-        }
-      ],
-      "people": []
-    },
-    "CO": {
-      "name": "Colombia",
-      "companies": [
-        {
-          "name": "ecommerce",
-          "count": 10
-        },
-        {
-          "name": "technology",
-          "count": 6
-        }
-      ],
-      "people": []
-    },
-    "SK": {
-      "name": "Slovakia",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 9
-        },
-        {
-          "name": "ecommerce",
-          "count": 7
-        }
-      ],
-      "people": []
-    },
-    "CY": {
-      "name": "Cyprus",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 8
-        },
-        {
-          "name": "finance",
-          "count": 7
-        }
-      ],
-      "people": []
-    },
-    "LV": {
-      "name": "Latvia",
-      "companies": [
-        {
-          "name": "ecommerce",
-          "count": 7
-        },
-        {
-          "name": "technology",
-          "count": 7
-        }
-      ],
-      "people": []
-    },
-    "GH": {
-      "name": "Ghana",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 13
-        }
-      ],
-      "people": []
-    },
-    "HR": {
-      "name": "Croatia",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 12
-        }
-      ],
-      "people": []
-    },
-    "MA": {
-      "name": "Morocco",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 11
-        }
-      ],
-      "people": []
-    },
-    "IS": {
-      "name": "Iceland",
-      "companies": [
-        {
-          "name": "ecommerce",
-          "count": 5
-        },
-        {
-          "name": "technology",
-          "count": 5
-        }
-      ],
-      "people": []
-    },
-    "PE": {
-      "name": "Peru",
-      "companies": [
-        {
-          "name": "ecommerce",
-          "count": 5
-        },
-        {
-          "name": "technology",
-          "count": 5
-        }
-      ],
-      "people": []
-    },
-    "LK": {
-      "name": "Sri Lanka",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 7
-        }
-      ],
-      "people": []
-    },
-    "TZ": {
-      "name": "Tanzania",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 7
-        }
-      ],
-      "people": []
-    },
-    "JO": {
-      "name": "Jordan",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 6
-        }
-      ],
-      "people": []
-    },
-    "SI": {
-      "name": "Slovenia",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 6
-        }
-      ],
-      "people": []
-    },
-    "KH": {
-      "name": "Cambodia",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 5
-        }
-      ],
-      "people": []
-    },
-    "KZ": {
-      "name": "Kazakhstan",
-      "companies": [
-        {
-          "name": "technology",
-          "count": 5
-        }
-      ],
-      "people": []
+      ]
     }
-  }
+  },
+  "generatedAt": "2026-12-25T20:56:58.509Z"
 }

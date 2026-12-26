@@ -18,11 +18,12 @@ const { JWT_SECRET } = require("../config/jwtSecret");
 const db = require("../db/appDb");
 const { verifyAccessToken, baseUrl, ensureDb } = require("./oauth");
 const logger = require("../utils/logger").forAgent("McpServer");
+const { PEOPLE_M, COMPANIES_M } = require("../utils/headline");
 
 const SERVER_INFO = { name: "doott", title: "Doott", version: "1.0.0" };
 const INSTRUCTIONS =
   "Doott is a B2B contact database, mainly India and the USA (plus Canada and smaller coverage of 200+ other " +
-  "countries): ~45M people and ~1.7M companies with emails, " +
+  `countries): ~${PEOPLE_M} people and ~${COMPANIES_M} companies with emails, ` +
   "phone numbers, job titles and locations. Use search_people for individuals (filter by job_title, city, " +
   "state, country, has_email, has_phone, email_status) and search_companies for businesses. Use " +
   "list_categories / list_cities to see which job titles, industries and cities have the most records. " +
