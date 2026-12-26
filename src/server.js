@@ -315,6 +315,7 @@ const finalPeopleRouter        = require("./routes/finalPeopleDatabase");
 const finalPeopleEmailRouter   = require("./routes/finalPeopleEmail");
 const finalPeopleNumberRouter  = require("./routes/finalPeopleNumber");
 const finalCompaniesRouter     = require("./routes/finalCompaniesDatabase");
+const mapsPlacesRouter         = require("./routes/mapsPlaces");
 const emailVerificationRouter  = require("./routes/emailVerification");
 const explorerCounts           = require("./utils/explorerCounts");
 
@@ -343,6 +344,7 @@ app.use("/api/final-people",         dataLimiter, explorerCounts.fresh, requireP
 app.use("/api/final-people-email",   dataLimiter, explorerCounts.fresh, requirePaidAccess, finalPeopleEmailRouter);
 app.use("/api/final-people-number",  dataLimiter, explorerCounts.fresh, requirePaidAccess, finalPeopleNumberRouter);
 app.use("/api/final-companies",      dataLimiter, explorerCounts.fresh, requirePaidAccess, finalCompaniesRouter);
+app.use("/api/maps-places",          dataLimiter, requirePaidAccess, mapsPlacesRouter); // Google Maps listings (final.gmaps_places)
 app.use("/api/verify-email",         emailVerificationRouter);
 app.use("/api/cron",                 require("./routes/cron")); // daily count job (Vercel Cron)
 

@@ -31,6 +31,7 @@ const PeopleNumberPage = lazy(() => import("./pages/PeopleNumberPage"));
 const EmailPage = lazy(() => import("./pages/EmailPage"));
 const NumberPage = lazy(() => import("./pages/NumberPage"));
 const CompaniesPage = lazy(() => import("./pages/CompaniesPage"));
+const MapsPlacesPage = lazy(() => import("./pages/MapsPlacesPage"));
 const CategoryExplorerPage = lazy(() => import("./pages/CategoryExplorerPage"));
 const CityExplorerPage = lazy(() => import("./pages/CityExplorerPage"));
 const AdminAnalyticsPage = lazy(() => import("./pages/AdminAnalyticsPage"));
@@ -83,6 +84,7 @@ export default function App() {
               <Route path="categories"        element={<FeatureGate featureKey="categories"><CategoryExplorerPage /></FeatureGate>} />
               <Route path="cities"            element={<FeatureGate featureKey="cities"><CityExplorerPage /></FeatureGate>} />
               <Route path="companies"         element={<FeatureGate featureKey="companies"><CompaniesPage /></FeatureGate>} />
+              <Route path="maps-places"       element={<FeatureGate featureKey="companies"><MapsPlacesPage /></FeatureGate>} />
               {/* Admin */}
               <Route path="admin"            element={<FeatureGate featureKey="admin"><AdminAnalyticsPage /></FeatureGate>} />
 

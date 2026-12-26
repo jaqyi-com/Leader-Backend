@@ -10,6 +10,7 @@ const PAGE_META = {
   "/app/categories":      { title: "Categories",      sub: "Explore industries and job roles" },
   "/app/people":          { title: "People",          sub: "Browse and filter people records" },
   "/app/companies":       { title: "Companies",       sub: "Browse and filter company records" },
+  "/app/maps-places":     { title: "Maps places",     sub: "Businesses listed on Google Maps" },
   "/app/admin":           { title: "Admin Analytics", sub: "Website traffic & application metrics" },
 };
 

@@ -99,6 +99,10 @@ export const fcRefresh       = ()             => lgApi.post("/api/final-companie
 export const fcGetCategories = ()             => lgApi.get("/api/final-companies/categories");
 export const fcGetCities     = ()             => lgApi.get("/api/final-companies/cities");
 
+// Google Maps places (final.gmaps_places)
+export const mpGetPlaces = (params = {}) => lgApi.get("/api/maps-places", { params });
+export const mpGetFacets = ()            => lgApi.get("/api/maps-places/facets");
+
 // ============================================================
 // FINAL PEOPLE — EMAIL (final.people WHERE email IS NOT NULL)
 // ============================================================

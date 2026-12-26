@@ -5,7 +5,7 @@ import { useTheme } from "../context/ThemeContext";
 import { useFeatureFlags } from "../context/FeatureFlagContext";
 import { motion, AnimatePresence } from "framer-motion";
 import {
-  ChevronLeft, ChevronRight, Settings, Users2, Building2, ChevronDown, LogOut, Sun, Moon, Mail, Phone, Grid3x3, MapPin, BookMarked, EyeOff
+  ChevronLeft, ChevronRight, Settings, Users2, Building2, ChevronDown, LogOut, Sun, Moon, Mail, Phone, Grid3x3, MapPin, MapPinned, BookMarked, EyeOff
 } from "lucide-react";
 
 // Navigation definition with feature keys
@@ -15,6 +15,7 @@ const NAV_SECTIONS = [
     label: "Data",
     links: [
       { key: "companies",         to: "/app/companies",         label: "Companies",         icon: Building2 },
+      { key: "companies",         to: "/app/maps-places",       label: "Maps places",       icon: MapPinned },
       { key: "people",            to: "/app/people",            label: "People",            icon: Users2 },
       { key: "emails",            to: "/app/email",             label: "Emails",            icon: Mail },
       { key: "numbers",           to: "/app/number",            label: "Numbers",           icon: Phone },
